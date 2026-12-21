@@ -111,7 +111,7 @@ Lưu trong LocalStorage của trình duyệt (khóa `vntt.messages.v1`), không 
 
 ## Còn thiếu và việc cần làm
 
-- **Mô hình 3D**: có 2 mô hình diễn họa tự dựng (trống đồng, nón lá) tại `public/assets/models/artifacts/`, tạo bằng `blender -b -P scripts/models/build_models.py -- public/assets/models/artifacts` (Blender 5.x). Chúng đơn giản, không phải bản quét hay bản sao chính xác; giấy phép chưa được chủ dự án quyết định. Còn thiếu áo dài, đàn bầu, gốm Bát Tràng.
+- **Mô hình 3D**: có 5 mô hình diễn họa tự dựng (trống đồng, nón lá, áo dài, đàn bầu, gốm Bát Tràng) tại `public/assets/models/artifacts/`, tạo bằng `blender -b -P scripts/models/build_models.py -- public/assets/models/artifacts` (Blender 5.x). Chúng đơn giản, không phải bản quét hay bản sao chính xác; giấy phép chưa được chủ dự án quyết định. Còn thiếu mô hình thuyền thúng và các địa danh.
 - **Hình ảnh, âm thanh, logo, video**: chưa có tệp nào. Nút âm thanh bị vô hiệu vì chưa có tệp. Mô hình dự kiến: trống đồng, nón lá, áo dài, đàn bầu, các công trình; cần ghi rõ là mô hình diễn họa nếu tự dựng.
 - **Trường Sa**: cần bảng tọa độ từng đảo từ nguồn chính thức.
 - **Hạ Long**: chưa có pin vì tọa độ các nguồn lệch 13,7 km.

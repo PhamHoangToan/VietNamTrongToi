@@ -35,35 +35,35 @@
   {
     "id": "model-ao-dai",
     "dataType": "Áo dài",
-    "sourceName": "Chưa có",
+    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
     "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
+    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Ưu tiên 4."
+    "usageNotes": "Mô hình diễn họa đơn giản (Áo dài), không phải bản quét hay bản sao chính xác của hiện vật; chi tiết chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
   },
   {
     "id": "model-gom",
     "dataType": "Gốm Bát Tràng",
-    "sourceName": "Chưa có",
+    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
     "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
+    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Chưa bắt đầu."
+    "usageNotes": "Mô hình diễn họa đơn giản (Gốm Bát Tràng, hình bình), không phải bản quét hay bản sao chính xác của hiện vật; dải màu lam chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
   },
   {
     "id": "model-dan-bau",
     "dataType": "Đàn bầu",
-    "sourceName": "Chưa có",
+    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
     "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
+    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Chưa bắt đầu."
+    "usageNotes": "Mô hình diễn họa đơn giản (Đàn bầu), không phải bản quét hay bản sao chính xác của hiện vật; chi tiết chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
   },
   {
     "id": "model-thuyen-thung",

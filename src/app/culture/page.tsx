@@ -10,6 +10,9 @@ export const metadata = { title: "Việt Nam trong văn hóa" };
 const MODELS: Record<string, string> = {
   "trong-dong-dong-son": "/assets/models/artifacts/trong-dong.glb",
   "non-la": "/assets/models/artifacts/non-la.glb",
+  "ao-dai": "/assets/models/artifacts/ao-dai.glb",
+  "dan-bau": "/assets/models/artifacts/dan-bau.glb",
+  "gom-bat-trang": "/assets/models/artifacts/gom-bat-trang.glb",
 };
 
 export default function Page() {
@@ -17,7 +20,7 @@ export default function Page() {
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
       <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong văn hóa</h1>
       <p className="mt-2 text-sm text-vn-cream/70">
-        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; hai hiện vật có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
+        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; năm hiện vật có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
       </p>
 
       <h2 className="mt-8 text-2xl font-bold text-vn-gold">Hiện vật</h2>

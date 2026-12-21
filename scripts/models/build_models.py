@@ -122,6 +122,90 @@ def non_la():
     export(parts, "non-la.glb")
 
 
+def prim(ob, material, parts):
+    ob = bpy.context.object
+    ob.data.materials.append(material)
+    parts.append(ob)
+    return ob
+
+
+def ao_dai():
+    reset()
+    silk = mat("lua", (0.72, 0.12, 0.14, 1), 0.0, 0.55)
+    pants = mat("quan", (0.95, 0.92, 0.82, 1), 0.0, 0.7)
+    # thân áo: cổ đứng, vai, ngực, eo thon, hông (mặt cắt bầu dục)
+    prof = [(0.07, 1.50), (0.075, 1.44), (0.19, 1.38), (0.21, 1.26), (0.17, 1.08), (0.20, 0.92), (0.20, 0.90), (0.0, 0.90)]
+    torso = revolve("AoDai_than", prof, 48)
+    torso.scale = (1.0, 0.62, 1.0)
+    torso.data.materials.append(silk)
+    parts = [torso]
+    # tà trước và tà sau dài, xẻ hai bên
+    for y in (-1, 1):
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(0, y * 0.115, 0.62), scale=(0.40, 0.012, 0.56))
+        prim(None, silk, parts)
+    # tay áo
+    for x in (-1, 1):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.045, depth=0.62, location=(x * 0.30, 0, 1.12), rotation=(0, -x * math.radians(28), 0))
+        prim(None, silk, parts)
+    # quần
+    for x in (-1, 1):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.10, depth=0.88, location=(x * 0.11, 0, 0.46))
+        prim(None, pants, parts)
+    export(parts, "ao-dai.glb")
+
+
+def dan_bau():
+    reset()
+    wood = mat("go", (0.36, 0.2, 0.1, 1), 0.0, 0.55)
+    metal = mat("day", (0.8, 0.8, 0.75, 1), 0.8, 0.3)
+    gourd = mat("bau", (0.75, 0.55, 0.25, 1), 0.0, 0.6)
+    parts = []
+    # thân đàn: hộp thon dần về một đầu
+    bm = bmesh.new()
+    L, w0, w1, h = 1.1, 0.16, 0.10, 0.08
+    v = [bm.verts.new(c) for c in [(-L / 2, -w0 / 2, 0), (-L / 2, w0 / 2, 0), (L / 2, w1 / 2, 0), (L / 2, -w1 / 2, 0),
+                                   (-L / 2, -w0 / 2, h), (-L / 2, w0 / 2, h), (L / 2, w1 / 2, h * 0.8), (L / 2, -w1 / 2, h * 0.8)]]
+    for f in ((0, 1, 2, 3), (4, 7, 6, 5), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)):
+        bm.faces.new([v[i] for i in f])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    me = bpy.data.meshes.new("than_dan")
+    bm.to_mesh(me)
+    bm.free()
+    body = bpy.data.objects.new("DanBau_than", me)
+    bpy.context.collection.objects.link(body)
+    body.data.materials.append(wood)
+    parts.append(body)
+    # dây đàn chạy dọc mặt đàn
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.002, depth=1.08, location=(0, 0, h + 0.004), rotation=(0, math.pi / 2, 0))
+    prim(None, metal, parts)
+    # cần đàn mảnh nhô lên ở đầu rộng, kèm vỏ quả bầu
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.008, depth=0.5, location=(-L / 2 + 0.05, 0, h + 0.2), rotation=(0, math.radians(18), 0))
+    prim(None, wood, parts)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.06, location=(-L / 2 + 0.2, 0, h + 0.03), scale=(1, 1, 0.7))
+    prim(None, gourd, parts)
+    export(parts, "dan-bau.glb")
+
+
+def gom_bat_trang():
+    reset()
+    glaze = mat("men", (0.95, 0.93, 0.86, 1), 0.0, 0.2)
+    blue = mat("men_lam", (0.1, 0.2, 0.55, 1), 0.0, 0.25)
+    # bình: đế, thân phình, cổ thon, miệng loe
+    prof = [(0.0, 0.0), (0.09, 0.0), (0.1, 0.02), (0.15, 0.12), (0.19, 0.28), (0.17, 0.42), (0.1, 0.54), (0.065, 0.62),
+            (0.07, 0.72), (0.1, 0.78), (0.095, 0.79), (0.06, 0.74), (0.05, 0.62), (0.0, 0.62)]
+    vase = revolve("Gom_binh", prof, 64)
+    vase.data.materials.append(glaze)
+    parts = [vase]
+    # các dải màu lam quanh thân và cổ (diễn họa, không phải hoa văn thật)
+    for z, r in ((0.20, 0.178), (0.34, 0.186), (0.46, 0.14)):
+        parts.append(revolve("dai", [(r - 0.004, z - 0.012), (r + 0.002, z - 0.012), (r + 0.002, z + 0.012), (r - 0.004, z + 0.012)], 64))
+        parts[-1].data.materials.append(blue)
+    export(parts, "gom-bat-trang.glb")
+
+
 trong_dong()
 non_la()
+ao_dai()
+dan_bau()
+gom_bat_trang()
 print("xong ->", OUT)
