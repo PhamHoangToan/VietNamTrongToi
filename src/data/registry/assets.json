@@ -13,24 +13,24 @@
   {
     "id": "model-trong-dong",
     "dataType": "Trống đồng Đông Sơn",
-    "sourceName": "Chưa có",
+    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
     "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
+    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Ưu tiên 2. Dự kiến dựng bằng Blender MCP; sẽ ghi rõ là mô hình diễn họa."
+    "usageNotes": "Mô hình diễn họa đơn giản (Trống đồng), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
   },
   {
     "id": "model-non-la",
     "dataType": "Nón lá",
-    "sourceName": "Chưa có",
+    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
     "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
+    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Ưu tiên 3."
+    "usageNotes": "Mô hình diễn họa đơn giản (Nón lá), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
   },
   {
     "id": "model-ao-dai",

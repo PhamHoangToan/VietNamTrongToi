@@ -1,3 +1,4 @@
+import ModelCanvas from "@/components/3d/scenes/ModelCanvas";
 import ContentNotes from "@/components/ui/ContentNotes";
 import SourceList from "@/components/ui/SourceList";
 import { allArtifacts, cultureTopics } from "@/lib/culture";
@@ -5,13 +6,18 @@ import { isConfirmed, statusLabelVi } from "@/lib/verification";
 
 export const metadata = { title: "Việt Nam trong văn hóa" };
 
+// Mô hình do dự án tự dựng bằng Blender (scripts/models/build_models.py), chỉ mang tính diễn họa.
+const MODELS: Record<string, string> = {
+  "trong-dong-dong-son": "/assets/models/artifacts/trong-dong.glb",
+  "non-la": "/assets/models/artifacts/non-la.glb",
+};
+
 export default function Page() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
       <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong văn hóa</h1>
       <p className="mt-2 text-sm text-vn-cream/70">
-        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh hay mô hình 3D được cấp phép nên trang
-        chỉ có chữ.
+        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; hai hiện vật có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
       </p>
 
       <h2 className="mt-8 text-2xl font-bold text-vn-gold">Hiện vật</h2>
@@ -38,7 +44,17 @@ export default function Page() {
                 </p>
               )}
               <ContentNotes notes={a.contentNotes} />
-              <p className="mt-2 text-xs text-vn-cream/60">Mô hình 3D và hình ảnh: chưa có.</p>
+              {MODELS[a.id] ? (
+                <div className="mt-3">
+                  <ModelCanvas url={MODELS[a.id]} label={`Mô hình 3D diễn họa: ${a.titleVi}`} />
+                  <p className="mt-1 text-xs text-vn-cream/60">
+                    Mô hình diễn họa đơn giản do dự án tự dựng, không phải bản quét hay bản sao chính xác của hiện vật; hoa
+                    văn chỉ mang tính gợi hình. Kéo để xoay.
+                  </p>
+                </div>
+              ) : (
+                <p className="mt-2 text-xs text-vn-cream/60">Mô hình 3D và hình ảnh: chưa có.</p>
+              )}
               <div className="mt-2 text-vn-cream/80">
                 <SourceList sources={a.sources} />
               </div>
