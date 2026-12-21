@@ -93,7 +93,16 @@ Thêm vào `quiz.json` với 4 lựa chọn, `correctIndex`, lời giải, ngu�
 - Độ cao: Copernicus DEM GLO-90, 63 ô 1°×1°, ghép bằng trung bình khối 40×40 thành `vn-terrain.png` (R=G=B là độ cao chia 3200 m nhân 255, kênh alpha là mặt nạ đất liền); thông số trong `vn-terrain.json`.
 - Độ cao đã làm trơn và phóng đại 0,35 lần nên chỉ mang tính minh họa.
 - Lưới địa hình được dựng khi chạy trong trình duyệt (`components/3d/maps/VietnamMap.tsx`). Phép chiếu equirectangular, tâm 106°Đ, 16°B.
-- **Các script xử lý dữ liệu thô (tải HDX, ghép DEM) chưa được lưu trong repo**; mới chỉ lưu kết quả cuối. Nếu cần tái tạo hoặc nâng độ phân giải, phải viết lại quy trình theo mô tả trên.
+- **Tái tạo dữ liệu bản đồ**: các script nằm trong `scripts/data/` (cần Python 3 và `pip install -r scripts/data/requirements.txt`):
+
+  ```bash
+  cd scripts/data
+  ./fetch_raw.sh                # tải HDX admin0 và 63 ô Copernicus DEM vào scripts/data/raw (không đưa vào git)
+  python3 build_mainland.py     # -> public/assets/data/vn-mainland.geojson
+  python3 build_terrain.py      # -> vn-terrain.png, vn-terrain.json
+  ```
+
+  Chạy lại trên dữ liệu thô gốc cho kết quả giống hệt từng byte với các tệp đang có trong repo. `fetch_raw.sh` chưa chạy trọn vẹn từ đầu; chỉ mới kiểm tra các đường dẫn tải.
 - Camera tổng quan tự lùi theo tỉ lệ màn hình (`overviewFor` trong `camera/CameraController.tsx`).
 
 ## Tường lời nhắn

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dữ liệu thô tải bằng scripts/data/fetch_raw.sh
+/scripts/data/raw/
