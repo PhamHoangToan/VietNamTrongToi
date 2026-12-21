@@ -1,0 +1,462 @@
+[
+  {
+    "id": "q01",
+    "question": "Khu Trung tâm Hoàng thành Thăng Long – Hà Nội được công nhận là Di sản văn hóa thế giới vào năm nào?",
+    "options": [
+      "1993",
+      "2010",
+      "1999",
+      "2003"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ủy ban Di sản Thế giới công nhận ngày 31/7/2010.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu Trung tâm Hoàng thành Thăng Long – Hà Nội",
+        "url": "https://dsvh.gov.vn/khu-trung-tam-hoang-thanh-thang-long-ha-noi-480"
+      }
+    ],
+    "basedOn": [
+      "thang-long"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q02",
+    "question": "Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản Văn hóa Thế giới ngày 11/12 năm nào?",
+    "options": [
+      "1993",
+      "2010",
+      "1994",
+      "2012"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo trang của Bộ Văn hóa, Thể thao và Du lịch, quần thể được công nhận ngày 11/12/1993.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Quần thể Di tích Cố đô Huế – Di sản Văn hóa Thế giới",
+        "url": "https://bvhttdl.gov.vn/quan-the-di-tich-co-do-hue-di-san-van-hoa-the-gioi-2772.htm"
+      }
+    ],
+    "basedOn": [
+      "dai-noi-hue"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q03",
+    "question": "Theo Cục Di sản văn hóa, thương cảng Hội An hình thành khoảng thế kỷ nào?",
+    "options": [
+      "Thế kỷ 10–11",
+      "Thế kỷ 19–20",
+      "Thế kỷ 2–3",
+      "Thế kỷ 15–16"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thương cảng hình thành khoảng thế kỷ 15–16 và thịnh đạt trong thế kỷ 17–18.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu Phố cổ Hội An",
+        "url": "https://dsvh.gov.vn/khu-pho-co-hoi-an-478"
+      }
+    ],
+    "basedOn": [
+      "hoi-an"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q04",
+    "question": "Khu di tích Đền Hùng được xếp hạng di tích quốc gia đặc biệt theo Quyết định 1272/QĐ-TTg vào năm nào?",
+    "options": [
+      "1962",
+      "2015",
+      "2009",
+      "1993"
+    ],
+    "correctIndex": 2,
+    "explanation": "Quyết định số 1272/QĐ-TTg được ký ngày 12/8/2009.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Đền Hùng",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hung-2939"
+      },
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch (bản tiếng Anh) – Hung Kings Temple Festival",
+        "url": "http://english.bvhttdl.gov.vn/destinations/articledetail.aspx?destinationid=47&articleid=27336"
+      }
+    ],
+    "basedOn": [
+      "den-hung"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q05",
+    "question": "Địa đạo Củ Chi bắt đầu hình thành khoảng năm 1948, trong cuộc kháng chiến chống ai?",
+    "options": [
+      "Nhà Nguyên Mông",
+      "Nhà Thanh",
+      "Thực dân Pháp",
+      "Nhà Đông Hán"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo Cục Di sản văn hóa, địa đạo hình thành khoảng năm 1948 trong kháng chiến chống thực dân Pháp, rồi được mở rộng trong kháng chiến chống Mỹ.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Địa đạo Củ Chi",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-dao-cu-chi-1490"
+      }
+    ],
+    "basedOn": [
+      "cu-chi"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q06",
+    "question": "Dinh Độc Lập mới, khởi công ngày 1/7/1962, do kiến trúc sư nào thiết kế?",
+    "options": [
+      "Ngô Viết Thụ",
+      "Nguyễn Văn Cử",
+      "Phạm Phú Quốc",
+      "Dương Văn Minh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trang chính thức của di tích ghi bản thiết kế của kiến trúc sư Ngô Viết Thụ.",
+    "sources": [
+      {
+        "name": "Di tích lịch sử Dinh Độc Lập – History of Independence Palace",
+        "url": "https://dinhdoclap.gov.vn/en/history-of-the-independent-palace/"
+      }
+    ],
+    "basedOn": [
+      "dinh-doc-lap"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q07",
+    "question": "Lá cờ trên cột cờ Lũng Cú có diện tích 54 m², tượng trưng cho điều gì?",
+    "options": [
+      "54 tỉnh thành",
+      "54 dân tộc",
+      "54 năm giành độc lập",
+      "54 đời vua"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo báo Biên phòng, diện tích 54 m² tượng trưng cho 54 dân tộc cùng sống trên đất nước Việt Nam.",
+    "sources": [
+      {
+        "name": "Báo Biên phòng (bienphongvietnam.gov.vn) – Cột cờ Lũng Cú hiên ngang nơi cực bắc biên cương",
+        "url": "http://bienphongvietnam.gov.vn/cot-co-lung-cu-hien-ngang-noi-cuc-bac-bien-cuong.html"
+      },
+      {
+        "name": "ANTV – Cột cờ Lũng Cú: cột mốc thiêng liêng nơi địa đầu Tổ quốc",
+        "url": "https://antv.gov.vn/tin-tuc/xa-hoi/cot-co-lung-cu-cot-moc-thieng-lieng-noi-dia-dau-to-quoc-263300.html"
+      }
+    ],
+    "basedOn": [
+      "lung-cu"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q08",
+    "question": "Vịnh Hạ Long được UNESCO công nhận là loại di sản nào?",
+    "options": [
+      "Di sản tư liệu thế giới",
+      "Di sản văn hóa phi vật thể",
+      "Di tích lịch sử quân sự",
+      "Di sản thiên nhiên thế giới"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vịnh được công nhận là Di sản thiên nhiên thế giới (1994 theo tiêu chí vii và 2000 theo tiêu chí viii).",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Vịnh Hạ Long",
+        "url": "https://dsvh.gov.vn/vinh-ha-long-476"
+      }
+    ],
+    "basedOn": [
+      "ha-long"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q09",
+    "question": "Theo trang của Cục Di sản văn hóa, vịnh Hạ Long có bao nhiêu hòn đảo?",
+    "options": [
+      "1.969",
+      "969",
+      "2.969",
+      "196"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trang ghi diện tích khoảng 1.553 km² với 1.969 hòn đảo.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Vịnh Hạ Long",
+        "url": "https://dsvh.gov.vn/vinh-ha-long-476"
+      }
+    ],
+    "basedOn": [
+      "ha-long"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q10",
+    "question": "Giữa mặt trống đồng Ngọc Lũ có ngôi sao bao nhiêu cánh?",
+    "options": [
+      "8 cánh",
+      "12 cánh",
+      "14 cánh",
+      "16 cánh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mặt trống đúc nổi ngôi sao 14 cánh; từ tâm ra có 16 vành hoa văn.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Trống đồng Ngọc Lũ",
+        "url": "https://dsvh.gov.vn/trong-dong-ngoc-lu-3014"
+      },
+      {
+        "name": "Bảo tàng Lịch sử quốc gia – Giới thiệu bảo vật quốc gia: Trống đồng Ngọc Lũ",
+        "url": "https://baotanglichsu.vn/vi/Articles/1001/13602/gioi-thieu-bao-vat-quoc-gia-1-trong-djong-ngoc-lu-hien-vat-tieu-bieu-nhat-cua-nen-van-hoa-djong-son.html"
+      }
+    ],
+    "basedOn": [
+      "trong-dong-dong-son"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q11",
+    "question": "Quy trình làm gốm tại làng Bát Tràng gồm mấy bước?",
+    "options": [
+      "3 bước",
+      "5 bước",
+      "12 bước",
+      "7 bước"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cục Di sản văn hóa ghi quy trình phải trải qua 7 bước.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Nghề gốm làng Bát Tràng",
+        "url": "https://dsvh.gov.vn/nghe-gom-lang-bat-trang-3211"
+      }
+    ],
+    "basedOn": [
+      "gom-bat-trang"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q12",
+    "question": "Trong 5 dòng men đặc trưng của gốm Bát Tràng, dòng men nào dưới đây KHÔNG có trong danh sách?",
+    "options": [
+      "Men ngọc",
+      "Men đỏ",
+      "Men rạn",
+      "Men lam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Năm dòng men gồm men nâu, men lam, men rạn, men ngọc và men trắng.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Nghề gốm làng Bát Tràng",
+        "url": "https://dsvh.gov.vn/nghe-gom-lang-bat-trang-3211"
+      }
+    ],
+    "basedOn": [
+      "gom-bat-trang"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q13",
+    "question": "Đàn bầu là loại đàn có mấy dây?",
+    "options": [
+      "Một dây",
+      "Hai dây",
+      "Ba dây",
+      "Năm dây"
+    ],
+    "correctIndex": 0,
+    "explanation": "Các nhà nghiên cứu mô tả đàn bầu là loại đàn một dây.",
+    "sources": [
+      {
+        "name": "Cổng TTĐT Chính phủ – Đề nghị UNESCO công nhận đàn bầu là di sản thế giới",
+        "url": "https://baochinhphu.vn/de-nghi-unesco-cong-nhan-dan-bau-la-di-san-the-gioi-102210991.htm"
+      }
+    ],
+    "basedOn": [
+      "dan-bau"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q14",
+    "question": "Cuộc khởi nghĩa của Hai Bà Trưng chống ách thống trị của nhà Đông Hán diễn ra trong những năm nào?",
+    "options": [
+      "Năm 1009–1010",
+      "Năm 1285–1288",
+      "Năm 40–43",
+      "Năm 1789"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cục Di sản văn hóa ghi cuộc khởi nghĩa diễn ra trong những năm 40–43 sau Công nguyên.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Đền Hai Bà Trưng",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hai-ba-trung-2970"
+      }
+    ],
+    "basedOn": [
+      "hai-ba-trung"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q15",
+    "question": "Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long vào năm nào?",
+    "options": [
+      "1288",
+      "1010",
+      "1789",
+      "1945"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo trang của Cục Di sản văn hóa, năm 1010 Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu lăng mộ và đền thờ các vị vua triều Lý",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983"
+      },
+      {
+        "name": "Thăng Long – Hà Nội (Cổng TTĐT Chính phủ) – The royal edict on the transfer of the capital, 1010 (tiếng Anh)",
+        "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm"
+      }
+    ],
+    "basedOn": [
+      "ly-1010"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q16",
+    "question": "Chiến thắng Bạch Đằng ngày 9/4/1288 là của quân dân triều đại nào, đánh tan quân nào?",
+    "options": [
+      "Nhà Lý, đánh tan quân Tống",
+      "Nhà Tây Sơn, đánh tan quân Thanh",
+      "Nhà Nguyễn, đánh tan quân Pháp",
+      "Nhà Trần, đánh tan quân Nguyên Mông"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khu di tích ghi dấu chiến thắng của quân dân nhà Trần đánh tan quân Nguyên Mông ngày 9/4/1288.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Bạch Đằng",
+        "url": "http://dsvh.gov.vn/di-tich-lich-su-bach-dang-2960"
+      }
+    ],
+    "basedOn": [
+      "tran-bach-dang-1288"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q17",
+    "question": "Quang Trung, vị hoàng đế thứ hai của nhà Tây Sơn, có tên thật là gì?",
+    "options": [
+      "Nguyễn Huệ",
+      "Nguyễn Nhạc",
+      "Trần Quốc Tuấn",
+      "Lý Công Uẩn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quang Trung (1753–1792) tên thật là Nguyễn Huệ.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Gò Đống Đa",
+        "url": "https://dsvh.gov.vn/go-dong-da-3285"
+      }
+    ],
+    "basedOn": [
+      "quang-trung"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q18",
+    "question": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ở đâu?",
+    "options": [
+      "Dinh Độc Lập, Sài Gòn",
+      "Đại Nội Huế",
+      "Quảng trường Ba Đình, Hà Nội",
+      "Gò Đống Đa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Theo Bộ Văn hóa, Thể thao và Du lịch, buổi lễ diễn ra tại Quảng trường Ba Đình, Hà Nội.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Tuyên ngôn độc lập năm 1945 khẳng định sức mạnh của lẽ phải và chính nghĩa",
+        "url": "https://bvhttdl.gov.vn/tuyen-ngon-doc-lap-nam-1945-khang-dinh-suc-manh-cua-le-phai-va-chinh-nghia-20201120135544662.htm"
+      },
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Quảng trường Ba Đình – Nơi ghi dấu tích lịch sử",
+        "url": "https://bvhttdl.gov.vn/quang-truong-ba-dinh-noi-ghi-dau-tich-lich-su-618112.htm"
+      }
+    ],
+    "basedOn": [
+      "doc-lap-1945"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q19",
+    "question": "Dân ca quan họ Bắc Ninh có hơn 500 bài ca và bao nhiêu làn điệu?",
+    "options": [
+      "50 làn điệu",
+      "213 làn điệu",
+      "1.000 làn điệu",
+      "99 làn điệu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo Bộ Văn hóa, Thể thao và Du lịch: hơn 500 bài ca và 213 làn điệu.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – 17 di sản được UNESCO ghi danh",
+        "url": "https://bvhttdl.gov.vn/17-di-san-duoc-unesco-ghi-danh-nen-van-hoa-phong-phu-do-so-cua-dan-toc-20251212150617854.htm"
+      }
+    ],
+    "basedOn": [
+      "quan-ho"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q20",
+    "question": "Năm 2009, UNESCO ghi danh Ca trù vào danh sách nào?",
+    "options": [
+      "Di sản thiên nhiên thế giới",
+      "Di sản tư liệu thế giới",
+      "Kiệt tác kiến trúc",
+      "Di sản cần bảo vệ khẩn cấp"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ngày 1/10/2009, Ca trù được ghi danh vào Danh sách Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – 17 di sản được UNESCO ghi danh",
+        "url": "https://bvhttdl.gov.vn/17-di-san-duoc-unesco-ghi-danh-nen-van-hoa-phong-phu-do-so-cua-dan-toc-20251212150617854.htm"
+      }
+    ],
+    "basedOn": [
+      "ca-tru"
+    ],
+    "status": "VERIFIED"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "spratly",
+  "nameVi": "Quần đảo Trường Sa",
+  "source": {
+    "name": "Cổng thông tin điện tử tỉnh Nghệ An – Hỏi đáp về biển đảo (8. Những nét chính về vị trí địa lý…)",
+    "url": "https://www.nghean.gov.vn/hoi-dap-ve-bien-dao/8-nhung-net-chinh-ve-vi-tri-dia-ly-va-dieu-kien-tu-nhien-cua-quan-dao-truong-sa-517261",
+    "accessed": "2026-12-21"
+  },
+  "extent": {
+    "southLat": 6.5,
+    "northLat": 12.0,
+    "westLng": 111.5,
+    "eastLng": 117.3333,
+    "note": "Phạm vi bao quanh gần đúng do nguồn nêu (6°30'–12°00' B; 111°30'–117°20' Đ). KHÔNG phải ranh giới."
+  },
+  "status": "VERIFIED",
+  "features": [],
+  "missing": "Chưa có bảng tọa độ từng đảo từ nguồn chính thức đã đọc được trực tiếp. Không dùng số liệu chưa đọc nguồn gốc."
+}

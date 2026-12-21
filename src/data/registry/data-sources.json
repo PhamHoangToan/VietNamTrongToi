@@ -1,0 +1,112 @@
+[
+  {
+    "id": "geo-vn-admin",
+    "dataType": "GeoJSON ranh giới hành chính",
+    "sourceName": "HDX – Viet Nam Subnational Administrative Boundaries",
+    "sourceUrl": "https://data.humdata.org/dataset/cod-ab-vnm",
+    "license": "CC BY-IGO (theo metadata HDX, đọc 2026-12-21)",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Đã tải gói GeoJSON (77 MB) từ HDX; dùng lớp admin0 (VNM) để lọc đất liền: giữ 36 vùng đất có diện tích từ khoảng 4,5 km2, đơn giản hóa 0,004 độ, ra public/assets/data/vn-mainland.geojson (58 KB). Nguồn: Cục Đo đạc, Bản đồ và Thông tin địa lý (Bộ Nông nghiệp và Môi trường), FAO công bố. Chỉ là ranh giới hành chính; không dùng làm biên giới quốc gia hay ranh giới biển. Đã bỏ các đảo nhỏ do lọc diện tích."
+  },
+  {
+    "id": "geo-vn-odv",
+    "dataType": "GeoJSON bờ biển / hành chính (đối chiếu)",
+    "sourceName": "Open Development Vietnam",
+    "sourceUrl": "https://data.vietnam.opendevelopmentmekong.net/en/dataset/a-gii-hnh-chnh-vit-nam",
+    "license": null,
+    "status": "UNVERIFIED",
+    "lastChecked": null,
+    "usageNotes": "Chưa tải, chưa đọc giấy phép."
+  },
+  {
+    "id": "geo-hoang-sa",
+    "dataType": "Tọa độ 36 đảo, đá, bãi Hoàng Sa (điểm)",
+    "sourceName": "Cổng thông tin điện tử thành phố Đà Nẵng – UBND huyện Hoàng Sa",
+    "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/ubnd-huyen-hoang-sa-i",
+    "license": "Chưa xác định (trang cơ quan nhà nước, chưa thấy điều khoản sử dụng)",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Dữ liệu điểm, không phải đa giác, ở src/data/geo/paracel.json. 10 đảo đã đối chiếu với đa giác HDX (XPI), cách không quá 5 km: CROSS_CHECKED. Bỏ đảo Duy Mộng vì bảng và phần mô tả cùng trang ghi hai kinh độ mâu thuẫn. Nguồn ghi độ-phút-số, cách đọc số cuối lệch tối đa khoảng 2 km. Tọa độ chưa đối chiếu với văn bản pháp lý hay hải đồ chính thức nên cần rà lại trước khi công bố. HDX có đối tượng XPI/XSI chỉ dùng để đối chiếu, không hiển thị."
+  },
+  {
+    "id": "geo-truong-sa",
+    "dataType": "Phạm vi quần đảo Trường Sa; tọa độ từng đảo",
+    "sourceName": "Cổng thông tin điện tử tỉnh Nghệ An (mục Hỏi đáp về biển đảo)",
+    "sourceUrl": "https://www.nghean.gov.vn/hoi-dap-ve-bien-dao/8-nhung-net-chinh-ve-vi-tri-dia-ly-va-dieu-kien-tu-nhien-cua-quan-dao-truong-sa-517261",
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Chỉ có phạm vi bao quanh gần đúng (6°30'–12°00' B, 111°30'–117°20' Đ) trong src/data/geo/spratly.json, dùng đặt nhãn, không phải ranh giới. Chưa đọc được bảng tọa độ từng đảo từ nguồn chính thức (một số trang cổng thông tin không truy cập được từ máy này). Việc hiển thị từng đảo Trường Sa vẫn MISSING."
+  },
+  {
+    "id": "terrain-dem",
+    "dataType": "Độ cao địa hình (DEM)",
+    "sourceName": "Copernicus DEM GLO-90 (ESA, Liên minh châu Âu); bản sao công khai trên AWS Open Data",
+    "sourceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "license": "Giấy phép miễn phí cho GLO-30 và GLO-90 (theo trang Copernicus Data Space, đọc 2026-12-21). Yêu cầu ghi nguồn: “produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved”.",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Đã tải 63 ô 1°x1° (khoảng 330 MB) từ bucket S3 công khai copernicus-dem-90m, ghép bằng trung bình khối 40x40 (khoảng 0,033 độ/điểm ảnh), cắt theo mặt nạ HDX, ra vn-terrain.png (48 KB). Độ cao đỉnh sau làm mượt chỉ còn khoảng 2549 m, thấp hơn đỉnh thật vì đã lấy trung bình; chiều cao hiển thị phóng đại. Đây là mô hình bề mặt (DSM), gồm cả công trình và thảm thực vật. Dữ liệu tải qua bản sao AWS; điều khoản đọc từ trang Copernicus Data Space, chưa đọc văn bản ESA User License đầy đủ. Độ cao đã làm trơn (trung bình khối 40×40) và phóng đại 0,35 lần trong 3D, nên chỉ mang tính minh họa địa hình."
+  },
+  {
+    "id": "coords-landmarks",
+    "dataType": "Tọa độ 8 địa danh",
+    "sourceName": "Wikidata, OpenStreetMap (Nominatim), Wikipedia (chỉ tham khảo)",
+    "sourceUrl": "https://www.wikidata.org/",
+    "license": "Wikidata CC0; OSM ODbL (cần ghi công © OpenStreetMap contributors); Wikipedia CC BY-SA",
+    "status": "UNVERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Tọa độ 8 địa danh trong src/data/locations.json (trường coordinatesStatus). 7 địa danh CROSS_CHECKED (các nguồn lệch tối đa 0,03 đến 0,81 km); Vịnh Hạ Long UNVERIFIED (nguồn lệch 13,7 km, không hiển thị). CHƯA đọc nguồn chính thức: UNESCO chặn truy cập tự động (Cloudflare, không vượt qua), Cục Di sản văn hóa chưa tra được. Wikidata của Thăng Long lấy từ OSM nên không độc lập. Trạng thái CROSS_CHECKED ở đây dựa trên các nguồn cộng đồng, cần đối chiếu UNESCO trước khi công bố."
+  },
+  {
+    "id": "content-history",
+    "dataType": "5 giai đoạn và 5 nhân vật lịch sử",
+    "sourceName": "Cục Di sản văn hóa (dsvh.gov.vn); Bộ VHTTDL; Cổng TTĐT Chính phủ (bản tiếng Anh về Chiếu dời đô)",
+    "sourceUrl": "https://dsvh.gov.vn/",
+    "license": "Chưa đọc điều khoản sử dụng từng trang; nội dung diễn đạt lại kèm liên kết nguồn.",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Mỗi mục có nguồn riêng. Văn Lang/Hùng Vương là truyền thuyết. Không ghi năm sinh, năm mất khi nguồn đã đọc không nêu (trừ Quang Trung). Không có số quân. Giai đoạn 1945–1975 mới có 1945. Chưa đối chiếu sử liệu gốc."
+  },
+  {
+    "id": "content-landmarks",
+    "dataType": "Mô tả và ý nghĩa 8 địa danh",
+    "sourceName": "Cục Di sản văn hóa (dsvh.gov.vn); Bộ VHTTDL; Cổng thông tin Di tích lịch sử Dinh Độc Lập; Báo Biên phòng; ANTV",
+    "sourceUrl": "https://dsvh.gov.vn/",
+    "license": "Chưa đọc điều khoản sử dụng của từng trang; nội dung được diễn đạt lại ngắn gọn kèm liên kết nguồn, không sao chép nguyên văn.",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Mỗi địa danh có nguồn riêng trong locations.json. Chưa đối chiếu UNESCO (bị Cloudflare chặn truy cập tự động). Các trang UBND huyện Củ Chi và Hà Giang không truy cập được. Số liệu khác nhau giữa nguồn (Lũng Cú, Củ Chi, Hạ Long) được ghi trong contentNotes. Lũng Cú dựa trên báo Biên phòng và ANTV, không phải cơ quan di sản, nên chưa nêu việc xếp hạng. Đền Hùng: chưa đọc nguồn về ghi danh UNESCO 2012 nên chưa đưa vào."
+  },
+  {
+    "id": "content-culture",
+    "dataType": "Chủ đề văn hóa và hiện vật",
+    "sourceName": "Cục Di sản văn hóa; Bộ VHTTDL; Bảo tàng Lịch sử quốc gia; Cổng TTĐT Chính phủ",
+    "sourceUrl": "https://dsvh.gov.vn/",
+    "license": "Chưa đọc điều khoản sử dụng từng trang; nội dung diễn đạt lại kèm liên kết nguồn.",
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "5/6 hiện vật VERIFIED; thuyền thúng UNVERIFIED (chưa có nguồn chính thức, không hiển thị như sự thật). 6 chủ đề văn hóa lấy từ một bài tổng hợp của Bộ VHTTDL, chưa đối chiếu UNESCO (bị Cloudflare chặn). Chưa có hình ảnh hoặc mô hình 3D nào (xem assets.json)."
+  },
+  {
+    "id": "content-future",
+    "dataType": "4 chủ đề tương lai (mục tiêu, cam kết, kế hoạch chính thức)",
+    "sourceName": "Cổng TTĐT Chính phủ (toàn văn Nghị quyết Đại hội XIII, Nghị quyết 57-NQ/TW, Nghị quyết 172/2024/QH15; bài VGP về COP26)",
+    "sourceUrl": "https://baochinhphu.vn/",
+    "license": "Văn bản của cơ quan nhà nước; nội dung diễn đạt lại kèm liên kết, chưa đọc điều khoản sử dụng từng trang.",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Chỉ nêu mục tiêu, cam kết, kế hoạch trong văn bản chính thức; không nêu kết quả thực hiện vì chưa đọc số liệu. Chủ đề net zero chỉ dựa trên một bài tóm tắt của VGP, nên chỉ nêu cam kết 2050 và Quyết định 2157/QĐ-TTg. Không có hình ảnh dự báo hay minh họa."
+  },
+  {
+    "id": "content-quiz",
+    "dataType": "20 câu hỏi quiz",
+    "sourceName": "Tự soạn từ nội dung đã xác minh của dự án (xem trường basedOn trong quiz.json)",
+    "sourceUrl": null,
+    "license": "Do dự án soạn; nguồn dữ kiện là các trang đã liệt kê cho từng mục.",
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "usageNotes": "Mỗi câu có đáp án, lời giải và nguồn lấy từ mục nội dung tương ứng. Chưa có người ngoài dự án rà soát câu chữ và độ khó."
+  }
+]

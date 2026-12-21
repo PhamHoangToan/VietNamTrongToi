@@ -1,0 +1,66 @@
+import ContentNotes from "@/components/ui/ContentNotes";
+import SourceList from "@/components/ui/SourceList";
+import { allArtifacts, cultureTopics } from "@/lib/culture";
+import { isConfirmed, statusLabelVi } from "@/lib/verification";
+
+export const metadata = { title: "Việt Nam trong văn hóa" };
+
+export default function Page() {
+  return (
+    <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
+      <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong văn hóa</h1>
+      <p className="mt-2 text-sm text-vn-cream/70">
+        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh hay mô hình 3D được cấp phép nên trang
+        chỉ có chữ.
+      </p>
+
+      <h2 className="mt-8 text-2xl font-bold text-vn-gold">Hiện vật</h2>
+      <ul className="mt-4 space-y-4">
+        {allArtifacts.map((a) => {
+          const ok = isConfirmed(a.status);
+          return (
+            <li key={a.id} className="rounded bg-vn-deep/70 p-4">
+              <h3 className="text-lg font-bold">{a.titleVi}</h3>
+              {a.origin && <p className="text-sm text-vn-gold">{a.origin}</p>}
+              {ok && a.description ? (
+                <>
+                  <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">{a.description}</p>
+                  {a.significance && (
+                    <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">
+                      <strong>Ý nghĩa: </strong>
+                      {a.significance}
+                    </p>
+                  )}
+                </>
+              ) : (
+                <p className="mt-2 text-sm text-vn-cream/70">
+                  Chưa có nội dung được kiểm chứng (trạng thái: {statusLabelVi[a.status]}).
+                </p>
+              )}
+              <ContentNotes notes={a.contentNotes} />
+              <p className="mt-2 text-xs text-vn-cream/60">Mô hình 3D và hình ảnh: chưa có.</p>
+              <div className="mt-2 text-vn-cream/80">
+                <SourceList sources={a.sources} />
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+
+      <h2 className="mt-10 text-2xl font-bold text-vn-gold">Di sản văn hóa phi vật thể</h2>
+      <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+        {cultureTopics.map((t) => (
+          <li key={t.id} className="rounded bg-vn-deep/70 p-4">
+            <h3 className="text-lg font-bold">{t.titleVi}</h3>
+            <p className="text-xs text-vn-gold">{t.tag}</p>
+            <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">{t.description}</p>
+            <ContentNotes notes={t.contentNotes} />
+            <div className="mt-2 text-vn-cream/80">
+              <SourceList sources={t.sources} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </main>
+  );
+}

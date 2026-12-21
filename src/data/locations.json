@@ -1,0 +1,358 @@
+[
+  {
+    "id": "thang-long",
+    "titleVi": "Hoàng thành Thăng Long",
+    "description": "Khu Trung tâm Hoàng thành Thăng Long là bộ phận quan trọng nhất của Kinh thành Thăng Long, kinh đô của quốc gia Đại Việt từ thế kỷ 11 đến thế kỷ 18. Vùng lõi di sản rộng 18,395 ha, gồm Khu di tích thành cổ Hà Nội và Khu di tích khảo cổ học 18 Hoàng Diệu; vùng đệm rộng 108 ha.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu Trung tâm Hoàng thành Thăng Long – Hà Nội",
+        "url": "https://dsvh.gov.vn/khu-trung-tam-hoang-thanh-thang-long-ha-noi-480"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "bac",
+    "coordinates": {
+      "lat": 21.0325,
+      "lng": 105.83972
+    },
+    "significance": "Ngày 31/7/2010, Ủy ban Di sản Thế giới (kỳ họp thứ 34, tại Braxin) công nhận là Di sản văn hóa thế giới theo các tiêu chí (ii), (iii) và (vi): minh chứng cho sự giao lưu văn hóa giữa Đông Á và Đông Nam Á, và một trung tâm quyền lực liên tục từ thế kỷ 7 đến nay.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.81,
+      "note": "Wikidata lấy từ OpenStreetMap nên hai nguồn này không độc lập; Wikipedia là nguồn thứ hai.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q206219",
+        "url": "https://www.wikidata.org/wiki/Q206219"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=21.0362755&mlon=105.8403017#map=17/21.0362755/105.8403017"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Th%C4%83ng_Long"
+      }
+    ],
+    "contentNotes": [
+      "Nội dung lấy từ trang của Cục Di sản văn hóa; chưa đối chiếu với trang UNESCO (bị chặn truy cập tự động)."
+    ]
+  },
+  {
+    "id": "dai-noi-hue",
+    "titleVi": "Đại Nội Huế",
+    "description": "Quần thể di tích Cố đô Huế gồm Kinh thành Huế, Hoàng thành Huế và Tử Cấm thành Huế: ba tòa thành lồng vào nhau, bố trí đăng đối trên một trục dọc từ Nam ra Bắc. Trong quần thể có 16 điểm di tích được UNESCO công nhận là Di sản Văn hóa Thế giới.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Quần thể Di tích Cố đô Huế – Di sản Văn hóa Thế giới",
+        "url": "https://bvhttdl.gov.vn/quan-the-di-tich-co-do-hue-di-san-van-hoa-the-gioi-2772.htm"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "trung",
+    "coordinates": {
+      "lat": 16.46944,
+      "lng": 107.57778
+    },
+    "significance": "UNESCO công nhận quần thể là Di sản Văn hóa Thế giới ngày 11/12/1993. Quần thể được đánh giá là một kiệt tác đô thị, một điển hình nổi bật của kinh đô phong kiến phương Đông.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.09,
+      "note": "Tọa độ là Hoàng thành Huế (Imperial City), tương ứng Đại Nội. Chưa đối chiếu với UNESCO cho toàn quần thể Cố đô Huế.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q10769129",
+        "url": "https://www.wikidata.org/wiki/Q10769129"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=16.4689726&mlon=107.5781266#map=17/16.4689726/107.5781266"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/Imperial_City,_Hu%E1%BA%BF"
+      }
+    ],
+    "contentNotes": [
+      "Nguồn mô tả toàn bộ quần thể Cố đô Huế, không riêng Đại Nội; chưa đọc trang riêng về Đại Nội nên chưa có thông tin chi tiết về khu vực này.",
+      "Bài nguồn đăng năm 2012 trên cổng thông tin Bộ Văn hóa, Thể thao và Du lịch; số liệu có thể đã thay đổi."
+    ]
+  },
+  {
+    "id": "hoi-an",
+    "titleVi": "Phố cổ Hội An",
+    "description": "Hội An là đô thị – thương cảng cổ: thương cảng hình thành khoảng thế kỷ 15–16 và thịnh đạt trong thế kỷ 17–18; trước đó, vùng đất thuộc phạm vi văn hóa tiền Sa Huỳnh và là một cảng thị quan trọng của Champa (từ thế kỷ 2 đến thế kỷ 15). Khu phố cổ còn bảo tồn nhiều nhà ở, hội quán, đình chùa, miếu, giếng, cầu, nhà thờ tộc, bến cảng và chợ, với những con đường hẹp tạo thành các ô vuông kiểu bàn cờ.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu Phố cổ Hội An",
+        "url": "https://dsvh.gov.vn/khu-pho-co-hoi-an-478"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "trung",
+    "coordinates": {
+      "lat": 15.87714,
+      "lng": 108.32863
+    },
+    "significance": "Ngày 01/12/1999 (theo trang của Cục Di sản), Ủy ban Di sản Thế giới (kỳ họp thứ 23, tại Marrakesh, Maroc) công nhận Khu Phố cổ Hội An là Di sản văn hóa thế giới theo các tiêu chí (ii) và (v): biểu thị nổi bật của sự hòa trộn văn hóa tại một thương cảng quốc tế, và điển hình bảo tồn một thương cảng châu Á cổ truyền.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.0,
+      "note": "Chỉ hai nguồn (Wikidata, OSM) và có thể cùng gốc; điểm đại diện cho khu phố cổ, không phải ranh giới vùng bảo vệ.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q5965459",
+        "url": "https://www.wikidata.org/wiki/Q5965459"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=15.8771291&mlon=108.3286631#map=17/15.8771291/108.3286631"
+      }
+    ],
+    "contentNotes": [
+      "Ngày công nhận: trang của Cục Di sản ghi 01/12/1999; kết quả tìm kiếm cho thấy một số tài liệu khác ghi ngày khác. Cần đối chiếu UNESCO."
+    ]
+  },
+  {
+    "id": "den-hung",
+    "titleVi": "Đền Hùng",
+    "description": "Đền Hùng được xây dựng trên núi Hùng (núi Nghĩa Lĩnh), thuộc đất Phong Châu, theo truyền thống là đất đế đô của Nhà nước Văn Lang; trong tâm thức dân tộc, đây là vùng đất Tổ. Khu vực có 4 ngôi đền, 1 ngôi chùa, 1 lăng và một số hạng mục khác, trong đó có đền Hạ, đền Trung, đền Thượng và chùa Thiên Quang; cổng đền xây năm 1917. Lễ hội Đền Hùng được tổ chức hằng năm vào tháng Ba âm lịch.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Đền Hùng",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hung-2939"
+      },
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch (bản tiếng Anh) – Hung Kings Temple Festival",
+        "url": "http://english.bvhttdl.gov.vn/destinations/articledetail.aspx?destinationid=47&articleid=27336"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "bac",
+    "coordinates": {
+      "lat": 21.36553,
+      "lng": 105.32463
+    },
+    "significance": "Thủ tướng Chính phủ xếp hạng Di tích lịch sử Đền Hùng là di tích quốc gia đặc biệt (Quyết định số 1272/QĐ-TTg ngày 12/8/2009).",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.45,
+      "note": "Điểm OSM là Cổng Đền Hùng (nguyên thủy), không phải đền chính; dùng để đối chiếu khoảng cách. Khu di tích rộng, điểm chỉ mang tính đại diện.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q5964889",
+        "url": "https://www.wikidata.org/wiki/Q5964889"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=21.3677012&mlon=105.3228255#map=17/21.3677012/105.3228255"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_H%C3%B9ng"
+      }
+    ],
+    "contentNotes": [
+      "Phần về Nhà nước Văn Lang và các vua Hùng là truyền thuyết, truyền thống; chưa có nội dung khảo cổ được đối chiếu.",
+      "Việc UNESCO ghi danh tín ngưỡng thờ cúng Hùng Vương năm 2012 mới thấy trong kết quả tìm kiếm, chưa đọc trực tiếp nguồn nên chưa đưa vào."
+    ]
+  },
+  {
+    "id": "cu-chi",
+    "titleVi": "Địa đạo Củ Chi",
+    "description": "Địa đạo Củ Chi hình thành trong kháng chiến chống thực dân Pháp (khoảng năm 1948) và được gia cố, mở rộng trong kháng chiến chống Mỹ. Theo Cục Di sản, hệ thống đường hầm nhiều tầng dài hơn 200 km, kết hợp khoảng 500 km chiến hào trên mặt đất. Khu di tích gồm địa đạo Bến Dược (Căn cứ Quân khu Sài Gòn – Gia Định và Căn cứ Khu ủy) và địa đạo Bến Đình (Căn cứ Huyện ủy Củ Chi).",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Địa đạo Củ Chi",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-dao-cu-chi-1490"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 11.061,
+      "lng": 106.526
+    },
+    "significance": "Thủ tướng Chính phủ xếp hạng Địa đạo Củ Chi là di tích quốc gia đặc biệt (Quyết định số 2367/QĐ-TTg ngày 23/12/2015).",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.41,
+      "note": "Địa đạo là mạng lưới rộng; điểm này đại diện khu di tích (OSM: Địa đạo Bến Đình), không thể hiện toàn bộ phạm vi.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q192721",
+        "url": "https://www.wikidata.org/wiki/Q192721"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=11.0630436&mlon=106.5291244#map=17/11.0630436/106.5291244"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/C%E1%BB%A7_Chi_tunnels"
+      }
+    ],
+    "contentNotes": [
+      "Chiều dài hệ thống địa đạo khác nhau giữa các nguồn; con số 200 km là của Cục Di sản văn hóa. Các trang của huyện Củ Chi không truy cập được từ máy này nên chưa đối chiếu."
+    ]
+  },
+  {
+    "id": "dinh-doc-lap",
+    "titleVi": "Dinh Độc Lập",
+    "description": "Dinh Độc Lập trước là Dinh Norodom: viên đá đầu tiên được đặt ngày 23/2/1868 và dinh hoàn thành năm 1871; từ 1887 đến 1945 là trụ sở các Toàn quyền Đông Dương. Ngày 8/9/1954, dinh được đổi tên thành Dinh Độc Lập. Dinh cũ bị hư hại nặng trong vụ ném bom ngày 27/2/1962; dinh mới do kiến trúc sư Ngô Viết Thụ thiết kế, khởi công ngày 1/7/1962 và khánh thành ngày 31/10/1966.",
+    "sources": [
+      {
+        "name": "Di tích lịch sử Dinh Độc Lập – History of Independence Palace",
+        "url": "https://dinhdoclap.gov.vn/en/history-of-the-independent-palace/"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.77705,
+      "lng": 106.69537
+    },
+    "significance": "Ngày 30/4/1975, xe tăng của Lữ đoàn 203 tiến vào dinh; Tổng thống Dương Văn Minh tuyên bố đầu hàng vô điều kiện, đánh dấu chấm dứt cuộc chiến tranh và mở đầu thời kỳ thống nhất đất nước (theo trang chính thức của di tích). Dinh được công nhận di tích lịch sử – văn hóa quốc gia năm 1976 (Quyết định 77A/VHQĐ) và xếp hạng di tích quốc gia đặc biệt ngày 12/8/2009 (Quyết định 1272/QĐ-TTg), một trong 10 di tích đầu tiên của cả nước.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.03,
+      "note": "",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q933384",
+        "url": "https://www.wikidata.org/wiki/Q933384"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=10.7770348&mlon=106.695488#map=17/10.7770348/106.695488"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/Independence_Palace"
+      }
+    ],
+    "contentNotes": [
+      "Nội dung lấy từ trang chính thức của Di tích lịch sử Dinh Độc Lập (bản tiếng Anh), đã được diễn đạt lại bằng tiếng Việt."
+    ]
+  },
+  {
+    "id": "lung-cu",
+    "titleVi": "Cột cờ Lũng Cú",
+    "description": "Cột cờ Lũng Cú là cột cờ quốc gia nằm trên đỉnh Lũng Cú (núi Rồng), xã Lũng Cú, huyện Đồng Văn, tỉnh Hà Giang (theo tên đơn vị hành chính trong nguồn), điểm cực Bắc của Tổ quốc. Cột cờ hiện nay cao tổng cộng 33,15 m (chân cột 20,25 m, cán cờ 12,9 m), thiết kế hình bát giác, tám mặt chân cột mô phỏng hoa văn trống đồng Đông Sơn. Lá cờ dài 9 m, rộng 6 m, diện tích 54 m², tượng trưng cho 54 dân tộc.",
+    "sources": [
+      {
+        "name": "Báo Biên phòng (bienphongvietnam.gov.vn) – Cột cờ Lũng Cú hiên ngang nơi cực bắc biên cương",
+        "url": "http://bienphongvietnam.gov.vn/cot-co-lung-cu-hien-ngang-noi-cuc-bac-bien-cuong.html"
+      },
+      {
+        "name": "ANTV – Cột cờ Lũng Cú: cột mốc thiêng liêng nơi địa đầu Tổ quốc",
+        "url": "https://antv.gov.vn/tin-tuc/xa-hoi/cot-co-lung-cu-cot-moc-thieng-lieng-noi-dia-dau-to-quoc-263300.html"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "landmark",
+    "region": "bac",
+    "coordinates": {
+      "lat": 23.3637,
+      "lng": 105.3162
+    },
+    "significance": "Cột cờ là biểu tượng thiêng liêng nơi địa đầu Tổ quốc, tượng trưng cho ý chí và lòng tự hào của các dân tộc Việt Nam. Theo ANTV, cột cờ bắt đầu được xây từ thời Lý (bằng cây sa mộc) và được xây lại năm 1887.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.03,
+      "note": "Hai nguồn (Wikidata, OSM).",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q28197259",
+        "url": "https://www.wikidata.org/wiki/Q28197259"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=23.3634614&mlon=105.3163342#map=17/23.3634614/105.3163342"
+      }
+    ],
+    "contentNotes": [
+      "Độ cao so với mực nước biển và chiều cao cột cờ khác nhau giữa các nguồn nên không đưa vào độ cao đỉnh núi; chiều cao 33,15 m là số của ANTV.",
+      "Chưa xác nhận việc xếp hạng di tích của cột cờ từ nguồn chính thức nên không nêu."
+    ]
+  },
+  {
+    "id": "ha-long",
+    "titleVi": "Vịnh Hạ Long",
+    "description": "Vịnh Hạ Long thuộc tỉnh Quảng Ninh, ở phía Đông Bắc nước ta, diện tích khoảng 1.553 km² với 1.969 hòn đảo. Cảnh quan là địa hình karst nhiệt đới hình thành qua nhiều triệu năm; vùng vịnh còn lưu giữ nhiều hệ sinh thái điển hình của biển nhiệt đới như hang động, rừng ngập mặn, rạn san hô và cỏ biển.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Vịnh Hạ Long",
+        "url": "https://dsvh.gov.vn/vinh-ha-long-476"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "natural-heritage",
+    "region": "bac",
+    "coordinates": {
+      "lat": 20.9,
+      "lng": 107.2
+    },
+    "significance": "Vịnh Hạ Long là Di sản thiên nhiên thế giới: được công nhận lần thứ nhất ngày 17/12/1994 theo tiêu chí (vii) về vẻ đẹp cảnh quan, và lần thứ hai ngày 02/12/2000 theo tiêu chí (viii) về giá trị địa chất.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "UNVERIFIED",
+    "coordinateCheck": {
+      "maxDistanceKm": 13.71,
+      "note": "Vịnh là vùng rộng, không có điểm đại diện chuẩn. Wikidata và Wikipedia ghi 20.9, 107.2 (giống nhau, có thể cùng gốc), OSM ghi điểm khác cách khoảng 14 km.",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "Wikidata Q190128",
+        "url": "https://www.wikidata.org/wiki/Q190128"
+      },
+      {
+        "name": "OpenStreetMap (Nominatim)",
+        "url": "https://www.openstreetmap.org/?mlat=20.9084384&mlon=107.0682782#map=17/20.9084384/107.0682782"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+      }
+    ],
+    "contentNotes": [
+      "Diện tích khác nhau giữa các nguồn: con số 1.553 km² là của trang Cục Di sản; một số nguồn khác nêu vùng lõi nhỏ hơn.",
+      "Hạ Long là di sản thiên nhiên, không phải di tích lịch sử."
+    ]
+  }
+]

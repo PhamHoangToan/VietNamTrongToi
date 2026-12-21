@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sample-01",
+    "author": "Lời nhắn mẫu",
+    "text": "Tự hào được sinh ra trên dải đất hình chữ S.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-02",
+    "author": "Lời nhắn mẫu",
+    "text": "Mỗi lần nhìn lá cờ tung bay, mình lại thấy lòng ấm áp.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-03",
+    "author": "Lời nhắn mẫu",
+    "text": "Gửi lời chào đến những người con xa quê, hẹn ngày trở về.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-04",
+    "author": "Lời nhắn mẫu",
+    "text": "Mong Việt Nam luôn bình yên và tươi đẹp.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-05",
+    "author": "Lời nhắn mẫu",
+    "text": "Cảm ơn những thế hệ đi trước đã gìn giữ đất nước cho hôm nay.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-06",
+    "author": "Lời nhắn mẫu",
+    "text": "Yêu từng con phố, từng mái nhà và từng món ăn quê hương.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-07",
+    "author": "Lời nhắn mẫu",
+    "text": "Hy vọng các bạn trẻ biết trân trọng và giữ gìn văn hóa dân tộc.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-08",
+    "author": "Lời nhắn mẫu",
+    "text": "Mỗi vùng miền một sắc màu, cùng nhau làm nên Việt Nam.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-09",
+    "author": "Lời nhắn mẫu",
+    "text": "Chúc đất nước ngày càng phát triển, người dân ngày càng hạnh phúc.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  },
+  {
+    "id": "sample-10",
+    "author": "Lời nhắn mẫu",
+    "text": "Việt Nam trong tim mình, dù ở bất cứ nơi đâu.",
+    "isSample": true,
+    "status": "PLACEHOLDER"
+  }
+]

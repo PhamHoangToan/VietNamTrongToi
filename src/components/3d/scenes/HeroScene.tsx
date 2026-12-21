@@ -1,0 +1,80 @@
+"use client";
+import { Canvas } from "@react-three/fiber";
+import { OrbitControls } from "@react-three/drei";
+import { useRef, useState } from "react";
+import CameraRig from "@/components/3d/camera/CameraRig";
+import CameraController from "@/components/3d/camera/CameraController";
+import LocationPanel from "@/components/ui/LocationPanel";
+import Clouds from "@/components/3d/effects/Clouds";
+import VietnamMap from "@/components/3d/maps/VietnamMap";
+import LandmarkMarkers from "@/components/3d/maps/LandmarkMarkers";
+import ArchipelagoMarkers, { ARCHIPELAGO_LABELS, LabelProjector } from "@/components/3d/maps/ArchipelagoMarkers";
+
+// Hằng số ngoài component để R3F không áp lại vị trí camera mỗi lần render.
+const CAMERA = { fov: 45, position: [0, 14, 20] as [number, number, number] };
+
+function hasWebGL() {
+  try {
+    return !!document.createElement("canvas").getContext("webgl2");
+  } catch {
+    return false;
+  }
+}
+
+export default function HeroScene({ interactive = false }: { interactive?: boolean }) {
+  const [mapStatus, setMapStatus] = useState<"loading" | "ready" | "missing">("loading");
+  const [webgl] = useState(hasWebGL);
+  const labels = useRef<(HTMLElement | null)[]>([]);
+
+  if (!webgl) {
+    return (
+      <div role="status" className="grid h-full place-items-center p-6 text-center text-vn-cream/80">
+        Thiết bị hoặc trình duyệt này không hỗ trợ WebGL nên không hiển thị được cảnh 3D.
+      </div>
+    );
+  }
+
+  return (
+    <>
+      <Canvas dpr={[1, 1.5]} camera={CAMERA}>
+        <color attach="background" args={["#bfeaf0"]} />
+        <fog attach="fog" args={["#bfeaf0", 18, 45]} />
+        <ambientLight intensity={0.7} />
+        <directionalLight position={[6, 10, 4]} intensity={1.4} />
+        {/* Mặt biển */}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}>
+          <planeGeometry args={[80, 80]} />
+          <meshStandardMaterial color="#087b8c" roughness={0.6} />
+        </mesh>
+        <VietnamMap onStatus={setMapStatus} />
+        <ArchipelagoMarkers />
+        <LandmarkMarkers ready={mapStatus === "ready"} interactive={interactive} />
+        <LabelProjector labels={labels} />
+        <Clouds />
+        <CameraRig />
+        {interactive && <CameraController />}
+        <OrbitControls makeDefault target={[0, 0, -1.2]} enablePan={false} minDistance={interactive ? 0.4 : 3} maxDistance={25} maxPolarAngle={Math.PI / 2.1} />
+      </Canvas>
+      {interactive && <LocationPanel />}
+      {ARCHIPELAGO_LABELS.map((l, i) => (
+        <span
+          key={l.text}
+          ref={(el) => {
+            labels.current[i] = el;
+          }}
+          className="pointer-events-none invisible absolute left-0 top-0 whitespace-nowrap rounded bg-vn-deep/80 px-2 py-1 text-xs font-medium text-vn-cream"
+        >
+          {l.text}
+        </span>
+      ))}
+      <p className="pointer-events-none absolute bottom-3 left-3 max-w-xs rounded bg-vn-deep/80 px-3 py-2 text-[11px] leading-snug text-vn-cream/90">
+        Nguồn dữ liệu: ranh giới đất liền HDX/FAO (CC BY-IGO); độ cao Copernicus DEM; tọa độ Hoàng Sa từ Cổng TTĐT TP Đà Nẵng; tọa độ địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Trường Sa: chưa có tọa độ từng đảo. Ranh giới hành chính, không phải ranh giới biển.
+      </p>
+      {mapStatus === "missing" && (
+        <p role="status" className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 rounded bg-vn-deep/80 px-4 py-2 text-sm text-vn-cream">
+          Dữ liệu bản đồ chưa được nạp (xem docs, mục dữ liệu còn thiếu). Chưa hiển thị hình dáng Việt Nam.
+        </p>
+      )}
+    </>
+  );
+}

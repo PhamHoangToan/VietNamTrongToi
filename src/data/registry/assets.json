@@ -1,0 +1,134 @@
+[
+  {
+    "id": "model-vn-map",
+    "dataType": "Mô hình bản đồ Việt Nam 3D",
+    "sourceName": "Dựng khi chạy từ ranh giới HDX/FAO và Copernicus DEM (xem data-sources)",
+    "sourceUrl": null,
+    "license": null,
+    "status": "VERIFIED",
+    "lastChecked": "2026-12-21",
+    "format": "GLB hoặc dựng runtime",
+    "usageNotes": "Không phải tệp GLB; lưới địa hình tạo trong trình duyệt. Hoàng Sa là 36 điểm, Trường Sa chỉ có nhãn. Ranh giới hành chính, không phải ranh giới biển."
+  },
+  {
+    "id": "model-trong-dong",
+    "dataType": "Trống đồng Đông Sơn",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Ưu tiên 2. Dự kiến dựng bằng Blender MCP; sẽ ghi rõ là mô hình diễn họa."
+  },
+  {
+    "id": "model-non-la",
+    "dataType": "Nón lá",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Ưu tiên 3."
+  },
+  {
+    "id": "model-ao-dai",
+    "dataType": "Áo dài",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Ưu tiên 4."
+  },
+  {
+    "id": "model-gom",
+    "dataType": "Gốm Bát Tràng",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Chưa bắt đầu."
+  },
+  {
+    "id": "model-dan-bau",
+    "dataType": "Đàn bầu",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Chưa bắt đầu."
+  },
+  {
+    "id": "model-thuyen-thung",
+    "dataType": "Thuyền thúng",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Chưa bắt đầu."
+  },
+  {
+    "id": "model-landmarks",
+    "dataType": "8 địa danh (low-poly)",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "GLB",
+    "usageNotes": "Ưu tiên 5. Placeholder phải có nhãn, không gọi là mô hình tái dựng."
+  },
+  {
+    "id": "logo",
+    "dataType": "Logo chữ và biểu tượng",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "SVG/React",
+    "usageNotes": "Sẽ tạo mới trong code, nguồn gốc nội bộ."
+  },
+  {
+    "id": "images",
+    "dataType": "Ảnh minh họa",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "WebP/JPG",
+    "usageNotes": "Chỉ dùng ảnh có giấy phép rõ ràng."
+  },
+  {
+    "id": "audio",
+    "dataType": "Nhạc nền, âm thanh môi trường",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "MP3/OGG",
+    "usageNotes": "Chưa có file; nút âm thanh không giả lập phát."
+  },
+  {
+    "id": "video",
+    "dataType": "Video",
+    "sourceName": "Chưa có",
+    "sourceUrl": null,
+    "license": null,
+    "status": "MISSING",
+    "lastChecked": null,
+    "format": "MP4/WebM",
+    "usageNotes": "Không bắt buộc ở MVP."
+  }
+]

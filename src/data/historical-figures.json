@@ -1,0 +1,90 @@
+[
+  {
+    "id": "hai-ba-trung",
+    "titleVi": "Hai Bà Trưng (Trưng Trắc và Trưng Nhị)",
+    "role": "Lãnh đạo khởi nghĩa năm 40–43",
+    "description": "Trưng Trắc và Trưng Nhị là hai vị nữ anh hùng dân tộc lãnh đạo cuộc khởi nghĩa đánh đổ ách thống trị của nhà Đông Hán trong những năm 40–43 sau Công nguyên, giành lại độc lập, tự chủ cho dân tộc. Đền Hai Bà Trưng (đền Hạ Lôi) ở Mê Linh, Hà Nội, được xếp hạng di tích quốc gia đặc biệt (Quyết định 2383/QĐ-TTg ngày 09/12/2013).",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Đền Hai Bà Trưng",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hai-ba-trung-2970"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Nguồn không nêu năm sinh, năm mất nên không ghi."
+    ]
+  },
+  {
+    "id": "ly-thai-to",
+    "titleVi": "Lý Thái Tổ (Lý Công Uẩn)",
+    "role": "Vua đầu triều Lý, người dời đô về Thăng Long",
+    "description": "Lý Thái Tổ (Lý Công Uẩn) lên ngôi lập triều Lý và năm 1010 dời đô từ Hoa Lư về Thăng Long. Đền Đô (làng Cổ Pháp xưa, nay là Đình Bảng, theo nguồn) là đất phát tích và nơi thờ các vị vua triều Lý.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Khu lăng mộ và đền thờ các vị vua triều Lý",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983"
+      },
+      {
+        "name": "Thăng Long – Hà Nội (Cổng TTĐT Chính phủ) – The royal edict on the transfer of the capital, 1010 (tiếng Anh)",
+        "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Nguồn không nêu năm sinh, năm mất nên không ghi."
+    ]
+  },
+  {
+    "id": "tran-hung-dao",
+    "titleVi": "Trần Hưng Đạo (Trần Quốc Tuấn)",
+    "role": "Hưng Đạo Đại Vương, thiên tài quân sự nhà Trần",
+    "description": "Cục Di sản văn hóa gọi Hưng Đạo Đại Vương Trần Quốc Tuấn là vị anh hùng dân tộc, thiên tài quân sự. Đền Trần Hưng Đạo nằm trong Khu di tích Bạch Đằng, nơi ghi dấu chiến thắng đánh tan quân Nguyên Mông năm 1288; đền còn giữ 9 đạo sắc phong của các vua triều Nguyễn.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Bạch Đằng",
+        "url": "http://dsvh.gov.vn/di-tich-lich-su-bach-dang-2960"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Nguồn đã đọc không mô tả chi tiết vai trò chỉ huy của ông trong trận Bạch Đằng nên không khẳng định thêm; chưa có năm sinh, năm mất."
+    ]
+  },
+  {
+    "id": "quang-trung",
+    "titleVi": "Quang Trung – Nguyễn Huệ",
+    "role": "Hoàng đế nhà Tây Sơn (1753–1792)",
+    "description": "Quang Trung Hoàng đế (1753–1792), tên thật là Nguyễn Huệ, là vị hoàng đế thứ hai của nhà Tây Sơn. Ông cùng hai người anh em lãnh đạo khởi nghĩa Tây Sơn, đánh bại cuộc xâm lược của Xiêm La từ phía Nam và của nhà Thanh từ phía Bắc, và được sử gia đánh giá là có đóng góp quyết định cho sự nghiệp thống nhất đất nước.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Gò Đống Đa",
+        "url": "https://dsvh.gov.vn/go-dong-da-3285"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Năm sinh, năm mất lấy từ trang Cục Di sản văn hóa về Gò Đống Đa."
+    ]
+  },
+  {
+    "id": "ho-chi-minh",
+    "titleVi": "Chủ tịch Hồ Chí Minh",
+    "role": "Đọc Tuyên ngôn Độc lập ngày 2/9/1945",
+    "description": "Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc bản Tuyên ngôn Độc lập do Người soạn thảo, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+    "sources": [
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Tuyên ngôn độc lập năm 1945 khẳng định sức mạnh của lẽ phải và chính nghĩa",
+        "url": "https://bvhttdl.gov.vn/tuyen-ngon-doc-lap-nam-1945-khang-dinh-suc-manh-cua-le-phai-va-chinh-nghia-20201120135544662.htm"
+      },
+      {
+        "name": "Bộ Văn hóa, Thể thao và Du lịch – Quảng trường Ba Đình – Nơi ghi dấu tích lịch sử",
+        "url": "https://bvhttdl.gov.vn/quang-truong-ba-dinh-noi-ghi-dau-tich-lich-su-618112.htm"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Chưa có phần tiểu sử (năm sinh, năm mất, quá trình hoạt động) từ nguồn đã đọc nên chỉ ghi sự kiện năm 1945."
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+"use client";
+import { useMapStore } from "@/store/useMapStore";
+import { allLocations, hasPin } from "@/lib/locations";
+import { heightAt, lngLatToXZ } from "./VietnamMap";
+
+const items = allLocations.filter(hasPin);
+
+// Phải render sau khi địa hình đã nạp (prop ready) để pin đặt đúng độ cao.
+// Chuột: hover làm nổi bật, click mở. Cảm ứng: chạm lần 1 làm nổi bật, chạm lần 2 mở.
+export default function LandmarkMarkers({ ready, interactive }: { ready: boolean; interactive: boolean }) {
+  const hoveredId = useMapStore((s) => s.hoveredId);
+  const selectedId = useMapStore((s) => s.selectedId);
+  const { setHovered, setSelected } = useMapStore.getState();
+  if (!ready) return null;
+  return (
+    <group>
+      {items.map((l) => {
+        const { lat, lng } = l.coordinates!;
+        const { x, z } = lngLatToXZ(lng, lat);
+        const active = interactive && (hoveredId === l.id || selectedId === l.id);
+        return (
+          <group key={l.id} position={[x, heightAt(lng, lat), z]}>
+            <mesh position={[0, 0.06, 0]}>
+              <cylinderGeometry args={[0.004, 0.004, 0.12, 6]} />
+              <meshStandardMaterial color="#f7ebd3" />
+            </mesh>
+            <mesh position={[0, 0.13, 0]} scale={active ? 1.6 : 1}>
+              <sphereGeometry args={[0.03, 12, 12]} />
+              <meshStandardMaterial color={active ? "#f4b942" : "#b91f24"} emissive={active ? "#f4b942" : "#b91f24"} emissiveIntensity={active ? 0.8 : 0.4} />
+            </mesh>
+            {interactive && (
+              // Vùng bấm lớn hơn pin để dễ trỏ/chạm.
+              <mesh
+                position={[0, 0.1, 0]}
+                visible={false}
+                onPointerOver={(e) => {
+                  e.stopPropagation();
+                  setHovered(l.id);
+                  document.body.style.cursor = "pointer";
+                }}
+                onPointerOut={() => {
+                  setHovered(null);
+                  document.body.style.cursor = "";
+                }}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  const touch = (e.nativeEvent as PointerEvent).pointerType === "touch";
+                  if (touch && useMapStore.getState().hoveredId !== l.id) setHovered(l.id);
+                  else setSelected(l.id);
+                }}
+              >
+                <sphereGeometry args={[0.09, 8, 8]} />
+              </mesh>
+            )}
+          </group>
+        );
+      })}
+    </group>
+  );
+}
