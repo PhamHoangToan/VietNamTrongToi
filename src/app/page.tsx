@@ -1,11 +1,11 @@
 import Link from "next/link";
-import HeroCanvas from "@/components/3d/scenes/HeroCanvas";
+import FlagCanvas from "@/components/3d/scenes/FlagCanvas";
 
 export default function Home() {
   return (
     <main className="relative h-dvh w-full overflow-hidden">
-      <div className="absolute inset-0">
-        <HeroCanvas />
+      <div className="absolute inset-0 bg-gradient-to-b from-vn-deep to-vn-ocean">
+        <FlagCanvas />
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-24 z-10 px-6 text-center text-vn-cream drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]">
         <h1 className="text-4xl font-bold tracking-wide md:text-6xl">VIỆT NAM TRONG TÔI</h1>
