@@ -36,6 +36,8 @@ export interface ContentBase {
 }
 
 export interface LocationItem extends ContentBase {
+  /** Gợi ý không nêu tên, rút từ chính phần mô tả đã có nguồn; dùng cho trò đoán địa danh. */
+  clue?: string;
   category: LocationCategory;
   region: Region;
   /** null cho tới khi tọa độ được xác minh; không hiển thị marker khi null. */

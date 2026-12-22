@@ -270,5 +270,230 @@
       "gia-dinh-1698"
     ],
     "status": "CROSS_CHECKED"
+  },
+  {
+    "id": "q13",
+    "question": "Đặc khu quân sự Rừng Sác (mật danh T10) được Bộ Chỉ huy Miền quyết định thành lập vào ngày nào?",
+    "options": [
+      "15/4/1966",
+      "30/4/1975",
+      "2/7/1976",
+      "23/2/1868"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo Báo Văn hóa và Báo Nhân Dân, ngày 15/4/1966 Bộ Chỉ huy Miền quyết định thành lập Đặc khu quân sự Rừng Sác.",
+    "sources": [
+      {
+        "name": "Báo Văn hóa – Vang danh Rừng Sác: những chiến công hiển hách của Đoàn 10 Anh hùng",
+        "url": "https://baovanhoa.vn/chinh-tri/vang-danh-rung-sac-nhung-chien-cong-hien-hach-cua-doan-10-anh-hung-47310.html"
+      },
+      {
+        "name": "Báo Nhân Dân – Tự hào những chiến sĩ đặc công Rừng Sác",
+        "url": "https://nhandan.vn/tu-hao-nhung-chien-si-dac-cong-rung-sac-post876080.html"
+      }
+    ],
+    "basedOn": [
+      "rung-sac-1966"
+    ],
+    "status": "CROSS_CHECKED"
+  },
+  {
+    "id": "q14",
+    "question": "Căn cứ Rừng Sác ở Cần Giờ được xếp hạng di tích quốc gia theo quyết định nào?",
+    "options": [
+      "Quyết định 548/QĐ-TTg ngày 10/5/2012",
+      "Quyết định 2367/QĐ-TTg ngày 23/12/2015",
+      "Quyết định 101/2004/QĐ-BVHTT ngày 15/12/2004",
+      "Quyết định 1272/QĐ-TTg ngày 12/8/2009"
+    ],
+    "correctIndex": 2,
+    "explanation": "Danh sách di tích của Sở VHTT TP.HCM ghi Căn cứ Rừng Sác theo Quyết định số 101/2004/QĐ-BVHTT ngày 15/12/2004.",
+    "sources": [
+      {
+        "name": "Sở VHTT TP.HCM – Danh sách di tích đã xếp hạng (đến 20/4/2016)",
+        "url": "https://svhtt.hochiminhcity.gov.vn/tin-chi-tiet/-/chi-tiet/danh-sach-cac-cong-trinh-%C4%91ia-%C4%91iem-%C4%91a-%C4%91uoc-quyet-%C4%91inh-xep-hang-di-tich-tren-%C4%91ia-ban-thanh-pho-ho-chi-minh-%C4%91en-ngay-20-4-2016--20935-1.html"
+      }
+    ],
+    "basedOn": [
+      "rung-sac"
+    ],
+    "status": "CROSS_CHECKED"
+  },
+  {
+    "id": "q15",
+    "question": "Theo cổng du lịch của thành phố, Nhà thờ Đức Bà Sài Gòn được xây dựng trong giai đoạn nào?",
+    "options": [
+      "1877–1880",
+      "1920–1925",
+      "1950–1955",
+      "1800–1805"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cổng du lịch TP. Hồ Chí Minh ghi nhà thờ được xây từ năm 1877 đến 1880 theo đồ án của kiến trúc sư J. Bourard.",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh – Nhà thờ Đức Bà",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/nha-tho-duc-ba"
+      }
+    ],
+    "basedOn": [
+      "nha-tho-duc-ba-1877"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q16",
+    "question": "Bưu điện Trung tâm Sài Gòn nằm đối diện công trình nào?",
+    "options": [
+      "Dinh Độc Lập",
+      "Nhà thờ Đức Bà",
+      "Bến Nhà Rồng",
+      "Lăng Ông Bà Chiểu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Theo cổng du lịch thành phố, Bưu điện Trung tâm nằm đối diện Nhà thờ Đức Bà.",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh – Bưu điện Thành phố",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/buu-dien-thanh-pho"
+      }
+    ],
+    "basedOn": [
+      "buu-dien-1886"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q17",
+    "question": "Theo Cục Di sản văn hóa, địa đạo Củ Chi hình thành trong kháng chiến chống thực dân Pháp vào khoảng năm nào?",
+    "options": [
+      "Khoảng năm 1930",
+      "Khoảng năm 1948",
+      "Khoảng năm 1965",
+      "Khoảng năm 1975"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cục Di sản văn hóa ghi địa đạo Củ Chi hình thành khoảng năm 1948, sau đó được gia cố, mở rộng trong kháng chiến chống Mỹ.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Địa đạo Củ Chi",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-dao-cu-chi-1490"
+      }
+    ],
+    "basedOn": [
+      "cu-chi-1948"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q18",
+    "question": "Theo Cục Di sản văn hóa, Trại 2 – trại giam lớn và cổ nhất ở Côn Đảo – được xây từ năm nào?",
+    "options": [
+      "1862",
+      "1873",
+      "1945",
+      "1979"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cục Di sản văn hóa ghi Trại 2 được xây từ năm 1862; Cầu Tàu khởi dựng năm 1873.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Nhà tù Côn Đảo",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-nha-tu-con-dao-2956"
+      }
+    ],
+    "basedOn": [
+      "con-dao-1862"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q19",
+    "question": "Tháng 8/1925, hơn 1.000 công nhân của xưởng nào ở Sài Gòn bãi công dưới sự lãnh đạo của Công hội bí mật do Tôn Đức Thắng đứng đầu?",
+    "options": [
+      "Xưởng Ba Son",
+      "Xưởng dệt Nam Định",
+      "Nhà máy xi măng Hải Phòng",
+      "Xưởng cưa Bình Dương"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo Báo Nhân Dân, cuộc bãi công tháng 8/1925 của hơn 1.000 công nhân Xưởng Ba Son ủng hộ công nhân Trung Quốc là cuộc đấu tranh tiêu biểu nhất của Công hội bí mật.",
+    "sources": [
+      {
+        "name": "Báo Nhân Dân – Chủ tịch Tôn Đức Thắng – người cộng sản mẫu mực",
+        "url": "https://nhandan.vn/chu-tich-ton-duc-thang-nguoi-cong-san-mau-muc-nha-lanh-dao-noi-tieng-cua-cach-mang-viet-nam-post332812.html"
+      }
+    ],
+    "basedOn": [
+      "ton-duc-thang"
+    ],
+    "status": "CROSS_CHECKED"
+  },
+  {
+    "id": "q20",
+    "question": "Lăng Ông Bà Chiểu là khu lăng mộ và nơi thờ tự của ai?",
+    "options": [
+      "Nguyễn Hữu Cảnh",
+      "Tôn Đức Thắng",
+      "Lê Văn Duyệt",
+      "Võ Thị Sáu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Báo Sài Gòn Giải Phóng ghi Lăng Ông Bà Chiểu là nơi an táng và thờ tự Tả quân Lê Văn Duyệt, từng làm Tổng trấn thành Gia Định.",
+    "sources": [
+      {
+        "name": "Báo Sài Gòn Giải Phóng – Lăng Ông Bà Chiểu: chứng nhân lịch sử",
+        "url": "https://www.sggp.org.vn/lang-ong-ba-chieu-chung-nhan-lich-su-vung-dat-sai-gon-gia-dinh-xua-post501300.html"
+      }
+    ],
+    "basedOn": [
+      "lang-ong-ba-chieu",
+      "le-van-duyet"
+    ],
+    "status": "CROSS_CHECKED"
+  },
+  {
+    "id": "q21",
+    "question": "Nghị quyết 98/2023/QH15 của Quốc hội về cơ chế đặc thù phát triển TP. Hồ Chí Minh có hiệu lực từ ngày nào?",
+    "options": [
+      "1/8/2023",
+      "24/6/2023",
+      "19/2/2025",
+      "1/5/2025"
+    ],
+    "correctIndex": 0,
+    "explanation": "Điều 12 của nghị quyết ghi có hiệu lực từ ngày 1/8/2023. Nghị quyết được Quốc hội thông qua ngày 24/6/2023.",
+    "sources": [
+      {
+        "name": "Xây dựng chính sách, pháp luật (chinhphu.vn) – Toàn văn Nghị quyết 98/2023/QH15",
+        "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-thi-diem-co-che-chinh-sach-dac-thu-phat-trien-tp-hcm-119230707074903999.htm"
+      }
+    ],
+    "basedOn": [
+      "nq-98-2023"
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "id": "q22",
+    "question": "Nghị quyết 188/2025/QH15 của Quốc hội thí điểm các cơ chế đặc thù cho lĩnh vực nào ở Hà Nội và TP. Hồ Chí Minh?",
+    "options": [
+      "Phát triển đường sắt đô thị",
+      "Phát triển cảng biển",
+      "Bảo tồn di sản văn hóa",
+      "Phát triển nông nghiệp công nghệ cao"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nghị quyết 188/2025/QH15 ngày 19/2/2025 thí điểm cơ chế, chính sách đặc thù, đặc biệt để phát triển hệ thống mạng lưới đường sắt đô thị tại Hà Nội và TP. Hồ Chí Minh.",
+    "sources": [
+      {
+        "name": "Cổng thông tin Chính phủ – Nghị quyết số 188/2025/QH15",
+        "url": "https://vanban.chinhphu.vn/?docid=212948&pageid=27160"
+      }
+    ],
+    "basedOn": [
+      "nq-188-2025"
+    ],
+    "status": "VERIFIED"
   }
 ]
