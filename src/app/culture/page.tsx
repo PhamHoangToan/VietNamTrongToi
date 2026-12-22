@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import ModelCanvas from "@/components/3d/scenes/ModelCanvas";
 import ContentNotes from "@/components/ui/ContentNotes";
 import SourceList from "@/components/ui/SourceList";
@@ -23,6 +24,9 @@ const MODELS: Record<string, { url: string; label: string }[]> = {
 };
 
 export default function Page() {
+  // Báo trình duyệt tải trước mô hình đầu tiên (nằm ngay dưới phần đầu trang).
+  const first = allArtifacts.map((a) => MODELS[a.id]?.[0]?.url).find(Boolean);
+  if (first) preload(first, { as: "fetch", crossOrigin: "anonymous" });
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-6 pt-24 pb-12">
       <h1 className="text-3xl font-bold text-vn-gold">TP. Hồ Chí Minh trong văn hóa</h1>

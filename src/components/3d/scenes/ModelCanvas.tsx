@@ -2,7 +2,8 @@
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 
-const ModelViewer = dynamic(() => import("./ModelViewer"), {
+const loadViewer = () => import("./ModelViewer");
+const ModelViewer = dynamic(loadViewer, {
   ssr: false,
   loading: () => <div role="status" className="grid h-72 place-items-center text-sm text-vn-cream/60">Đang tải mô hình…</div>,
 });
@@ -12,10 +13,14 @@ const ModelViewer = dynamic(() => import("./ModelViewer"), {
 export default function ModelCanvas(props: { url: string; label: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  // Tải sẵn mã trình xem 3D ngay khi trang mở, để lúc cuộn tới chỉ còn chờ tệp mô hình.
+  useEffect(() => {
+    void loadViewer();
+  }, []);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "200px" });
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { rootMargin: "900px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);

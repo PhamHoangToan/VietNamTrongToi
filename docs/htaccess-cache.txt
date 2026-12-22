@@ -1,0 +1,21 @@
+# Gộp vào .htaccess của public_html trên tondev.top (LiteSpeed). Không ghi đè tệp .htaccess đang có.
+<IfModule mod_expires.c>
+  ExpiresActive On
+    ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType text/javascript "access plus 30 days"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+</IfModule>
+<IfModule mod_headers.c>
+  # Tên tệp trong /_next/static có mã băm nên cache lâu an toàn; HTML thì không cache lâu.
+  <FilesMatch "\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Mô hình .glb không có mã băm trong tên: cache 7 ngày để khi thay mô hình khách không giữ bản cũ quá lâu.
+  <FilesMatch "\.glb$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

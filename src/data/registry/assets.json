@@ -85,7 +85,7 @@
     "status": "PLACEHOLDER",
     "lastChecked": "2026-12-22",
     "format": "GLB",
-    "usageNotes": "Mô hình diễn họa áo dài. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+    "usageNotes": "Mô hình diễn họa áo dài. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI. Đã giản lược mesh còn 30% số mặt (gltf-transform simplify, khóa biên) để giảm từ 4,3 MB xuống 2,3 MB; chi tiết nếp vải nhỏ có thể mất. Bản gốc ở VIET_NAM_TRONG_TOI/ART-02."
   },
   {
     "id": "model-gom",
