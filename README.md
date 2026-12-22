@@ -127,10 +127,10 @@ Lưu trong LocalStorage của trình duyệt (khóa `vntt.messages.v1`), không 
 
 ## Triển khai
 
-`npm run deploy` dựng bản tĩnh (`STATIC_EXPORT=1`, thư mục `out/`) rồi tải lên hosting qua FTPS (`scripts/deploy.py`, chỉ dùng thư viện chuẩn của Python 3).
+`npm run deploy` dựng bản tĩnh (`STATIC_EXPORT=1`, thư mục `out/`), nén, tải lên cPanel bằng API, giải nén vào `public_html` rồi xóa zip tạm (`scripts/deploy.sh`, cần `curl`, `jq`, `zip`; cùng cách làm với script deploy của devai.id.vn).
 
-1. Trong cPanel, tạo tài khoản FTP, nên giới hạn thư mục vào `public_html`.
-2. Sao chép `.env.deploy.example` thành `.env.deploy` (đã `.gitignore`), điền `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PASS`.
-3. `npm run deploy:dry` để dựng và liệt kê số tệp mà không kết nối; `npm run deploy` để tải thật.
+1. Trong cPanel: Bảo mật, Quản lý Mã thông báo API, tạo token (chỉ hiện một lần).
+2. Sao chép `.env.deploy.example` thành `.env.deploy` (đã `.gitignore`), điền `CPANEL_HOST`, `CPANEL_USER`, `CPANEL_TOKEN`.
+3. `npm run deploy:build` chỉ đóng gói để kiểm tra, không kết nối; `npm run deploy` để đẩy lên thật.
 
-Script không xóa tệp cũ trên máy chủ và bỏ qua tệp `_next/static` không đổi. Đã thử với máy chủ FTPS cục bộ (lần 1 tải đủ 81 tệp, lần 2 bỏ qua 30 tệp không đổi); chưa thử với hosting thật. Tên miền phải trỏ đúng về máy chủ hosting thì site mới truy cập được. Với Vercel thì dùng `npm run build` bình thường, không cần script này.
+Zip tạm được tải vào `~/tmp` (ngoài thư mục web). Script không xóa tệp cũ trong `public_html`; giải nén ghi đè tệp trùng tên. Đã thử với máy chủ API giả cục bộ (kiểm tra tiêu đề xác thực, thứ tự upload, giải nén, xóa zip, và thoát lỗi khi sai token); chưa thử với cPanel thật. Với Vercel dùng `npm run build` bình thường.
