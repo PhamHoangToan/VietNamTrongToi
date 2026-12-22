@@ -47,7 +47,7 @@
     "license": null,
     "status": "MISSING",
     "lastChecked": "2026-12-21",
-    "usageNotes": "Chỉ có phạm vi bao quanh gần đúng (6°30'–12°00' B, 111°30'–117°20' Đ) trong src/data/geo/spratly.json, dùng đặt nhãn, không phải ranh giới. Chưa đọc được bảng tọa độ từng đảo từ nguồn chính thức (một số trang cổng thông tin không truy cập được từ máy này). Việc hiển thị từng đảo Trường Sa vẫn MISSING."
+    "usageNotes": "Chỉ có phạm vi bao quanh gần đúng (6°30'–12°00' B, 111°30'–117°20' Đ) trong src/data/geo/spratly.json, dùng đặt nhãn, không phải ranh giới. Chưa đọc được bảng tọa độ từng đảo từ nguồn chính thức (một số trang cổng thông tin không truy cập được từ máy này). Từ 2026-12-22 hiển thị 12 điểm là tâm các vùng đảo trong gói HDX admin1 (mã XSI), trạng thái UNVERIFIED: không đầy đủ, không có tên, không phải tọa độ chính thức từng đảo. Bảng tọa độ và tên từng đảo vẫn MISSING."
   },
   {
     "id": "terrain-dem",
