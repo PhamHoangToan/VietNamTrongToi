@@ -6,7 +6,7 @@ import spratly from "@/data/geo/spratly.json";
 import { lngLatToXZ } from "./VietnamMap";
 
 // Hoàng Sa: điểm theo tọa độ chính thức (từng đảo/đá/bãi). Không vẽ đa giác hay ranh giới biển.
-// Trường Sa: nhãn đặt tại tâm phạm vi nguồn nêu; các điểm là tâm 12 vùng đảo trong gói HDX (không đầy đủ, chưa có tên).
+// Trường Sa: nhãn đặt tại tâm phạm vi nguồn nêu; hình đảo vẽ từ 12 đa giác trong gói HDX (IslandMeshes, không đầy đủ, chưa có tên).
 const e = spratly.extent;
 export const ARCHIPELAGO_LABELS = [
   { text: "Quần đảo Hoàng Sa (Việt Nam)", ...lngLatToXZ(112.2, 16.7) },
@@ -36,7 +36,7 @@ export function LabelProjector({ labels }: { labels: React.RefObject<(HTMLElemen
 export default function ArchipelagoMarkers() {
   return (
     <group>
-      {[...paracel.features, ...spratly.features].map((f) => {
+      {paracel.features.map((f) => {
         const { x, z } = lngLatToXZ(f.lng, f.lat);
         return (
           <mesh key={f.id} position={[x, 0.03, z]}>
