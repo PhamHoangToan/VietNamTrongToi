@@ -1,6 +1,6 @@
 # Việt Nam trong tôi
 
-Website 3D tương tác giới thiệu đất nước, lịch sử, văn hóa và định hướng tương lai của Việt Nam.
+Website 3D tương tác về TP. Hồ Chí Minh (sau hợp nhất 2025): bản đồ, lịch sử, văn hóa và mục tiêu phát triển, mọi mục có nguồn.
 Khẩu hiệu: *Một hành trình – Ngàn sắc màu – Vạn niềm tự hào*.
 
 Đây là bản MVP. Trọng tâm của dự án là **tính trung thực của dữ liệu**: mọi nội dung đều có nguồn và trạng thái xác minh, không có gì được bịa.
@@ -31,7 +31,7 @@ Next.js 16 (App Router, `cacheComponents`), React 19, React Three Fiber + drei +
 | `/history` | 5 giai đoạn, 5 nhân vật |
 | `/culture` | 6 hiện vật, 6 chủ đề di sản phi vật thể |
 | `/future` | 4 chủ đề tương lai (chỉ mục tiêu, cam kết, kế hoạch chính thức) |
-| `/experience` | Quiz 20 câu, tường lời nhắn |
+| `/experience` | Quiz 12 câu, tường lời nhắn |
 | `/credits` | Ghi công, nguồn, giấy phép, dựng từ registry |
 
 ## Cấu trúc mã
@@ -75,7 +75,7 @@ Quy tắc khi thêm hoặc sửa nội dung:
 | `src/data/historical-timeline.json`, `historical-figures.json` | lịch sử |
 | `src/data/artifacts.json`, `culture.json` | văn hóa |
 | `src/data/future-vietnam.json` | tương lai |
-| `src/data/quiz.json` | 20 câu hỏi; `basedOn` chỉ rõ mục nội dung câu hỏi dựa vào |
+| `src/data/quiz.json` | 12 câu hỏi; `basedOn` chỉ rõ mục nội dung câu hỏi dựa vào |
 | `src/data/sample-messages.json` | 10 lời nhắn mẫu (`PLACEHOLDER`, do dự án soạn) |
 | `public/assets/data/hcm-units.geojson` | ranh giới 168 đơn vị hành chính cấp xã của TP. Hồ Chí Minh sau sáp nhập (hover hiện tên trên /space) |
 | `src/data/registry/*.json` | nguồn, giấy phép, trạng thái của mọi dữ liệu và tài nguyên |

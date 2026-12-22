@@ -2,14 +2,14 @@ import ContentNotes from "@/components/ui/ContentNotes";
 import SourceList from "@/components/ui/SourceList";
 import { futureTopics } from "@/lib/future";
 
-export const metadata = { title: "Việt Nam trong tương lai" };
+export const metadata = { title: "TP. Hồ Chí Minh trong tương lai" };
 
 export default function Page() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
-      <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong tương lai</h1>
+      <h1 className="text-3xl font-bold text-vn-gold">TP. Hồ Chí Minh trong tương lai</h1>
       <p className="mt-2 rounded bg-vn-cream/10 p-3 text-sm text-vn-cream/80">
-        Trang này chỉ nêu mục tiêu, cam kết và kế hoạch trong văn bản chính thức của Đảng, Quốc hội và Chính phủ. Đó là
+        Trang này chỉ nêu mục tiêu, cam kết và kế hoạch trong văn bản chính thức của Đảng và Chính phủ về TP. Hồ Chí Minh. Đó là
         điều được đặt ra, không phải kết quả đã đạt. Không có hình ảnh dự báo hay minh họa tưởng tượng.
       </p>
       <ul className="mt-6 space-y-5">

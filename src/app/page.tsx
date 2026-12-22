@@ -9,6 +9,7 @@ export default function Home() {
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-24 z-10 px-6 text-center text-vn-cream drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]">
         <h1 className="text-4xl font-bold tracking-wide md:text-6xl">VIỆT NAM TRONG TÔI</h1>
+        <p className="mt-2 text-lg font-bold tracking-wide md:text-2xl">TP. Hồ Chí Minh</p>
         <p className="mt-3 text-base font-medium md:text-xl">Một hành trình – Ngàn sắc màu – Vạn niềm tự hào</p>
         <Link
           href="/space"

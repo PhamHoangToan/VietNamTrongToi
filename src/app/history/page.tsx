@@ -3,7 +3,7 @@ import SourceList from "@/components/ui/SourceList";
 import { historyFigures, historyPeriods } from "@/lib/history";
 import { getLocation } from "@/lib/locations";
 
-export const metadata = { title: "Việt Nam trong lịch sử" };
+export const metadata = { title: "TP. Hồ Chí Minh trong lịch sử" };
 
 function Notes({ notes }: { notes: string[] }) {
   if (notes.length === 0) return null;
@@ -22,9 +22,9 @@ function Notes({ notes }: { notes: string[] }) {
 export default function Page() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
-      <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong lịch sử</h1>
+      <h1 className="text-3xl font-bold text-vn-gold">TP. Hồ Chí Minh trong lịch sử</h1>
       <p className="mt-2 text-sm text-vn-cream/70">
-        Năm giai đoạn và năm nhân vật tiêu biểu, mỗi mục kèm nguồn. Đây là phần chọn lọc, không phải toàn bộ lịch sử.
+        {historyPeriods.length} mốc và {historyFigures.length} nhân vật gắn với TP. Hồ Chí Minh, mỗi mục kèm nguồn. Đây là phần chọn lọc, không phải toàn bộ lịch sử.
       </p>
 
       <h2 className="mt-8 text-2xl font-bold text-vn-gold">Các giai đoạn</h2>

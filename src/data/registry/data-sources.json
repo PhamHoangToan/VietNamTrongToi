@@ -35,9 +35,9 @@
     "sourceName": "Wikidata, OpenStreetMap (Nominatim), Wikipedia (chỉ tham khảo)",
     "sourceUrl": "https://www.wikidata.org/",
     "license": "Wikidata CC0; OSM ODbL (cần ghi công © OpenStreetMap contributors); Wikipedia CC BY-SA",
-    "status": "UNVERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Tọa độ 8 địa danh trong src/data/locations.json (trường coordinatesStatus). 7 địa danh CROSS_CHECKED (các nguồn lệch tối đa 0,03 đến 0,81 km); Vịnh Hạ Long UNVERIFIED (nguồn lệch 13,7 km, không hiển thị). CHƯA đọc nguồn chính thức: UNESCO chặn truy cập tự động (Cloudflare, không vượt qua), Cục Di sản văn hóa chưa tra được. Wikidata của Thăng Long lấy từ OSM nên không độc lập. Trạng thái CROSS_CHECKED ở đây dựa trên các nguồn cộng đồng, cần đối chiếu UNESCO trước khi công bố."
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-22",
+    "usageNotes": "Tọa độ 4 địa danh (Côn Đảo, Bến Nhà Rồng, Củ Chi, Dinh Độc Lập) đối chiếu Wikidata/OSM, lệch tối đa 0,41 km (Củ Chi). Điểm đại diện, chưa đọc nguồn chính thức nêu tọa độ."
   },
   {
     "id": "content-history",
@@ -45,9 +45,9 @@
     "sourceName": "Cục Di sản văn hóa (dsvh.gov.vn); Bộ VHTTDL; Cổng TTĐT Chính phủ (bản tiếng Anh về Chiếu dời đô)",
     "sourceUrl": "https://dsvh.gov.vn/",
     "license": "Chưa đọc điều khoản sử dụng từng trang; nội dung diễn đạt lại kèm liên kết nguồn.",
-    "status": "VERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Mỗi mục có nguồn riêng. Văn Lang/Hùng Vương là truyền thuyết. Không ghi năm sinh, năm mất khi nguồn đã đọc không nêu (trừ Quang Trung). Không có số quân. Giai đoạn 1945–1975 mới có 1945. Chưa đối chiếu sử liệu gốc."
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-22",
+    "usageNotes": "5 mốc và 3 nhân vật gắn với TP.HCM. Các mốc 1698, 1911, 1976, 2025 lấy từ báo chí và cổng thông tin tỉnh, chưa đọc nghị quyết gốc (Nghị quyết 202/2025/QH15, 1685/NQ-UBTVQH15). Mốc 30/4/1975 và Võ Thị Sáu lấy từ trang chính thức của di tích/Cục Di sản."
   },
   {
     "id": "content-landmarks",
@@ -56,8 +56,8 @@
     "sourceUrl": "https://dsvh.gov.vn/",
     "license": "Chưa đọc điều khoản sử dụng của từng trang; nội dung được diễn đạt lại ngắn gọn kèm liên kết nguồn, không sao chép nguyên văn.",
     "status": "VERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Mỗi địa danh có nguồn riêng trong locations.json. Chưa đối chiếu UNESCO (bị Cloudflare chặn truy cập tự động). Các trang UBND huyện Củ Chi và Hà Giang không truy cập được. Số liệu khác nhau giữa nguồn (Lũng Cú, Củ Chi, Hạ Long) được ghi trong contentNotes. Lũng Cú dựa trên báo Biên phòng và ANTV, không phải cơ quan di sản, nên chưa nêu việc xếp hạng. Đền Hùng: chưa đọc nguồn về ghi danh UNESCO 2012 nên chưa đưa vào."
+    "lastChecked": "2026-12-22",
+    "usageNotes": "4 địa danh. Côn Đảo: Cục Di sản văn hóa + Quyết định 548/QĐ-TTg (đọc trực tiếp). Củ Chi, Dinh Độc Lập: nội dung cũ đã xác minh. Bến Nhà Rồng: CROSS_CHECKED, chưa đọc văn bản xếp hạng nên không nêu cấp xếp hạng."
   },
   {
     "id": "content-culture",
@@ -66,8 +66,8 @@
     "sourceUrl": "https://dsvh.gov.vn/",
     "license": "Chưa đọc điều khoản sử dụng từng trang; nội dung diễn đạt lại kèm liên kết nguồn.",
     "status": "CROSS_CHECKED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "5/6 hiện vật VERIFIED; thuyền thúng UNVERIFIED (chưa có nguồn chính thức, không hiển thị như sự thật). 6 chủ đề văn hóa lấy từ một bài tổng hợp của Bộ VHTTDL, chưa đối chiếu UNESCO (bị Cloudflare chặn). Chưa có hình ảnh hoặc mô hình 3D nào (xem assets.json)."
+    "lastChecked": "2026-12-22",
+    "usageNotes": "4 mục: Nghinh Ông Cần Giờ, Khai Hạ – Cầu An, Lân Sư Rồng người Hoa ở TP.HCM, Đờn ca tài tử Nam Bộ (di sản vùng Nam Bộ). Nguồn báo chí; chưa đọc quyết định gốc của Bộ VHTTDL; trang UNESCO bị CAPTCHA nên không dùng. 3 biểu tượng chung (nón lá, áo dài, đàn bầu) được gắn nhãn không riêng TP.HCM; trống đồng, gốm Bát Tràng, thuyền thúng đã gỡ."
   },
   {
     "id": "content-future",
@@ -75,9 +75,9 @@
     "sourceName": "Cổng TTĐT Chính phủ (toàn văn Nghị quyết Đại hội XIII, Nghị quyết 57-NQ/TW, Nghị quyết 172/2024/QH15; bài VGP về COP26)",
     "sourceUrl": "https://baochinhphu.vn/",
     "license": "Văn bản của cơ quan nhà nước; nội dung diễn đạt lại kèm liên kết, chưa đọc điều khoản sử dụng từng trang.",
-    "status": "VERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Chỉ nêu mục tiêu, cam kết, kế hoạch trong văn bản chính thức; không nêu kết quả thực hiện vì chưa đọc số liệu. Chủ đề net zero chỉ dựa trên một bài tóm tắt của VGP, nên chỉ nêu cam kết 2050 và Quyết định 2157/QĐ-TTg. Không có hình ảnh dự báo hay minh họa."
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-22",
+    "usageNotes": "2 văn bản: Nghị quyết Đại hội Đảng bộ TP.HCM lần I (30 chỉ tiêu, từ hcmcpv.org.vn) và Quyết định 1711/QĐ-TTg (từ Báo Nhân Dân). Chưa đọc văn bản gốc; quy hoạch phê duyệt trước hợp nhất. Chỉ là mục tiêu."
   },
   {
     "id": "content-quiz",
@@ -85,8 +85,8 @@
     "sourceName": "Tự soạn từ nội dung đã xác minh của dự án (xem trường basedOn trong quiz.json)",
     "sourceUrl": null,
     "license": "Do dự án soạn; nguồn dữ kiện là các trang đã liệt kê cho từng mục.",
-    "status": "VERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Mỗi câu có đáp án, lời giải và nguồn lấy từ mục nội dung tương ứng. Chưa có người ngoài dự án rà soát câu chữ và độ khó."
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-22",
+    "usageNotes": "12 câu, mỗi câu dựa vào mục nội dung đã có nguồn (basedOn). Câu dựa vào nguồn báo chí để trạng thái CROSS_CHECKED."
   }
 ]

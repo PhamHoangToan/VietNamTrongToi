@@ -4,7 +4,7 @@ import SourceList from "@/components/ui/SourceList";
 import { allArtifacts, cultureTopics } from "@/lib/culture";
 import { isConfirmed, statusLabelVi } from "@/lib/verification";
 
-export const metadata = { title: "Việt Nam trong văn hóa" };
+export const metadata = { title: "TP. Hồ Chí Minh trong văn hóa" };
 
 // Mô hình do dự án tự dựng bằng Blender (scripts/models/build_models.py), chỉ mang tính diễn họa.
 const MODELS: Record<string, string> = {
@@ -19,12 +19,12 @@ const MODELS: Record<string, string> = {
 export default function Page() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-6 pt-24 pb-12">
-      <h1 className="text-3xl font-bold text-vn-gold">Việt Nam trong văn hóa</h1>
+      <h1 className="text-3xl font-bold text-vn-gold">TP. Hồ Chí Minh trong văn hóa</h1>
       <p className="mt-2 text-sm text-vn-cream/70">
-        Sáu hiện vật và sáu chủ đề di sản, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; cả sáu hiện vật có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
+        {allArtifacts.length} biểu tượng văn hóa chung của Việt Nam (không riêng TP. Hồ Chí Minh) và {cultureTopics.length} di sản gắn với thành phố hoặc vùng Nam Bộ, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; các biểu tượng có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold text-vn-gold">Hiện vật</h2>
+      <h2 className="mt-8 text-2xl font-bold text-vn-gold">Biểu tượng văn hóa Việt Nam</h2>
       <ul className="mt-4 space-y-4">
         {allArtifacts.map((a) => {
           const ok = isConfirmed(a.status);

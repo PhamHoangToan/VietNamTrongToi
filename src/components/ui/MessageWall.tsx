@@ -60,7 +60,7 @@ export default function MessageWall() {
           />
         </label>
         <label className="block text-sm">
-          Lời nhắn gửi Việt Nam
+          Lời nhắn gửi TP. Hồ Chí Minh
           <textarea
             value={text}
             maxLength={MAX_TEXT}

@@ -8,7 +8,7 @@
     "status": "VERIFIED",
     "lastChecked": "2026-12-21",
     "format": "GLB hoặc dựng runtime",
-    "usageNotes": "Không phải tệp GLB; lưới địa hình tạo trong trình duyệt. Hoàng Sa là 36 điểm, Trường Sa chỉ có nhãn. Ranh giới hành chính, không phải ranh giới biển."
+    "usageNotes": "Không phải tệp GLB; lưới địa hình tạo trong trình duyệt, chỉ phạm vi TP. Hồ Chí Minh sau hợp nhất. Ranh giới hành chính, không phải ranh giới biển."
   },
   {
     "id": "model-trong-dong",
@@ -19,7 +19,7 @@
     "status": "PLACEHOLDER",
     "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Trống đồng), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
+    "usageNotes": "Mô hình diễn họa đơn giản (Trống đồng), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/. Đã gỡ khỏi trang Văn hóa vì không gắn riêng với TP.HCM; tệp còn trong kho."
   },
   {
     "id": "model-non-la",
@@ -52,7 +52,7 @@
     "status": "PLACEHOLDER",
     "lastChecked": "2026-12-21",
     "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Gốm Bát Tràng, hình bình), không phải bản quét hay bản sao chính xác của hiện vật; dải màu lam chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
+    "usageNotes": "Mô hình diễn họa đơn giản (Gốm Bát Tràng, hình bình), không phải bản quét hay bản sao chính xác của hiện vật; dải màu lam chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/. Đã gỡ khỏi trang Văn hóa vì không gắn riêng với TP.HCM; tệp còn trong kho."
   },
   {
     "id": "model-dan-bau",
@@ -74,7 +74,7 @@
     "status": "MISSING",
     "lastChecked": null,
     "format": "GLB",
-    "usageNotes": "Chưa bắt đầu."
+    "usageNotes": "Đã gỡ khỏi phạm vi TP.HCM."
   },
   {
     "id": "model-landmarks",

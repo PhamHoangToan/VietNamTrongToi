@@ -1,95 +1,95 @@
 [
   {
-    "id": "van-lang",
-    "titleVi": "Nhà nước Văn Lang và các vua Hùng",
-    "period": "Thời kỳ dựng nước (theo truyền thuyết)",
-    "description": "Theo Cục Di sản văn hóa, vùng Phong Châu, nay thuộc Phú Thọ, vốn là đất đế đô của Nhà nước Văn Lang; trong tâm thức dân tộc, đây là vùng đất Tổ, cái nôi và cội nguồn của cộng đồng các dân tộc Việt Nam. Đền Hùng trên núi Nghĩa Lĩnh là nơi thờ các vua Hùng.",
+    "id": "gia-dinh-1698",
+    "titleVi": "Năm 1698: Nguyễn Hữu Cảnh kinh lược vùng đất phương Nam",
+    "period": "Năm 1698",
+    "description": "Năm 1698, chúa Nguyễn cử Thống soái Nguyễn Hữu Cảnh vào kinh lược vùng đất phương Nam, đặt nền móng hình thành đô thị Sài Gòn.",
     "sources": [
       {
-        "name": "Cục Di sản văn hóa – Di tích lịch sử Đền Hùng",
-        "url": "https://dsvh.gov.vn/di-tich-lich-su-den-hung-2939"
+        "name": "Viettimes – Vì sao Sài Gòn – Gia Định được đổi tên thành TP. Hồ Chí Minh",
+        "url": "https://viettimes.vn/vi-sao-sai-gon-gia-dinh-duoc-doi-ten-thanh-tp-ho-chi-minh-post197231.html"
       }
     ],
-    "status": "VERIFIED",
+    "status": "CROSS_CHECKED",
     "contentNotes": [
-      "Đây là nội dung truyền thuyết và truyền thống dân tộc, không có năm tháng cụ thể trong nguồn nên không ghi mốc thời gian.",
-      "Chưa đối chiếu với tài liệu khảo cổ học."
-    ],
-    "relatedLocationId": "den-hung"
-  },
-  {
-    "id": "ly-1010",
-    "titleVi": "Nhà Lý dời đô về Thăng Long (1010)",
-    "period": "1009–1225 (triều Lý)",
-    "description": "Triều Lý (1009–1225) bắt đầu khi Lý Thái Tổ (Lý Công Uẩn) lên ngôi; năm 1010 ông dời đô từ Hoa Lư về Thăng Long. Triều Lý trải qua 8 đời vua, truyền ngôi 216 năm, được Cục Di sản văn hóa mô tả là giai đoạn nhà nước phong kiến độc lập tự chủ, vững mạnh.",
-    "sources": [
-      {
-        "name": "Cục Di sản văn hóa – Khu lăng mộ và đền thờ các vị vua triều Lý",
-        "url": "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983"
-      },
-      {
-        "name": "Thăng Long – Hà Nội (Cổng TTĐT Chính phủ) – The royal edict on the transfer of the capital, 1010 (tiếng Anh)",
-        "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm"
-      }
-    ],
-    "status": "VERIFIED",
-    "contentNotes": [
-      "Thời điểm chính xác trong năm 1010 chưa được đối chiếu với sử liệu gốc; các tài liệu khác nhau có thể ghi khác nhau."
-    ],
-    "relatedLocationId": "thang-long"
-  },
-  {
-    "id": "tran-bach-dang-1288",
-    "titleVi": "Chiến thắng Bạch Đằng đánh tan quân Nguyên Mông (1288)",
-    "period": "Năm 1288 (triều Trần)",
-    "description": "Khu di tích Bạch Đằng, nằm ở thị xã Quảng Yên, thành phố Uông Bí, tỉnh Quảng Ninh theo bài nguồn, ghi dấu chiến thắng của quân dân nhà Trần đánh tan quân Nguyên Mông ngày 9/4/1288 (8/3 âm lịch). Dấu tích còn lại gồm các bãi cọc Yên Giang, Vạn Muối, Má Ngựa và đền Trần Hưng Đạo.",
-    "sources": [
-      {
-        "name": "Cục Di sản văn hóa – Di tích lịch sử Bạch Đằng",
-        "url": "http://dsvh.gov.vn/di-tich-lich-su-bach-dang-2960"
-      }
-    ],
-    "status": "VERIFIED",
-    "contentNotes": [
-      "Bài nguồn ghi vị trí khu di tích ở thị xã Quảng Yên, thành phố Uông Bí, tỉnh Quảng Ninh; đơn vị hành chính có thể đã thay đổi."
+      "Nguồn là báo điện tử; chưa đối chiếu với sử liệu hoặc cổng thông tin chính thức của thành phố."
     ],
     "relatedLocationId": null
   },
   {
-    "id": "tay-son-1789",
-    "titleVi": "Chiến thắng Ngọc Hồi – Đống Đa (1789)",
-    "period": "Mùa xuân năm Kỷ Dậu 1789 (Tây Sơn)",
-    "description": "Mùa xuân năm Kỷ Dậu (1789), Hoàng đế Quang Trung đại phá quân Thanh; Gò Đống Đa là một trong các bãi chiến trường. Chiến thắng này chặn đứng ý định xâm chiếm Đại Việt của nhà Thanh dưới thời Càn Long. Phong trào Tây Sơn chấm dứt cuộc phân tranh giữa nhà Trịnh và nhà Nguyễn, và nhiều học giả đánh giá đây là chiến công lớn nhất của Quang Trung.",
+    "id": "ra-di-1911",
+    "titleVi": "5/6/1911: Nguyễn Tất Thành ra đi từ Bến Nhà Rồng",
+    "period": "Ngày 5/6/1911",
+    "description": "Từ bến cảng Nhà Rồng, người thanh niên Nguyễn Tất Thành ra đi tìm đường cứu nước. Năm 1941, sau 30 năm hoạt động ở nước ngoài, Người trở về lãnh đạo cách mạng trong nước.",
     "sources": [
       {
-        "name": "Cục Di sản văn hóa – Gò Đống Đa",
-        "url": "https://dsvh.gov.vn/go-dong-da-3285"
+        "name": "Cổng thông tin tỉnh Hà Tĩnh – Tròn 113 năm ngày Chủ tịch Hồ Chí Minh ra đi tìm đường cứu nước",
+        "url": "https://hatinh.gov.vn/vi/bai-viet/tron-113-nam-ngay-chu-tich-ho-chi-minh-ra-di-tim-duong-cuu-nuoc"
       }
     ],
-    "status": "VERIFIED",
+    "status": "CROSS_CHECKED",
+    "contentNotes": [],
+    "relatedLocationId": "ben-nha-rong"
+  },
+  {
+    "id": "dat-ten-1976",
+    "titleVi": "2/7/1976: Quốc hội đặt tên Thành phố Hồ Chí Minh",
+    "period": "Ngày 2/7/1976",
+    "description": "Sau ngày 30/4/1975, tỉnh Gia Định và Đô thành Sài Gòn sáp nhập thành thành phố Sài Gòn – Gia Định. Tại kỳ họp thứ nhất, Quốc hội khóa VI, ngày 2/7/1976, Quốc hội ra nghị quyết đặt tên thành phố là Thành phố Hồ Chí Minh.",
+    "sources": [
+      {
+        "name": "Viettimes – Vì sao Sài Gòn – Gia Định được đổi tên thành TP. Hồ Chí Minh",
+        "url": "https://viettimes.vn/vi-sao-sai-gon-gia-dinh-duoc-doi-ten-thanh-tp-ho-chi-minh-post197231.html"
+      },
+      {
+        "name": "VOV – Từ Sài Gòn – Gia Định đến Thành phố Hồ Chí Minh, một quyết nghị lịch sử",
+        "url": "https://vov.vn/chinh-tri/tu-sai-gon-gia-dinh-den-thanh-pho-ho-chi-minh-mot-quyet-nghi-lich-su-post1311252.vov"
+      },
+      {
+        "name": "Báo SGGP – 45 năm rực rỡ tên vàng Thành phố Hồ Chí Minh",
+        "url": "https://www.sggp.org.vn/45-nam-ruc-ro-ten-vang-thanh-pho-ho-chi-minh-743057.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
     "contentNotes": [
-      "Nguồn không nêu số quân hay số ngày giao chiến nên không đưa vào; các nguồn khác nhau ghi khác nhau."
+      "Chưa đọc toàn văn nghị quyết của Quốc hội; nội dung lấy từ ba bài báo và đối chiếu lẫn nhau."
     ],
     "relatedLocationId": null
   },
   {
-    "id": "doc-lap-1945",
-    "titleVi": "Cách mạng Tháng Tám và Tuyên ngôn Độc lập (1945)",
-    "period": "Tháng 8 – 2/9/1945",
-    "description": "Ngày 19/8/1945, người dân Hà Nội giành chính quyền. Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa. Tuyên ngôn mở đầu kỷ nguyên độc lập, tự do của Việt Nam sau 80 năm bị thực dân Pháp đô hộ, theo Bộ Văn hóa, Thể thao và Du lịch.",
+    "id": "dinh-doc-lap-1975",
+    "titleVi": "30/4/1975: Dinh Độc Lập",
+    "period": "Ngày 30/4/1975",
+    "description": "Ngày 30/4/1975, xe tăng của Lữ đoàn 203 tiến vào Dinh Độc Lập; Tổng thống Dương Văn Minh tuyên bố đầu hàng vô điều kiện, đánh dấu chấm dứt cuộc chiến tranh và mở đầu thời kỳ thống nhất đất nước (theo trang chính thức của di tích).",
     "sources": [
       {
-        "name": "Bộ Văn hóa, Thể thao và Du lịch – Tuyên ngôn độc lập năm 1945 khẳng định sức mạnh của lẽ phải và chính nghĩa",
-        "url": "https://bvhttdl.gov.vn/tuyen-ngon-doc-lap-nam-1945-khang-dinh-suc-manh-cua-le-phai-va-chinh-nghia-20201120135544662.htm"
-      },
-      {
-        "name": "Bộ Văn hóa, Thể thao và Du lịch – Quảng trường Ba Đình – Nơi ghi dấu tích lịch sử",
-        "url": "https://bvhttdl.gov.vn/quang-truong-ba-dinh-noi-ghi-dau-tich-lich-su-618112.htm"
+        "name": "Di tích lịch sử Dinh Độc Lập – History of Independence Palace",
+        "url": "https://dinhdoclap.gov.vn/en/history-of-the-independent-palace/"
       }
     ],
     "status": "VERIFIED",
+    "contentNotes": [],
+    "relatedLocationId": "dinh-doc-lap"
+  },
+  {
+    "id": "hop-nhat-2025",
+    "titleVi": "Năm 2025: hợp nhất TP. Hồ Chí Minh, Bình Dương và Bà Rịa – Vũng Tàu",
+    "period": "Năm 2025",
+    "description": "Sau hợp nhất, TP. Hồ Chí Minh có 168 đơn vị hành chính cấp xã, gồm 113 phường, 54 xã và đặc khu Côn Đảo (theo báo chí). Số 168 đơn vị trùng với bộ ranh giới HDX mà dự án dùng để vẽ bản đồ.",
+    "sources": [
+      {
+        "name": "Báo Đại biểu Nhân dân – Chi tiết 168 đơn vị hành chính cấp xã của TP. Hồ Chí Minh sau hợp nhất",
+        "url": "https://daibieunhandan.vn/chi-tiet-168-don-vi-hanh-chinh-cap-xa-cua-tp-ho-chi-minh-sau-hop-nhat-10371821.html"
+      },
+      {
+        "name": "HDX – Viet Nam administrative boundaries (CC BY-IGO)",
+        "url": "https://data.humdata.org/"
+      }
+    ],
+    "status": "CROSS_CHECKED",
     "contentNotes": [
-      "Chỉ ghi các sự kiện năm 1945; các giai đoạn kháng chiến sau đó (đến 30/4/1975) chưa có nguồn đã đọc nên chưa đưa vào."
+      "Chưa đọc nghị quyết gốc (Nghị quyết 202/2025/QH15, Nghị quyết 1685/NQ-UBTVQH15) nên chưa dẫn số hiệu như nguồn trực tiếp.",
+      "Diện tích: bộ HDX ghi 6.746,9 km², báo chí ghi khoảng 6.772 km²; chưa giải thích được chênh lệch khoảng 0,4%."
     ],
     "relatedLocationId": null
   }

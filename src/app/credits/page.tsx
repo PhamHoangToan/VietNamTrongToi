@@ -52,8 +52,9 @@ export default function Page() {
         <h2 className="font-bold text-vn-gold">Lưu ý về bản đồ</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>Đường viền đất liền là ranh giới hành chính, không phải ranh giới chủ quyền trên biển.</li>
-          <li>Hoàng Sa hiển thị bằng 36 điểm theo bảng tọa độ của Ủy ban nhân dân huyện Hoàng Sa; không vẽ thêm hình dạng đảo.</li>
-          <li>Trường Sa chỉ có nhãn vùng. Chưa có bảng tọa độ từng đảo từ nguồn chính thức đã đọc.</li>
+          <li>Bản đồ chỉ thể hiện TP. Hồ Chí Minh sau hợp nhất năm 2025 (168 đơn vị cấp xã, gồm đặc khu Côn Đảo); không thể hiện các vùng khác của cả nước.</li>
+          <li>Diện tích theo bộ ranh giới HDX là 6.746,9 km², báo chí ghi khoảng 6.772 km²; chưa giải thích được chênh lệch khoảng 0,4%.</li>
+          <li>Bộ dữ liệu không phân biệt phường, xã, đặc khu và không cho biết đơn vị thuộc tỉnh cũ nào; trang không suy đoán.</li>
           <li>Độ cao đã được làm trơn và phóng đại nên chỉ mang tính minh họa.</li>
         </ul>
       </section>
@@ -65,7 +66,7 @@ export default function Page() {
             Địa hình: produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH
             2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
           </li>
-          <li>Ranh giới đất liền: HDX / FAO, giấy phép CC BY-IGO.</li>
+          <li>Ranh giới TP. Hồ Chí Minh: HDX, giấy phép CC BY-IGO.</li>
           <li>Tọa độ địa danh có đối chiếu với © OpenStreetMap contributors (ODbL) và Wikidata (CC0).</li>
         </ul>
       </section>
