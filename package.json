@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy": "STATIC_EXPORT=1 next build && python3 scripts/deploy.py",
+    "deploy:dry": "STATIC_EXPORT=1 next build && python3 scripts/deploy.py --dry-run"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

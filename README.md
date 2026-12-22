@@ -127,4 +127,10 @@ Lưu trong LocalStorage của trình duyệt (khóa `vntt.messages.v1`), không 
 
 ## Triển khai
 
-Chưa triển khai. Dự kiến Vercel; `npm run build` đã tạo toàn bộ trang tĩnh.
+`npm run deploy` dựng bản tĩnh (`STATIC_EXPORT=1`, thư mục `out/`) rồi tải lên hosting qua FTPS (`scripts/deploy.py`, chỉ dùng thư viện chuẩn của Python 3).
+
+1. Trong cPanel, tạo tài khoản FTP, nên giới hạn thư mục vào `public_html`.
+2. Sao chép `.env.deploy.example` thành `.env.deploy` (đã `.gitignore`), điền `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PASS`.
+3. `npm run deploy:dry` để dựng và liệt kê số tệp mà không kết nối; `npm run deploy` để tải thật.
+
+Script không xóa tệp cũ trên máy chủ và bỏ qua tệp `_next/static` không đổi. Đã thử với máy chủ FTPS cục bộ (lần 1 tải đủ 81 tệp, lần 2 bỏ qua 30 tệp không đổi); chưa thử với hosting thật. Tên miền phải trỏ đúng về máy chủ hosting thì site mới truy cập được. Với Vercel thì dùng `npm run build` bình thường, không cần script này.

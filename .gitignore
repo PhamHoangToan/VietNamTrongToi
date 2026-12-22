@@ -43,3 +43,6 @@ next-env.d.ts
 # dữ liệu thô tải bằng scripts/data/fetch_raw.sh
 /scripts/data/raw/
 /vietnam-trong-toi-site.zip
+
+# thông tin triển khai (mật khẩu FTP)
+.env.deploy
