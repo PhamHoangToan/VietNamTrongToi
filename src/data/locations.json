@@ -311,5 +311,59 @@
       "Số liệu số trận đánh lấy từ một bài báo, chưa đối chiếu nguồn thứ hai.",
       "Địa danh hành chính trong quyết định là theo thời điểm 2004 (xã Long Hòa, huyện Cần Giờ)."
     ]
+  },
+  {
+    "id": "lang-ong-ba-chieu",
+    "titleVi": "Lăng Ông Bà Chiểu (Lăng Lê Văn Duyệt)",
+    "description": "Lăng Ông Bà Chiểu là khu lăng mộ và nơi thờ tự Tả quân Lê Văn Duyệt (1764–1832), người từng làm Tổng trấn Gia Định thành (1812–1815 và 1820–1832). Sau khi ông mất năm 1832, khu lăng mộ ở vùng Bà Chiểu được nhân dân gìn giữ, thờ phụng và trở thành địa điểm tín ngưỡng, văn hóa quan trọng của người dân Nam Bộ. Theo danh sách của Sở VHTT TP.HCM, lăng ở số 1 đường Vũ Tùng (tên phường theo thời điểm lập danh sách).",
+    "sources": [
+      {
+        "name": "Sở VHTT TP.HCM – Danh sách di tích đã xếp hạng (đến 20/4/2016)",
+        "url": "https://svhtt.hochiminhcity.gov.vn/tin-chi-tiet/-/chi-tiet/danh-sach-cac-cong-trinh-%C4%91ia-%C4%91iem-%C4%91a-%C4%91uoc-quyet-%C4%91inh-xep-hang-di-tich-tren-%C4%91ia-ban-thanh-pho-ho-chi-minh-%C4%91en-ngay-20-4-2016--20935-1.html"
+      },
+      {
+        "name": "Báo Sài Gòn Giải Phóng – Lễ giỗ lần thứ 194 Đức Tả quân Lê Văn Duyệt",
+        "url": "https://www.sggp.org.vn/le-gio-lan-thu-194-duc-ta-quan-le-van-duyet-tai-lang-ong-ba-chieu-post870988.html"
+      },
+      {
+        "name": "Báo Sài Gòn Giải Phóng – Lăng Ông Bà Chiểu: chứng nhân lịch sử",
+        "url": "https://www.sggp.org.vn/lang-ong-ba-chieu-chung-nhan-lich-su-vung-dat-sai-gon-gia-dinh-xua-post501300.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.8019,
+      "lng": 106.697
+    },
+    "significance": "Theo danh sách của Sở VHTT TP.HCM, Lăng Lê Văn Duyệt là di tích quốc gia (nhóm kiến trúc nghệ thuật), xếp hạng theo Quyết định 1288-VH/QĐ ngày 16/11/1988.",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap (Nominatim) – Lăng Ông Bà Chiểu",
+        "url": "https://www.openstreetmap.org/?mlat=10.8018318&mlon=106.6970008#map=18/10.8018318/106.6970008"
+      },
+      {
+        "name": "Wikidata Q7818628",
+        "url": "https://www.wikidata.org/wiki/Q7818628"
+      },
+      {
+        "name": "Wikipedia tiếng Việt (chỉ tham khảo) – Lăng Ông (Bà Chiểu)",
+        "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_%C3%94ng_(B%C3%A0_Chi%E1%BB%83u)"
+      }
+    ],
+    "coordinateCheck": {
+      "maxDistanceKm": 0.03,
+      "note": "",
+      "officialSourceRead": false
+    },
+    "contentNotes": [
+      "Báo Sài Gòn Giải Phóng (bài lễ giỗ) ghi lăng được Bộ Văn hóa công nhận ngày 6/12/1989, khác với ngày 16/11/1988 trong danh sách của Sở VHTT; trang theo danh sách chính thức và chưa đối chiếu văn bản gốc.",
+      "Số liệu 1764–1832 và các nhiệm kỳ Tổng trấn lấy từ báo điện tử, chưa đối chiếu sử liệu gốc.",
+      "Lễ hội Khai hạ – Cầu an có liên quan đến lăng nhưng chưa có nguồn đã đọc ghi rõ nên trang không nêu."
+    ]
   }
 ]
