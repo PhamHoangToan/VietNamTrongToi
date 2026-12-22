@@ -46,5 +46,48 @@
     "contentNotes": [
       "Nguồn đã đọc chỉ nêu vị trí phần mộ; chưa có tiểu sử nên trang không ghi năm sinh, năm mất."
     ]
+  },
+  {
+    "id": "ton-duc-thang",
+    "titleVi": "Tôn Đức Thắng",
+    "role": "Người lãnh đạo Công hội bí mật Sài Gòn, bãi công Ba Son năm 1925",
+    "description": "Theo Báo Nhân Dân, khoảng cuối năm 1920 Tôn Đức Thắng cùng một số công nhân lập Công hội bí mật ở Sài Gòn, tổ chức công hội đầu tiên của giai cấp công nhân Việt Nam. Dưới sự lãnh đạo của ông, tháng 8/1925 hơn 1.000 công nhân Xưởng Ba Son bãi công ủng hộ công nhân Trung Quốc, phản đối sự câu kết giữa thực dân Pháp và chính quyền Tưởng Giới Thạch. Theo Bảo tàng Lịch sử quốc gia, ông bị bắt và chịu gần 17 năm tù ở Khám Lớn Sài Gòn và Côn Đảo.",
+    "sources": [
+      {
+        "name": "Báo Nhân Dân – Chủ tịch Tôn Đức Thắng – người cộng sản mẫu mực",
+        "url": "https://nhandan.vn/chu-tich-ton-duc-thang-nguoi-cong-san-mau-muc-nha-lanh-dao-noi-tieng-cua-cach-mang-viet-nam-post332812.html"
+      },
+      {
+        "name": "Bảo tàng Lịch sử quốc gia – Kỷ niệm 125 năm ngày sinh Chủ tịch Tôn Đức Thắng",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/14822/ky-niem-125-nam-ngay-sinh-chu-tich-ton-djuc-thang-20-8-1888-20-8-2013-nguoi-cong-san-mau-muc-cua-giai-cap-cong-nhan-viet-nam.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "contentNotes": [
+      "Hai nguồn là báo điện tử và trang của bảo tàng; chưa đối chiếu sử liệu gốc.",
+      "Cuộc bãi công Ba Son năm 1912 chỉ xuất hiện trong chú thích ảnh nên trang không ghi chi tiết."
+    ]
+  },
+  {
+    "id": "le-van-duyet",
+    "titleVi": "Lê Văn Duyệt",
+    "role": "Tổng trấn Gia Định thành, người được thờ ở Lăng Ông Bà Chiểu",
+    "description": "Lê Văn Duyệt (1764–1832) là công thần triều Nguyễn, phục vụ hai đời vua Gia Long và Minh Mạng. Theo Báo Sài Gòn Giải Phóng, ông làm Tổng trấn Gia Định thành từ năm 1812 đến 1815 và từ 1820 đến 1832. Khu lăng mộ và nơi thờ ông ở Bà Chiểu (Lăng Ông Bà Chiểu) được xem là di tích lịch sử – văn hóa cấp quốc gia.",
+    "sources": [
+      {
+        "name": "Báo Sài Gòn Giải Phóng – Lễ giỗ lần thứ 194 Đức Tả quân Lê Văn Duyệt",
+        "url": "https://www.sggp.org.vn/le-gio-lan-thu-194-duc-ta-quan-le-van-duyet-tai-lang-ong-ba-chieu-post870988.html"
+      },
+      {
+        "name": "VietnamPlus (TTXVN) – Tưởng nhớ công ơn Đức Thượng công Tả quân Lê Văn Duyệt",
+        "url": "https://www.vietnamplus.vn/tphcm-tuong-nho-cong-on-cua-duc-thuong-cong-ta-quan-le-van-duyet/813161.vnp"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "contentNotes": [
+      "Năm công nhận di tích khác nhau giữa các nguồn (1988 hoặc 6/12/1989) nên trang không ghi năm.",
+      "Hai nguồn là báo điện tử; chưa đối chiếu sử liệu gốc hoặc quyết định công nhận.",
+      "Lăng Ông Bà Chiểu chưa có trong danh sách địa danh trên bản đồ nên không có pin."
+    ]
   }
 ]
