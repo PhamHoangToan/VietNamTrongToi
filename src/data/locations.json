@@ -172,5 +172,132 @@
     "contentNotes": [
       "Nội dung lấy từ trang chính thức của Di tích lịch sử Dinh Độc Lập (bản tiếng Anh), đã được diễn đạt lại bằng tiếng Việt."
     ]
+  },
+  {
+    "id": "nha-tho-duc-ba",
+    "titleVi": "Nhà thờ Đức Bà Sài Gòn",
+    "description": "Nhà thờ Chính tòa Đức Mẹ Vô nhiễm nguyên tội (Nhà thờ Đức Bà) được xây từ năm 1877 đến 1880 theo đồ án của kiến trúc sư J. Bourard, dùng gạch đỏ chở từ Marseille. Công trình theo phong cách Romanesque – Gothic, gạch trần không tô, có hai tháp chuông cao gần 60 m và nằm ở số 1 Công xã Paris, đối diện Bưu điện Trung tâm. Nhà thờ đang được trùng tu lớn từ năm 2017.",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh (hello.hochiminhcity.gov.vn) – Nhà thờ Đức Bà",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/nha-tho-duc-ba"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "landmark",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.7797,
+      "lng": 106.6991
+    },
+    "significance": null,
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.06,
+      "note": "",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap (Nominatim) – Nhà thờ Đức Bà Sài Gòn",
+        "url": "https://www.openstreetmap.org/?mlat=10.7797331&mlon=106.6990387#map=18/10.7797331/106.6990387"
+      },
+      {
+        "name": "Wikidata Q428129",
+        "url": "https://www.wikidata.org/wiki/Q428129"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral_Basilica_of_Saigon"
+      }
+    ],
+    "contentNotes": [
+      "Nội dung lấy từ một trang của cổng du lịch thành phố (bản tiếng Anh), diễn đạt lại bằng tiếng Việt; chưa đối chiếu với nguồn thứ hai đã đọc.",
+      "Không thấy công trình trong danh sách di tích đã xếp hạng của Sở VHTT đến 20/4/2016; chưa kiểm tra danh sách mới hơn nên trang không nêu cấp xếp hạng.",
+      "Mốc 1863 xuất hiện trong một số nguồn tổng hợp; theo một bài báo (chưa đọc kỹ) đó là nhà thờ gỗ trước đây, nên trang chỉ ghi mốc 1877–1880."
+    ]
+  },
+  {
+    "id": "buu-dien-thanh-pho",
+    "titleVi": "Bưu điện Trung tâm Sài Gòn",
+    "description": "Bưu điện Trung tâm Sài Gòn (Bưu điện Thành phố) được xây dựng khoảng năm 1886–1891, là một trong những công trình kiến trúc Pháp tiêu biểu của thành phố. Tòa nhà màu vàng có mặt tiền trang trí, đồng hồ lớn và sảnh mái vòm khung thép, vẫn giữ chức năng bưu chính đến nay. Bưu điện ở số 2 Công xã Paris, đối diện Nhà thờ Đức Bà. Trên tường sảnh có hai bản đồ cổ: bản đồ \"Sài Gòn và vùng phụ cận\" (1892) và bản đồ đường dây điện tín Nam Kỳ – Campuchia (1936).",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh (hello.hochiminhcity.gov.vn) – Bưu điện Thành phố",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/buu-dien-thanh-pho"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "landmark",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.78,
+      "lng": 106.7
+    },
+    "significance": null,
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateCheck": {
+      "maxDistanceKm": 0.01,
+      "note": "",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap (Nominatim) – Bưu điện Trung tâm Sài Gòn",
+        "url": "https://www.openstreetmap.org/?mlat=10.7799557&mlon=106.6999921#map=18/10.7799557/106.6999921"
+      },
+      {
+        "name": "Wikidata Q2227270",
+        "url": "https://www.wikidata.org/wiki/Q2227270"
+      },
+      {
+        "name": "Wikipedia (chỉ tham khảo)",
+        "url": "https://en.wikipedia.org/wiki/Saigon_Central_Post_Office"
+      }
+    ],
+    "contentNotes": [
+      "Nội dung lấy từ một trang của cổng du lịch thành phố, ghi \"khoảng\" 1886–1891.",
+      "Trang không nêu người thiết kế: các nguồn khác ghi Villedieu và Foulhoux, một số nguồn ghi Gustave Eiffel; chưa thống nhất.",
+      "Không thấy công trình trong danh sách di tích đã xếp hạng của Sở VHTT đến 20/4/2016; chưa kiểm tra danh sách mới hơn nên trang không nêu cấp xếp hạng."
+    ]
+  },
+  {
+    "id": "rung-sac",
+    "titleVi": "Căn cứ (Chiến khu) Rừng Sác, Cần Giờ",
+    "description": "Căn cứ Rừng Sác là di tích lịch sử cấp quốc gia ở vùng rừng ngập mặn Cần Giờ. Ngày 15/4/1966, Bộ Chỉ huy Miền ra quyết định thành lập Đặc khu quân sự Rừng Sác (mật danh T10, sau đổi tên thành Đoàn 10 đặc công Rừng Sác), nhiệm vụ chính là án ngữ đường thủy chiến lược trên sông Lòng Tàu. Theo Báo Văn hóa, trong 9 năm (1966–1975) Đoàn 10 đã đánh gần 600 trận lớn nhỏ.",
+    "sources": [
+      {
+        "name": "Sở Văn hóa và Thể thao TP.HCM – Danh sách công trình, địa điểm đã xếp hạng di tích (đến 20/4/2016)",
+        "url": "https://svhtt.hochiminhcity.gov.vn/tin-chi-tiet/-/chi-tiet/danh-sach-cac-cong-trinh-%C4%91ia-%C4%91iem-%C4%91a-%C4%91uoc-quyet-%C4%91inh-xep-hang-di-tich-tren-%C4%91ia-ban-thanh-pho-ho-chi-minh-%C4%91en-ngay-20-4-2016--20935-1.html"
+      },
+      {
+        "name": "Báo Văn hóa – Vang danh Rừng Sác: những chiến công hiển hách của Đoàn 10 Anh hùng",
+        "url": "https://baovanhoa.vn/chinh-tri/vang-danh-rung-sac-nhung-chien-cong-hien-hach-cua-doan-10-anh-hung-47310.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": null,
+    "significance": "Căn cứ Rừng Sác được xếp hạng di tích quốc gia theo Quyết định 101/2004/QĐ-BVHTT ngày 15/12/2004 (theo danh sách của Sở VHTT TP.HCM, ghi địa điểm xã Long Hòa, huyện Cần Giờ khi đó).",
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "MISSING",
+    "coordinateCheck": {
+      "maxDistanceKm": 5.0,
+      "note": "Chưa có tọa độ chính xác của khu di tích. Các điểm tìm được không khớp nhau (cách nhau khoảng 5 km): OSM ghi \"Rừng Sác\" ở khoảng 10,397°B 106,912°Đ (là vùng rừng chung) và Đền tưởng niệm AHLS Rừng Sác ở khoảng 10,410°B 106,956°Đ (là công trình khác).",
+      "officialSourceRead": false
+    },
+    "coordinateSources": [],
+    "contentNotes": [
+      "Chưa đặt pin trên bản đồ vì chưa có tọa độ được xác minh. Cần nguồn chính thức nêu vị trí khu di tích (ví dụ Ban quản lý Khu di tích Địa đạo Củ Chi, đơn vị quản lý theo danh sách của Sở VHTT).",
+      "Tên trong danh sách chính thức là \"Căn cứ Rừng Sác\"; báo chí gọi là \"Chiến khu Rừng Sác\" hoặc \"Khu di tích lịch sử chiến khu Rừng Sác\"; hai tên chỉ cùng một di tích theo các nguồn đã đọc.",
+      "Số liệu số trận đánh lấy từ một bài báo, chưa đối chiếu nguồn thứ hai.",
+      "Địa danh hành chính trong quyết định là theo thời điểm 2004 (xã Long Hòa, huyện Cần Giờ)."
+    ]
   }
 ]
