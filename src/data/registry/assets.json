@@ -119,5 +119,16 @@
     "lastChecked": "2026-12-22",
     "format": "GLB",
     "usageNotes": "Hai mô hình. Ảnh tham chiếu của ART-05 thuộc bản quyền báo/trang nguồn, chỉ dùng để tham chiếu, không đưa lên web. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+  },
+  {
+    "id": "model-con-dao",
+    "dataType": "Nhà tù Côn Đảo: sa bàn, Trại 2, chuồng cọp, Cầu Tàu, Hàng Dương (ART-06)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); đường bao từ © OpenStreetMap contributors",
+    "sourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "Đường bao OSM theo ODbL; mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Phục dựng minh họa, không phải bản đo đạc. Ảnh di tích chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh."
   }
 ]

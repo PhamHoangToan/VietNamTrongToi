@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect } from "react";
 import { useMapStore } from "@/store/useMapStore";
 import { allLocations, categoryLabel, getLocation, hasPin, regionLabel } from "@/lib/locations";
@@ -71,6 +72,11 @@ export default function LocationPanel() {
           <p className="mt-4 text-sm leading-relaxed text-vn-cream/90">
             {loc.description && isConfirmed(loc.status) ? loc.description : "Chưa có nội dung mô tả được kiểm chứng."}
           </p>
+          {loc.id === "con-dao" && (
+            <Link href="/con-dao" className="mt-3 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
+              Xem mô hình 3D
+            </Link>
+          )}
           {loc.significance && isConfirmed(loc.status) && (
             <section className="mt-3 text-sm">
               <h3 className="font-bold">Ý nghĩa, xếp hạng</h3>
