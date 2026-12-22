@@ -9,7 +9,7 @@ const TERRAIN_META = "/assets/data/vn-terrain.json";
 
 const CENTER = { lng: 106, lat: 16 };
 const SCALE = 0.35; // đơn vị scene trên mỗi độ
-const HEIGHT_EXAGGERATION = 0.35; // độ cao tối đa (3200 m) -> 0.35 đơn vị; đã phóng đại để nhìn thấy núi
+const HEIGHT_EXAGGERATION = 0.45; // độ cao tối đa (3200 m) -> 0.35 đơn vị; đã phóng đại để nhìn thấy núi
 
 export const lngLatToXZ = (lng: number, lat: number) => ({
   x: (lng - CENTER.lng) * SCALE,
@@ -69,10 +69,10 @@ async function buildTerrain(): Promise<THREE.BufferGeometry> {
   sampler = { px, w, h, west: meta.bounds.west, north: meta.bounds.north, res: meta.resolutionDeg };
 
   const stops: [number, THREE.Color][] = [
-    [0, new THREE.Color("#4f9a6a")],
-    [0.12, new THREE.Color("#0e5b46")],
-    [0.35, new THREE.Color("#b9a35a")],
-    [0.6, new THREE.Color("#8b5738")],
+    [0, new THREE.Color("#8fd16a")],
+    [0.12, new THREE.Color("#3f9a55")],
+    [0.35, new THREE.Color("#d8c26a")],
+    [0.6, new THREE.Color("#a8693f")],
     [1, new THREE.Color("#f7ebd3")],
   ];
 

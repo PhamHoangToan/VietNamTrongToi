@@ -43,12 +43,12 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
       <Canvas dpr={[1, 1.5]} camera={CAMERA}>
         <color attach="background" args={["#bfeaf0"]} />
         <fog attach="fog" args={["#bfeaf0", 18, 45]} />
-        <ambientLight intensity={0.7} />
-        <directionalLight position={[6, 10, 4]} intensity={1.4} />
+        <ambientLight intensity={0.85} />
+        <directionalLight position={[6, 10, 4]} intensity={1.7} />
         {/* Mặt biển */}
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}>
           <planeGeometry args={[80, 80]} />
-          <meshStandardMaterial color="#087b8c" roughness={0.6} />
+          <meshStandardMaterial color="#0a4f66" roughness={0.6} />
         </mesh>
         <VietnamMap onStatus={setMapStatus} />
         <ArchipelagoMarkers />
