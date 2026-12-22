@@ -1,4 +1,4 @@
-"""Dựng 2 mô hình DIỄN HỌA đơn giản (trống đồng, nón lá) và xuất GLB.
+"""Dựng các mô hình DIỄN HỌA đơn giản (trống đồng, nón lá) và xuất GLB.
 Không phải bản quét hay bản sao chính xác của hiện vật nào; hoa văn chỉ mang tính gợi hình.
 Dùng: blender -b -P scripts/models/build_models.py -- public/assets/models/artifacts
 """
@@ -203,9 +203,36 @@ def gom_bat_trang():
     export(parts, "gom-bat-trang.glb")
 
 
+def thuyen_thung():
+    reset()
+    bamboo = mat("tre", (0.55, 0.38, 0.2, 1), 0.0, 0.8)
+    tar = mat("dau", (0.12, 0.08, 0.05, 1), 0.0, 0.6)
+    # thuyền tròn đan tre, quét dầu: đáy tròn, thành loe, miệng có vành
+    prof = [(0.0, 0.0), (0.35, 0.02), (0.60, 0.12), (0.76, 0.30), (0.82, 0.52), (0.84, 0.56), (0.80, 0.56),
+            (0.78, 0.50), (0.72, 0.30), (0.56, 0.14), (0.0, 0.10)]
+    hull = revolve("ThuyenThung", prof, 64)
+    hull.data.materials.append(bamboo)
+    parts = [hull]
+    # vành miệng và các gờ nan đan quanh thân (diễn họa)
+    rim = revolve("vanh", [(0.80, 0.545), (0.86, 0.545), (0.86, 0.585), (0.80, 0.585)], 64)
+    rim.data.materials.append(tar)
+    parts.append(rim)
+    for z, r in ((0.22, 0.70), (0.34, 0.78), (0.45, 0.815)):
+        g = revolve("gờ", [(r - 0.01, z - 0.012), (r + 0.012, z - 0.012), (r + 0.012, z + 0.012), (r - 0.01, z + 0.012)], 64)
+        g.data.materials.append(tar)
+        parts.append(g)
+    # mái chèo gác ngang miệng thuyền
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.018, depth=1.6, location=(0.1, 0.0, 0.66), rotation=(0, math.pi / 2, 0))
+    prim(None, bamboo, parts)
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0.98, 0.0, 0.66), scale=(0.3, 0.14, 0.015))
+    prim(None, bamboo, parts)
+    export(parts, "thuyen-thung.glb")
+
+
 trong_dong()
 non_la()
 ao_dai()
 dan_bau()
 gom_bat_trang()
+thuyen_thung()
 print("xong ->", OUT)

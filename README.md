@@ -77,6 +77,7 @@ Quy tắc khi thêm hoặc sửa nội dung:
 | `src/data/future-vietnam.json` | tương lai |
 | `src/data/quiz.json` | 20 câu hỏi; `basedOn` chỉ rõ mục nội dung câu hỏi dựa vào |
 | `src/data/sample-messages.json` | 10 lời nhắn mẫu (`PLACEHOLDER`, do dự án soạn) |
+| `public/assets/data/vn-provinces.geojson` | ranh giới 34 tỉnh, thành phố hiện hành (hover hiện tên tỉnh trên /space) |
 | `src/data/geo/paracel.json` | 36 điểm Hoàng Sa từ bảng tọa độ của UBND huyện Hoàng Sa |
 | `src/data/geo/spratly.json` | Trường Sa: chỉ có phạm vi vùng, chưa có tọa độ từng đảo |
 | `src/data/registry/*.json` | nguồn, giấy phép, trạng thái của mọi dữ liệu và tài nguyên |
@@ -99,6 +100,7 @@ Thêm vào `quiz.json` với 4 lựa chọn, `correctIndex`, lời giải, ngu�
   cd scripts/data
   ./fetch_raw.sh                # tải HDX admin0 và 63 ô Copernicus DEM vào scripts/data/raw (không đưa vào git)
   python3 build_mainland.py     # -> public/assets/data/vn-mainland.geojson
+  python3 build_provinces.py    # -> public/assets/data/vn-provinces.geojson (34 tỉnh, thành)
   python3 build_terrain.py      # -> vn-terrain.png, vn-terrain.json
   ```
 

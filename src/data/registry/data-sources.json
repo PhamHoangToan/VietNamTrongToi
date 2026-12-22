@@ -10,6 +10,16 @@
     "usageNotes": "Đã tải gói GeoJSON (77 MB) từ HDX; dùng lớp admin0 (VNM) để lọc đất liền: giữ 36 vùng đất có diện tích từ khoảng 4,5 km2, đơn giản hóa 0,004 độ, ra public/assets/data/vn-mainland.geojson (58 KB). Nguồn: Cục Đo đạc, Bản đồ và Thông tin địa lý (Bộ Nông nghiệp và Môi trường), FAO công bố. Chỉ là ranh giới hành chính; không dùng làm biên giới quốc gia hay ranh giới biển. Đã bỏ các đảo nhỏ do lọc diện tích."
   },
   {
+    "id": "geo-vn-provinces",
+    "dataType": "Ranh giới 34 tỉnh, thành phố hiện hành",
+    "sourceName": "HDX – Viet Nam Subnational Administrative Boundaries",
+    "sourceUrl": "https://data.humdata.org/dataset/cod-ab-vnm",
+    "license": "CC BY-IGO (theo metadata HDX, đọc 2026-12-21)",
+    "status": "CROSS_CHECKED",
+    "lastChecked": "2026-12-22",
+    "usageNotes": "Lấy lớp admin1 trong cùng gói HDX (phiên bản cập nhật 18/12/2026) gồm 34 đơn vị; tên đối chiếu với danh sách 11 đơn vị giữ nguyên và 23 đơn vị hình thành sau sắp xếp trong Nghị quyết 202/2025/QH15 (nguồn tin: Báo Đại biểu Nhân dân, 17/06/2025), script dừng nếu tên lệch. Giữ polygon từ khoảng 4,5 km2, đơn giản hóa chung 0,004 độ để biên giữa các tỉnh khớp nhau, ra vn-provinces.geojson (khoảng 300 KB). Là ranh giới hành chính, không phải ranh giới biển; đảo xa bờ không vẽ theo tỉnh. Chưa đối chiếu với văn bản gốc của Nghị quyết hay bản đồ chính thức khác. Đã kiểm tra 7 pin địa danh đều rơi đúng tỉnh hiện hành."
+  },
+  {
     "id": "geo-vn-odv",
     "dataType": "GeoJSON bờ biển / hành chính (đối chiếu)",
     "sourceName": "Open Development Vietnam",

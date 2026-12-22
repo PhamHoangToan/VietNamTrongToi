@@ -8,6 +8,8 @@ import LocationPanel from "@/components/ui/LocationPanel";
 import Clouds from "@/components/3d/effects/Clouds";
 import VietnamMap from "@/components/3d/maps/VietnamMap";
 import LandmarkMarkers from "@/components/3d/maps/LandmarkMarkers";
+import ProvinceBorders from "@/components/3d/maps/ProvinceBorders";
+import { useMapStore } from "@/store/useMapStore";
 import ArchipelagoMarkers, { ARCHIPELAGO_LABELS, LabelProjector } from "@/components/3d/maps/ArchipelagoMarkers";
 
 // Hằng số ngoài component để R3F không áp lại vị trí camera mỗi lần render.
@@ -25,6 +27,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
   const [mapStatus, setMapStatus] = useState<"loading" | "ready" | "missing">("loading");
   const [webgl] = useState(hasWebGL);
   const labels = useRef<(HTMLElement | null)[]>([]);
+  const province = useMapStore((s) => s.province);
 
   if (!webgl) {
     return (
@@ -48,6 +51,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         </mesh>
         <VietnamMap onStatus={setMapStatus} />
         <ArchipelagoMarkers />
+        <ProvinceBorders ready={mapStatus === "ready"} interactive={interactive} />
         <LandmarkMarkers ready={mapStatus === "ready"} interactive={interactive} />
         <LabelProjector labels={labels} />
         <Clouds />
@@ -67,8 +71,13 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
           {l.text}
         </span>
       ))}
+      {interactive && province && (
+        <p role="status" className="pointer-events-none absolute left-1/2 top-24 -translate-x-1/2 rounded bg-vn-deep/90 px-3 py-1.5 text-sm font-medium text-vn-gold md:top-20">
+          {province}
+        </p>
+      )}
       <p className="pointer-events-none absolute bottom-3 left-3 max-w-xs rounded bg-vn-deep/80 px-3 py-2 text-[11px] leading-snug text-vn-cream/90">
-        Nguồn dữ liệu: ranh giới đất liền HDX/FAO (CC BY-IGO); độ cao Copernicus DEM; tọa độ Hoàng Sa từ Cổng TTĐT TP Đà Nẵng; tọa độ địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Trường Sa: chưa có tọa độ từng đảo. Ranh giới hành chính, không phải ranh giới biển.
+        Nguồn dữ liệu: ranh giới đất liền và 34 tỉnh, thành phố HDX/FAO (CC BY-IGO; danh sách theo Nghị quyết 202/2025/QH15); độ cao Copernicus DEM; tọa độ Hoàng Sa từ Cổng TTĐT TP Đà Nẵng; tọa độ địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Trường Sa: chưa có tọa độ từng đảo. Ranh giới hành chính, không phải ranh giới biển.
       </p>
       {mapStatus === "missing" && (
         <p role="status" className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 rounded bg-vn-deep/80 px-4 py-2 text-sm text-vn-cream">
