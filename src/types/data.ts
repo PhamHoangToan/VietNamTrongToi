@@ -87,7 +87,14 @@ export interface QuizQuestion {
   status: VerificationStatus;
 }
 
+export interface FutureMilestone {
+  year: number;
+  when: string;
+  text: string;
+}
+
 export interface FutureTopic extends ContentBase {
+  milestones?: FutureMilestone[];
   docType: string;
   /** Chỉ là mục tiêu, cam kết, kế hoạch chính thức; không phải kết quả đã đạt. */
   officialTargets: string[];

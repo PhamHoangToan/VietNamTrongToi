@@ -1,5 +1,6 @@
 import ContentNotes from "@/components/ui/ContentNotes";
 import SourceList from "@/components/ui/SourceList";
+import FutureTimeline from "@/components/ui/FutureTimeline";
 import { futureTopics } from "@/lib/future";
 
 export const metadata = { title: "TP. Hồ Chí Minh trong tương lai" };
@@ -12,9 +13,13 @@ export default function Page() {
         Trang này chỉ nêu mục tiêu, cam kết và kế hoạch trong văn bản chính thức của Đảng và Chính phủ về TP. Hồ Chí Minh. Đó là
         điều được đặt ra, không phải kết quả đã đạt. Không có hình ảnh dự báo hay minh họa tưởng tượng.
       </p>
-      <ul className="mt-6 space-y-5">
+      <FutureTimeline
+        items={futureTopics.flatMap((t) => (t.milestones ?? []).map((m) => ({ ...m, topicId: t.id, topicTitle: t.titleVi })))}
+      />
+      <h2 className="mt-8 text-2xl font-bold text-vn-gold">Các văn bản</h2>
+      <ul className="mt-4 space-y-5">
         {futureTopics.map((t) => (
-          <li key={t.id} className="rounded bg-vn-deep/70 p-4">
+          <li key={t.id} id={t.id} className="scroll-mt-24 rounded bg-vn-deep/70 p-4">
             <p className="text-xs font-bold text-vn-gold">{t.docType}</p>
             <h2 className="text-xl font-bold">{t.titleVi}</h2>
             <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">{t.description}</p>
