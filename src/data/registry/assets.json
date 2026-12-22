@@ -74,7 +74,7 @@
     "status": "PLACEHOLDER",
     "lastChecked": "2026-12-22",
     "format": "GLB",
-    "usageNotes": "Mô hình diễn họa trống đồng. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+    "usageNotes": "Đã gỡ khỏi trang Văn hóa theo yêu cầu của chủ dự án; mô hình vẫn nằm ở VIET_NAM_TRONG_TOI/ART-01."
   },
   {
     "id": "model-ao-dai",

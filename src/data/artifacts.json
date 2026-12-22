@@ -1,32 +1,5 @@
 [
   {
-    "id": "trong-dong-dong-son",
-    "titleVi": "Trống đồng Đông Sơn (ví dụ: trống đồng Ngọc Lũ)",
-    "origin": "Văn hóa Đông Sơn",
-    "description": "Trống đồng Ngọc Lũ thuộc loại H1 theo phân loại Heger, màu xanh xám, gồm mặt, tang, thân và chân. Giữa mặt trống đúc nổi ngôi sao 14 cánh, từ tâm ra có 16 vành hoa văn; tang trống phình, trang trí hình thuyền, người, chim. Kích thước: đường kính mặt 79,3 cm, đường kính chân 80 cm, cao 63 cm. Trống được phát hiện khoảng năm 1893–1894 khi đắp đê ở xã Như Trác (Hà Nam), thờ ở đình làng Ngọc Lũ rồi được Viện Viễn Đông Bác Cổ mua lại; từ năm 1958 được lưu giữ và trưng bày tại Bảo tàng Lịch sử quốc gia.",
-    "significance": "Theo Cục Di sản văn hóa và Bảo tàng Lịch sử quốc gia, đây là hiện vật tiêu biểu nhất của văn hóa Đông Sơn. Trống vừa là nhạc khí dùng trong lễ hội, lễ mai táng, vừa là biểu tượng quyền lực của tầng lớp thống trị thời Hùng Vương dựng nước.",
-    "sources": [
-      {
-        "name": "Cục Di sản văn hóa – Trống đồng Ngọc Lũ",
-        "url": "https://dsvh.gov.vn/trong-dong-ngoc-lu-3014"
-      },
-      {
-        "name": "Bảo tàng Lịch sử quốc gia – Giới thiệu bảo vật quốc gia: Trống đồng Ngọc Lũ",
-        "url": "https://baotanglichsu.vn/vi/Articles/1001/13602/gioi-thieu-bao-vat-quoc-gia-1-trong-djong-ngoc-lu-hien-vat-tieu-bieu-nhat-cua-nen-van-hoa-djong-son.html"
-      }
-    ],
-    "status": "VERIFIED",
-    "contentNotes": [
-      "Biểu tượng văn hóa chung của Việt Nam, không riêng TP. Hồ Chí Minh.",
-      "Mục này mô tả một chiếc trống cụ thể (Ngọc Lũ), không đại diện cho mọi trống Đông Sơn.",
-      "Niên đại của trống chưa được nêu trong các trang đã đọc, nên không ghi.",
-      "Việc trống là bảo vật quốc gia có trong kết quả tìm kiếm, nhưng chưa đọc văn bản quyết định nên không ghi số quyết định.",
-      "Năm mua lại: trang bảo tàng ghi ngày 15/11/1902; một số tài liệu khác ghi 1903."
-    ],
-    "imagePath": null,
-    "modelPath": null
-  },
-  {
     "id": "ao-dai",
     "titleVi": "Áo dài",
     "origin": "Việt Nam; Huế có tri thức may, mặc áo dài được ghi danh",
