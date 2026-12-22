@@ -1,53 +1,23 @@
 [
   {
     "id": "geo-vn-admin",
-    "dataType": "GeoJSON ranh giới hành chính",
+    "dataType": "Ranh giới TP. Hồ Chí Minh (admin1) sau sáp nhập",
     "sourceName": "HDX – Viet Nam Subnational Administrative Boundaries",
     "sourceUrl": "https://data.humdata.org/dataset/cod-ab-vnm",
     "license": "CC BY-IGO (theo metadata HDX, đọc 2026-12-21)",
     "status": "VERIFIED",
     "lastChecked": "2026-12-21",
-    "usageNotes": "Đã tải gói GeoJSON (77 MB) từ HDX; dùng lớp admin0 (VNM) để lọc đất liền: giữ 36 vùng đất có diện tích từ khoảng 4,5 km2, đơn giản hóa 0,004 độ, ra public/assets/data/vn-mainland.geojson (58 KB). Nguồn: Cục Đo đạc, Bản đồ và Thông tin địa lý (Bộ Nông nghiệp và Môi trường), FAO công bố. Chỉ là ranh giới hành chính; không dùng làm biên giới quốc gia hay ranh giới biển. Đã bỏ các đảo nhỏ do lọc diện tích."
+    "usageNotes": "Gói GeoJSON HDX (FAO/DSMGI). Bản đồ chỉ dùng lớp admin1 'TP. Hồ Chí Minh' (VNM.032, valid_from 2026-02-18, cập nhật 2026-12-18) làm mặt nạ địa hình. Diện tích trong dữ liệu 6.746,9 km2; nguồn báo chí (vneconomy, thuvienphapluat) ghi khoảng 6.772,6 km2, lệch khoảng 0,4%, chưa đối chiếu văn bản gốc. Ranh giới hành chính, không phải ranh giới biển. Dữ liệu phần cả nước (admin0, 33 tỉnh khác) không còn dùng trên bản đồ."
   },
   {
-    "id": "geo-vn-provinces",
-    "dataType": "Ranh giới 34 tỉnh, thành phố hiện hành",
+    "id": "geo-hcm-units",
+    "dataType": "Ranh giới 168 đơn vị hành chính cấp xã của TP. Hồ Chí Minh (admin2)",
     "sourceName": "HDX – Viet Nam Subnational Administrative Boundaries",
     "sourceUrl": "https://data.humdata.org/dataset/cod-ab-vnm",
     "license": "CC BY-IGO (theo metadata HDX, đọc 2026-12-21)",
     "status": "CROSS_CHECKED",
     "lastChecked": "2026-12-22",
-    "usageNotes": "Lấy lớp admin1 trong cùng gói HDX (phiên bản cập nhật 18/12/2026) gồm 34 đơn vị; tên đối chiếu với danh sách 11 đơn vị giữ nguyên và 23 đơn vị hình thành sau sắp xếp trong Nghị quyết 202/2025/QH15 (nguồn tin: Báo Đại biểu Nhân dân, 17/06/2025), script dừng nếu tên lệch. Giữ polygon từ khoảng 4,5 km2, đơn giản hóa chung 0,004 độ để biên giữa các tỉnh khớp nhau, ra vn-provinces.geojson (khoảng 300 KB). Là ranh giới hành chính, không phải ranh giới biển; đảo xa bờ không vẽ theo tỉnh. Chưa đối chiếu với văn bản gốc của Nghị quyết hay bản đồ chính thức khác. Đã kiểm tra 7 pin địa danh đều rơi đúng tỉnh hiện hành."
-  },
-  {
-    "id": "geo-vn-odv",
-    "dataType": "GeoJSON bờ biển / hành chính (đối chiếu)",
-    "sourceName": "Open Development Vietnam",
-    "sourceUrl": "https://data.vietnam.opendevelopmentmekong.net/en/dataset/a-gii-hnh-chnh-vit-nam",
-    "license": null,
-    "status": "UNVERIFIED",
-    "lastChecked": null,
-    "usageNotes": "Chưa tải, chưa đọc giấy phép."
-  },
-  {
-    "id": "geo-hoang-sa",
-    "dataType": "Tọa độ 36 đảo, đá, bãi Hoàng Sa (điểm)",
-    "sourceName": "Cổng thông tin điện tử thành phố Đà Nẵng – UBND huyện Hoàng Sa",
-    "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/ubnd-huyen-hoang-sa-i",
-    "license": "Chưa xác định (trang cơ quan nhà nước, chưa thấy điều khoản sử dụng)",
-    "status": "VERIFIED",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Dữ liệu điểm, không phải đa giác, ở src/data/geo/paracel.json. 10 đảo đã đối chiếu với đa giác HDX (XPI), cách không quá 5 km: CROSS_CHECKED. Bỏ đảo Duy Mộng vì bảng và phần mô tả cùng trang ghi hai kinh độ mâu thuẫn. Nguồn ghi độ-phút-số, cách đọc số cuối lệch tối đa khoảng 2 km. Tọa độ chưa đối chiếu với văn bản pháp lý hay hải đồ chính thức nên cần rà lại trước khi công bố. HDX có đối tượng XPI/XSI chỉ dùng để đối chiếu, không hiển thị."
-  },
-  {
-    "id": "geo-truong-sa",
-    "dataType": "Phạm vi quần đảo Trường Sa; tọa độ từng đảo",
-    "sourceName": "Cổng thông tin điện tử tỉnh Nghệ An (mục Hỏi đáp về biển đảo)",
-    "sourceUrl": "https://www.nghean.gov.vn/hoi-dap-ve-bien-dao/8-nhung-net-chinh-ve-vi-tri-dia-ly-va-dieu-kien-tu-nhien-cua-quan-dao-truong-sa-517261",
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": "2026-12-21",
-    "usageNotes": "Chỉ có phạm vi bao quanh gần đúng (6°30'–12°00' B, 111°30'–117°20' Đ) trong src/data/geo/spratly.json, dùng đặt nhãn, không phải ranh giới. Chưa đọc được bảng tọa độ từng đảo từ nguồn chính thức (một số trang cổng thông tin không truy cập được từ máy này). Từ 2026-12-22 hiển thị 12 điểm là tâm các vùng đảo trong gói HDX admin1 (mã XSI), trạng thái UNVERIFIED: không đầy đủ, không có tên, không phải tọa độ chính thức từng đảo. Từ 2026-12-22 các điểm này được thay bằng hình đảo vẽ từ chính các đa giác HDX (public/assets/data/vn-islands.geojson, scripts/data/build_islands.py), phóng to 24 lần quanh tâm mỗi đảo để nhìn thấy, không đúng tỉ lệ. Bảng tọa độ và tên từng đảo chính thức vẫn MISSING. Từ 2026-12-22 thêm lớp điểm đảo/đá/bãi từ OpenStreetMap (ODbL) qua Overpass: src/data/geo/archipelago-points.json, dựng bởi scripts/data/build_archipelago_points.py (Hoàng Sa: 36 điểm Đà Nẵng + điểm OSM chưa trùng; Trường Sa: điểm OSM có tên, đã loại đảo ven bờ Sabah/Palawan). Toàn bộ điểm OSM trạng thái UNVERIFIED, không khẳng định đầy đủ, tên tiếng Việt lấy từ thẻ name:vi của OSM (có thể thiếu/sai)."
+    "usageNotes": "Lớp admin2 trong cùng gói HDX, lọc adm1_name = TP. Hồ Chí Minh: 168 đơn vị, trùng số đơn vị cấp xã (113 phường, 54 xã, 1 đặc khu Côn Đảo) mà báo Đại biểu Nhân dân, Lao Động, Thư viện Pháp luật đưa theo văn bản sắp xếp (Nghị quyết 1685/NQ-UBTVQH15; chưa đọc văn bản gốc). Hợp 168 đơn vị trùng khít ranh giới admin1 (script kiểm tra). Không phân loại phường/xã vì HDX để trống adm2_type. Dữ liệu không ghi đơn vị thuộc địa phương cũ nào nên bản đồ không tô theo TP.HCM/Bình Dương/Bà Rịa - Vũng Tàu cũ. Giữ polygon từ 0,00002 độ2, đơn giản hóa chung 0,0006 độ (khoảng 65 m), ra hcm-units.geojson (khoảng 360 KB). Script: scripts/data/build_hcm.py."
   },
   {
     "id": "terrain-dem",
@@ -57,7 +27,7 @@
     "license": "Giấy phép miễn phí cho GLO-30 và GLO-90 (theo trang Copernicus Data Space, đọc 2026-12-21). Yêu cầu ghi nguồn: “produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved”.",
     "status": "VERIFIED",
     "lastChecked": "2026-12-21",
-    "usageNotes": "Đã tải 63 ô 1°x1° (khoảng 330 MB) từ bucket S3 công khai copernicus-dem-90m, ghép bằng trung bình khối 40x40 (khoảng 0,033 độ/điểm ảnh), cắt theo mặt nạ HDX, ra vn-terrain.png (48 KB). Độ cao đỉnh sau làm mượt chỉ còn khoảng 2549 m, thấp hơn đỉnh thật vì đã lấy trung bình; chiều cao hiển thị phóng đại. Đây là mô hình bề mặt (DSM), gồm cả công trình và thảm thực vật. Dữ liệu tải qua bản sao AWS; điều khoản đọc từ trang Copernicus Data Space, chưa đọc văn bản ESA User License đầy đủ. Độ cao đã làm trơn (trung bình khối 40×40) và phóng đại 0,35 lần trong 3D, nên chỉ mang tính minh họa địa hình."
+    "usageNotes": "Copernicus DEM GLO-90, các ô 1°x1° phủ khung bao TP. Hồ Chí Minh (lấy từ bucket S3 công khai copernicus-dem-90m), trung bình khối 8x8 (150 điểm ảnh/độ, khoảng 740 m/điểm), cắt theo ranh giới admin1, ra hcm-terrain.png. Độ cao tối đa trong dữ liệu 626 m; hiển thị phóng đại khoảng 14 lần. Script: scripts/data/build_hcm.py."
   },
   {
     "id": "coords-landmarks",

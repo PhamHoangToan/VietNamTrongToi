@@ -3,18 +3,16 @@ import { useEffect, useMemo, useState } from "react";
 import * as THREE from "three";
 import type { ThreeEvent } from "@react-three/fiber";
 import { useMapStore } from "@/store/useMapStore";
-import { loadProvinces, provinceAt, type Province } from "@/lib/provinces";
-import { heightAt, lngLatToXZ } from "./VietnamMap";
+import { loadUnits, unitAt, type Unit as Province } from "@/lib/units";
+import { CENTER, SCALE, TERRAIN_RES as RES, heightAt, lngLatToXZ } from "./CityMap";
 
-const SCALE = 0.35;
-const STEP = 0.02; // độ; chia nhỏ cạnh để đường bám sát địa hình
-const RES = 1 / 30;
+const STEP = 0.004; // độ; chia nhỏ cạnh để đường bám sát địa hình
 
 // Lấy độ cao lớn nhất quanh điểm để đường không chìm vào lưới địa hình.
 const topAt = (lng: number, lat: number) => {
   let h = 0;
   for (const dx of [-RES, 0, RES]) for (const dy of [-RES, 0, RES]) h = Math.max(h, heightAt(lng + dx, lat + dy));
-  return h + 0.006;
+  return h + 0.004;
 };
 
 function lines(list: Province[]) {
@@ -44,11 +42,11 @@ function lines(list: Province[]) {
 // Dò tia từ con trỏ xuống địa hình để biết đang trỏ vào tỉnh nào.
 function pickProvince(list: Province[], ray: THREE.Ray) {
   const p = new THREE.Vector3();
-  for (let t = 0; t < 60; t += 0.02) {
+  for (let t = 0; t < 60; t += 0.01) {
     ray.at(t, p);
-    const lng = p.x / SCALE + 106;
-    const lat = 16 - p.z / SCALE;
-    if (p.y <= heightAt(lng, lat)) return provinceAt(list, lng, lat);
+    const lng = p.x / SCALE + CENTER.lng;
+    const lat = CENTER.lat - p.z / SCALE;
+    if (p.y <= heightAt(lng, lat)) return unitAt(list, lng, lat);
   }
   return null;
 }
@@ -59,7 +57,7 @@ export default function ProvinceBorders({ ready, interactive }: { ready: boolean
   const setProvince = useMapStore((s) => s.setProvince);
 
   useEffect(() => {
-    if (ready) loadProvinces().then(setList).catch(() => setList([]));
+    if (ready) loadUnits().then(setList).catch(() => setList([]));
   }, [ready]);
 
   const all = useMemo(() => (list.length ? lines(list) : null), [list]);

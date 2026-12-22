@@ -2,14 +2,15 @@
 import { useEffect, useState } from "react";
 import * as THREE from "three";
 
-// Địa hình dựng từ Copernicus DEM GLO-90 (đã ghép và giảm độ phân giải, xem public/assets/data/vn-terrain.json)
-// và mặt nạ đất liền từ HDX admin0. Không có hình dạng tự vẽ. Nếu thiếu file, chỉ báo thiếu dữ liệu.
-const TERRAIN_PNG = "/assets/data/vn-terrain.png";
-const TERRAIN_META = "/assets/data/vn-terrain.json";
+// Địa hình TP. Hồ Chí Minh (sau sáp nhập) dựng từ Copernicus DEM GLO-90 (xem public/assets/data/hcm-terrain.json)
+// và mặt nạ là ranh giới thành phố từ HDX admin1. Không có hình dạng tự vẽ. Nếu thiếu file, chỉ báo thiếu dữ liệu.
+const TERRAIN_PNG = "/assets/data/hcm-terrain.png";
+const TERRAIN_META = "/assets/data/hcm-terrain.json";
 
-const CENTER = { lng: 106, lat: 16 };
-const SCALE = 0.35; // đơn vị scene trên mỗi độ
-const HEIGHT_EXAGGERATION = 0.45; // độ cao tối đa (3200 m) -> 0.35 đơn vị; đã phóng đại để nhìn thấy núi
+export const CENTER = { lng: 106.95, lat: 10.07 };
+export const SCALE = 3; // đơn vị scene trên mỗi độ
+export const TERRAIN_RES = 1 / 150; // độ mỗi ô địa hình (khớp build_hcm.py)
+const HEIGHT_EXAGGERATION = 0.2; // độ cao tối đa (700 m) -> 0.2 đơn vị; đã phóng đại ~14 lần để nhìn thấy đồi núi
 
 export const lngLatToXZ = (lng: number, lat: number) => ({
   x: (lng - CENTER.lng) * SCALE,
@@ -70,8 +71,8 @@ async function buildTerrain(): Promise<THREE.BufferGeometry> {
 
   const stops: [number, THREE.Color][] = [
     [0, new THREE.Color("#8fd16a")],
-    [0.12, new THREE.Color("#3f9a55")],
-    [0.35, new THREE.Color("#d8c26a")],
+    [0.1, new THREE.Color("#3f9a55")],
+    [0.3, new THREE.Color("#d8c26a")],
     [0.6, new THREE.Color("#a8693f")],
     [1, new THREE.Color("#f7ebd3")],
   ];
@@ -106,7 +107,7 @@ async function buildTerrain(): Promise<THREE.BufferGeometry> {
   return geo;
 }
 
-export default function VietnamMap({ onStatus }: { onStatus?: (s: "loading" | "ready" | "missing") => void }) {
+export default function CityMap({ onStatus }: { onStatus?: (s: "loading" | "ready" | "missing") => void }) {
   const [geometry, setGeometry] = useState<THREE.BufferGeometry | null>(null);
 
   useEffect(() => {

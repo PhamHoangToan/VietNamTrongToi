@@ -1,6 +1,6 @@
 import HeroCanvas from "@/components/3d/scenes/HeroCanvas";
 
-export const metadata = { title: "Việt Nam trong không gian" };
+export const metadata = { title: "TP. Hồ Chí Minh trên bản đồ" };
 
 export default function Page() {
   return (

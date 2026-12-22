@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
 import { useMapStore } from "@/store/useMapStore";
-import { allLocations, categoryLabel, getLocation, hasPin, regionLabel } from "@/lib/locations";
+import { mapLocations, categoryLabel, getLocation, hasPin, regionLabel } from "@/lib/locations";
 import { isConfirmed, statusLabelVi } from "@/lib/verification";
 
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.
@@ -23,7 +23,7 @@ export default function LocationPanel() {
       <nav aria-label="Danh sách địa danh" className="absolute inset-x-3 top-24 z-10 rounded bg-vn-deep/85 p-2 text-sm backdrop-blur md:inset-x-auto md:left-3 md:top-20 md:w-52">
         <h2 className="px-2 pb-1 text-xs font-bold uppercase tracking-wide text-vn-gold">Địa danh</h2>
         <ul className="flex gap-1 overflow-x-auto md:block">
-          {allLocations.map((l) => {
+          {mapLocations.map((l) => {
             const pin = hasPin(l);
             const hasInfo = !!l.description && isConfirmed(l.status);
             return (

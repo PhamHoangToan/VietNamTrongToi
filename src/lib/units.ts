@@ -1,14 +1,14 @@
-// Ranh giới 34 tỉnh, thành phố hiện hành (HDX admin1, đối chiếu Nghị quyết 202/2025/QH15). Chỉ là ranh giới trên đất liền và đảo gần bờ.
-export interface Province {
+// Ranh giới 168 đơn vị hành chính cấp xã của TP. Hồ Chí Minh sau sáp nhập (HDX admin2). Ranh giới hành chính, không phải ranh giới biển.
+export interface Unit {
   name: string;
   rings: number[][][]; // vành ngoài của từng polygon: [lng, lat][]
   bbox: [number, number, number, number]; // minLng, minLat, maxLng, maxLat
 }
 
-let cache: Promise<Province[]> | null = null;
+let cache: Promise<Unit[]> | null = null;
 
-export function loadProvinces(): Promise<Province[]> {
-  cache ??= fetch("/assets/data/vn-provinces.geojson")
+export function loadUnits(): Promise<Unit[]> {
+  cache ??= fetch("/assets/data/hcm-units.geojson")
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error("provinces"))))
     .then((fc: { features: { properties: { name: string }; geometry: { type: string; coordinates: number[][][] | number[][][][] } }[] }) =>
       fc.features.map((f) => {
@@ -17,7 +17,7 @@ export function loadProvinces(): Promise<Province[]> {
         const pts = rings.flat();
         const lngs = pts.map((p) => p[0]);
         const lats = pts.map((p) => p[1]);
-        return { name: f.properties.name, rings, bbox: [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)] as Province["bbox"] };
+        return { name: f.properties.name, rings, bbox: [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)] as Unit["bbox"] };
       }),
     );
   return cache;
@@ -33,6 +33,6 @@ function inRing(ring: number[][], lng: number, lat: number) {
   return inside;
 }
 
-export function provinceAt(list: Province[], lng: number, lat: number) {
+export function unitAt(list: Unit[], lng: number, lat: number) {
   return list.find((p) => lng >= p.bbox[0] && lng <= p.bbox[2] && lat >= p.bbox[1] && lat <= p.bbox[3] && p.rings.some((r) => inRing(r, lng, lat)))?.name ?? null;
 }

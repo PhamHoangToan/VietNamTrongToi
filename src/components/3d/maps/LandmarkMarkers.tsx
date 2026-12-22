@@ -1,9 +1,10 @@
 "use client";
 import { useMapStore } from "@/store/useMapStore";
-import { allLocations, hasPin } from "@/lib/locations";
-import { heightAt, lngLatToXZ } from "./VietnamMap";
+import { mapLocations, hasPin } from "@/lib/locations";
+import { heightAt, lngLatToXZ } from "./CityMap";
 
-const items = allLocations.filter(hasPin);
+const items = mapLocations.filter(hasPin);
+const PIN = 3; // bản đồ phóng to ~8,6 lần so với bản cả nước cũ nên pin phóng theo
 
 // Phải render sau khi địa hình đã nạp (prop ready) để pin đặt đúng độ cao.
 // Chuột: hover làm nổi bật, click mở. Cảm ứng: chạm lần 1 làm nổi bật, chạm lần 2 mở.
@@ -19,7 +20,7 @@ export default function LandmarkMarkers({ ready, interactive }: { ready: boolean
         const { x, z } = lngLatToXZ(lng, lat);
         const active = interactive && (hoveredId === l.id || selectedId === l.id);
         return (
-          <group key={l.id} position={[x, heightAt(lng, lat), z]}>
+          <group key={l.id} position={[x, heightAt(lng, lat), z]} scale={PIN}>
             <mesh position={[0, 0.06, 0]}>
               <cylinderGeometry args={[0.004, 0.004, 0.12, 6]} />
               <meshStandardMaterial color="#f7ebd3" />

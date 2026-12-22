@@ -1,0 +1,12 @@
+{
+  "bounds": {
+    "west": 106.31333,
+    "north": 11.51333
+  },
+  "resolutionDeg": 0.006666666666666667,
+  "width": 190,
+  "height": 434,
+  "elevationMaxM": 700,
+  "encoding": "R=G=B=elevation/700*255, A=land mask (trong ranh giới TP. Hồ Chí Minh)",
+  "source": "Copernicus DEM GLO-90 (block-average x8), mask: HDX admin1 TP. Hồ Chí Minh"
+}

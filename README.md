@@ -27,7 +27,7 @@ Next.js 16 (App Router, `cacheComponents`), React 19, React Three Fiber + drei +
 | Đường dẫn | Nội dung |
 |---|---|
 | `/` | Trang chủ: cảnh 3D nền, tiêu đề, nút bắt đầu |
-| `/space` | Bản đồ 3D tương tác: 8 địa danh, Hoàng Sa, Trường Sa |
+| `/space` | Bản đồ 3D tương tác TP. Hồ Chí Minh sau sáp nhập: 168 đơn vị cấp xã, địa danh nằm trong thành phố |
 | `/history` | 5 giai đoạn, 5 nhân vật |
 | `/culture` | 6 hiện vật, 6 chủ đề di sản phi vật thể |
 | `/future` | 4 chủ đề tương lai (chỉ mục tiêu, cam kết, kế hoạch chính thức) |
@@ -65,7 +65,7 @@ Quy tắc khi thêm hoặc sửa nội dung:
 3. Không tự điền năm, số liệu, tọa độ khi nguồn không nêu. Để trống và ghi chú.
 4. Cập nhật bản ghi tương ứng trong `src/data/registry/data-sources.json` (hoặc `assets.json`): nguồn, giấy phép, trạng thái, `lastChecked`.
 5. Phần tương lai chỉ nêu mục tiêu hoặc cam kết chính thức, không nêu kết quả khi chưa đọc số liệu, và không dùng hình ảnh dự báo.
-6. Bản đồ: ranh giới hành chính không phải ranh giới chủ quyền trên biển. Không tự vẽ hình đảo Hoàng Sa, Trường Sa.
+6. Bản đồ: ranh giới hành chính không phải ranh giới chủ quyền trên biển. Không tự vẽ hình dạng: mọi đường ranh lấy từ dữ liệu.
 
 ## Dữ liệu nằm ở đâu
 
@@ -77,9 +77,7 @@ Quy tắc khi thêm hoặc sửa nội dung:
 | `src/data/future-vietnam.json` | tương lai |
 | `src/data/quiz.json` | 20 câu hỏi; `basedOn` chỉ rõ mục nội dung câu hỏi dựa vào |
 | `src/data/sample-messages.json` | 10 lời nhắn mẫu (`PLACEHOLDER`, do dự án soạn) |
-| `public/assets/data/vn-provinces.geojson` | ranh giới 34 tỉnh, thành phố hiện hành (hover hiện tên tỉnh trên /space) |
-| `src/data/geo/paracel.json` | 36 điểm Hoàng Sa từ bảng tọa độ của UBND huyện Hoàng Sa |
-| `src/data/geo/spratly.json` | Trường Sa: chỉ có phạm vi vùng, chưa có tọa độ từng đảo |
+| `public/assets/data/hcm-units.geojson` | ranh giới 168 đơn vị hành chính cấp xã của TP. Hồ Chí Minh sau sáp nhập (hover hiện tên trên /space) |
 | `src/data/registry/*.json` | nguồn, giấy phép, trạng thái của mọi dữ liệu và tài nguyên |
 
 ### Thêm một địa danh
@@ -90,18 +88,16 @@ Thêm vào `quiz.json` với 4 lựa chọn, `correctIndex`, lời giải, ngu�
 
 ## Bản đồ 3D
 
-- Ranh giới đất liền: HDX/FAO (CC BY-IGO), đã đơn giản hóa thành `public/assets/data/vn-mainland.geojson`.
-- Độ cao: Copernicus DEM GLO-90, 63 ô 1°×1°, ghép bằng trung bình khối 40×40 thành `vn-terrain.png` (R=G=B là độ cao chia 3200 m nhân 255, kênh alpha là mặt nạ đất liền); thông số trong `vn-terrain.json`.
-- Độ cao đã làm trơn và phóng đại 0,35 lần nên chỉ mang tính minh họa.
-- Lưới địa hình được dựng khi chạy trong trình duyệt (`components/3d/maps/VietnamMap.tsx`). Phép chiếu equirectangular, tâm 106°Đ, 16°B.
+- Bản đồ chỉ gồm TP. Hồ Chí Minh sau sáp nhập (TP.HCM, Bình Dương, Bà Rịa - Vũng Tàu cũ, kể cả Côn Đảo). Ranh giới và 168 đơn vị cấp xã: HDX/FAO (CC BY-IGO), thành `hcm-units.geojson`.
+- Độ cao: Copernicus DEM GLO-90, trung bình khối 8×8 thành `hcm-terrain.png` (R=G=B là độ cao chia 700 m nhân 255, kênh alpha là mặt nạ trong ranh giới thành phố); thông số trong `hcm-terrain.json`.
+- Độ cao đã làm trơn và phóng đại khoảng 14 lần nên chỉ mang tính minh họa.
+- Lưới địa hình được dựng khi chạy trong trình duyệt (`components/3d/maps/CityMap.tsx`). Phép chiếu equirectangular, tâm 106,95°Đ, 10,07°B.
 - **Tái tạo dữ liệu bản đồ**: các script nằm trong `scripts/data/` (cần Python 3 và `pip install -r scripts/data/requirements.txt`):
 
   ```bash
   cd scripts/data
-  ./fetch_raw.sh                # tải HDX admin0 và 63 ô Copernicus DEM vào scripts/data/raw (không đưa vào git)
-  python3 build_mainland.py     # -> public/assets/data/vn-mainland.geojson
-  python3 build_provinces.py    # -> public/assets/data/vn-provinces.geojson (34 tỉnh, thành)
-  python3 build_terrain.py      # -> vn-terrain.png, vn-terrain.json
+  ./fetch_raw.sh                # tải gói HDX và các ô Copernicus DEM phủ thành phố vào scripts/data/raw (không đưa vào git)
+  python3 build_hcm.py          # -> hcm-units.geojson, hcm-terrain.png, hcm-terrain.json
   ```
 
   Chạy lại trên dữ liệu thô gốc cho kết quả giống hệt từng byte với các tệp đang có trong repo. `fetch_raw.sh` chưa chạy trọn vẹn từ đầu; chỉ mới kiểm tra các đường dẫn tải.
@@ -115,11 +111,11 @@ Lưu trong LocalStorage của trình duyệt (khóa `vntt.messages.v1`), không 
 
 - **Mô hình 3D**: có 5 mô hình diễn họa tự dựng (trống đồng, nón lá, áo dài, đàn bầu, gốm Bát Tràng) tại `public/assets/models/artifacts/`, tạo bằng `blender -b -P scripts/models/build_models.py -- public/assets/models/artifacts` (Blender 5.x). Chúng đơn giản, không phải bản quét hay bản sao chính xác; giấy phép chưa được chủ dự án quyết định. Còn thiếu mô hình thuyền thúng và các địa danh.
 - **Hình ảnh, âm thanh, logo, video**: chưa có tệp nào. Nút âm thanh bị vô hiệu vì chưa có tệp. Mô hình dự kiến: trống đồng, nón lá, áo dài, đàn bầu, các công trình; cần ghi rõ là mô hình diễn họa nếu tự dựng.
-- **Trường Sa**: cần bảng tọa độ từng đảo từ nguồn chính thức.
+- **TP. Hồ Chí Minh**: HDX không ghi đơn vị cấp xã thuộc địa phương cũ nào; diện tích trong dữ liệu (6.746,9 km²) lệch khoảng 0,4% so với số báo chí đưa (khoảng 6.772,6 km²); chưa đọc văn bản gốc (Nghị quyết 202/2025/QH15, 1685/NQ-UBTVQH15).
+- **Hoàng Sa, Trường Sa**: đã gỡ khỏi bản đồ theo yêu cầu thu hẹp phạm vi; dữ liệu cũ vẫn ở lịch sử git (commit `061f6e3`).
 - **Hạ Long**: chưa có pin vì tọa độ các nguồn lệch 13,7 km.
 - **Đối chiếu UNESCO**: trang UNESCO chặn truy cập tự động nên chưa đối chiếu; tọa độ chưa đối chiếu với nguồn chính thức.
 - **Giấy phép các trang nguồn** (Cục Di sản, Bộ VHTTDL...) chưa đọc điều khoản từng trang; nội dung được diễn đạt lại kèm liên kết.
-- **Hoàng Sa**: điểm đảo Duy Mộng bị bỏ vì bảng nguồn tự mâu thuẫn.
 - Chưa đo hiệu năng trên thiết bị thật; chưa thử cảm ứng thật (chạm hai lần để mở địa danh).
 - Giai đoạn lịch sử 1945–1975 và tiểu sử Hồ Chí Minh chưa có nguồn đã đọc.
 - Chưa triển khai (Vercel dự kiến), chưa chọn tên miền, chưa có luật cuộc thi hay hạn nộp.
