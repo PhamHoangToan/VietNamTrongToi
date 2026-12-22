@@ -1,7 +1,9 @@
 "use client";
 import { useFrame, useThree } from "@react-three/fiber";
-import { Vector3 } from "three";
-import paracel from "@/data/geo/paracel.json";
+import { useLayoutEffect, useRef } from "react";
+import { Color, Object3D, Vector3, type InstancedMesh } from "three";
+import { useMapStore } from "@/store/useMapStore";
+import points from "@/data/geo/archipelago-points.json";
 import spratly from "@/data/geo/spratly.json";
 import { lngLatToXZ } from "./VietnamMap";
 
@@ -33,18 +35,56 @@ export function LabelProjector({ labels }: { labels: React.RefObject<(HTMLElemen
   return null;
 }
 
-export default function ArchipelagoMarkers() {
+interface Point {
+  id: string;
+  archipelago: string;
+  nameVi: string | null;
+  nameOther: string | null;
+  lat: number;
+  lng: number;
+  status: string;
+}
+const POINTS = (points as { features: Point[] }).features;
+const tagOf = (p: Point) =>
+  `${p.nameVi ?? `Chưa có tên tiếng Việt trong nguồn${p.nameOther ? ` (tên khác: ${p.nameOther})` : ""}`} · ${p.archipelago === "paracel" ? "Hoàng Sa" : "Trường Sa"}${p.status === "UNVERIFIED" ? " · chưa xác minh" : ""}`;
+
+const dummy = new Object3D();
+const OFFICIAL = new Color("#f4b942");
+const OTHER = new Color("#ffe9a8");
+
+// Mỗi điểm đảo/đá/bãi là một thể hiện của một lưới duy nhất (hơn 290 điểm). Di chuột tới điểm để xem tên.
+export default function ArchipelagoMarkers({ interactive = false }: { interactive?: boolean }) {
+  const ref = useRef<InstancedMesh>(null);
+  const setIsland = useMapStore((s) => s.setIsland);
+  useLayoutEffect(() => {
+    const m = ref.current;
+    if (!m) return;
+    POINTS.forEach((p, i) => {
+      const { x, z } = lngLatToXZ(p.lng, p.lat);
+      dummy.position.set(x, 0.03, z);
+      dummy.updateMatrix();
+      m.setMatrixAt(i, dummy.matrix);
+      m.setColorAt(i, p.status === "UNVERIFIED" ? OTHER : OFFICIAL);
+    });
+    m.instanceMatrix.needsUpdate = true;
+    if (m.instanceColor) m.instanceColor.needsUpdate = true;
+  }, []);
   return (
-    <group>
-      {paracel.features.map((f) => {
-        const { x, z } = lngLatToXZ(f.lng, f.lat);
-        return (
-          <mesh key={f.id} position={[x, 0.03, z]}>
-            <sphereGeometry args={[0.026, 10, 10]} />
-            <meshStandardMaterial color="#f4b942" />
-          </mesh>
-        );
-      })}
-    </group>
+    <instancedMesh
+      ref={ref}
+      args={[undefined, undefined, POINTS.length]}
+      onPointerMove={
+        interactive
+          ? (e) => {
+              e.stopPropagation();
+              if (e.instanceId !== undefined) setIsland(tagOf(POINTS[e.instanceId]));
+            }
+          : undefined
+      }
+      onPointerOut={interactive ? () => setIsland(null) : undefined}
+    >
+      <sphereGeometry args={[0.024, 10, 10]} />
+      <meshStandardMaterial />
+    </instancedMesh>
   );
 }

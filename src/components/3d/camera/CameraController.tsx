@@ -7,7 +7,7 @@ import { useMapStore } from "@/store/useMapStore";
 import { getLocation, hasPin } from "@/lib/locations";
 import { heightAt, lngLatToXZ } from "@/components/3d/maps/VietnamMap";
 
-const OVERVIEW_BASE = { pos: { x: 0, y: 8, z: 5 }, target: { x: 0, y: 0, z: -1.2 } };
+const OVERVIEW_BASE = { pos: { x: 0, y: 9.3, z: 6.5 }, target: { x: 0, y: 0, z: -0.3 } };
 
 // Màn hình dọc (điện thoại) có góc nhìn ngang hẹp nên phải lùi camera để thấy cả đất liền lẫn hai quần đảo.
 // 2.6 là nửa bề rộng (đơn vị cảnh) cần nhìn thấy; 0.414 = tan(45°/2); giới hạn hệ số trong 1–1.5.
