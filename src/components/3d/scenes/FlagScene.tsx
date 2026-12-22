@@ -57,11 +57,13 @@ function Flag({ reduced }: { reduced: boolean }) {
     m.rotation.y = reduced ? 0 : Math.sin(clock.elapsedTime * 0.4) * 0.08;
   });
   const visibleW = 2 * 5.2 * Math.tan((20 * Math.PI) / 180) * aspect; // camera z=5.2, fov=40
-  const fit = Math.min(1, (visibleW * 0.85) / (W + 0.1));
+  const visibleH = 2 * 5.2 * Math.tan((20 * Math.PI) / 180);
+  // chừa phần trên cho tiêu đề và nút: cờ chiếm tối đa ~40% chiều cao màn hình
+  const fit = Math.min(1, (visibleW * 0.85) / (W + 0.1), (visibleH * 0.4) / H);
   return (
-    <group scale={fit} position={[0, -0.35, 0]}>
-      <mesh position={[-W / 2 - 0.04, -0.35, 0]}>
-        <cylinderGeometry args={[0.035, 0.035, H + 1.7, 12]} />
+    <group scale={fit} position={[0, -0.7, 0]}>
+      <mesh position={[-W / 2 - 0.04, -0.4, 0]}>
+        <cylinderGeometry args={[0.035, 0.035, H + 1.3, 12]} />
         <meshStandardMaterial color="#d9c9a3" metalness={0.5} roughness={0.4} />
       </mesh>
       <mesh ref={mesh}>
