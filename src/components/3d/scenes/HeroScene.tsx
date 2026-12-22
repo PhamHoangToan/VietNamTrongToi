@@ -79,7 +79,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         </p>
       )}
       <p className="pointer-events-none absolute bottom-3 left-3 max-w-xs rounded bg-vn-deep/80 px-3 py-2 text-[11px] leading-snug text-vn-cream/90">
-        Nguồn dữ liệu: ranh giới đất liền và 34 tỉnh, thành phố HDX/FAO (CC BY-IGO; danh sách theo Nghị quyết 202/2025/QH15); độ cao Copernicus DEM; tọa độ Hoàng Sa từ Cổng TTĐT TP Đà Nẵng; tọa độ địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Hình đảo Hoàng Sa (6) và Trường Sa (12) lấy từ đa giác trong gói HDX, phóng to 12 lần quanh tâm để nhìn thấy, không đúng tỉ lệ; gói chưa đầy đủ, chưa có tên đảo Trường Sa, chưa đối chiếu. Ranh giới hành chính, không phải ranh giới biển.
+        Nguồn dữ liệu: ranh giới đất liền và 34 tỉnh, thành phố HDX/FAO (CC BY-IGO; danh sách theo Nghị quyết 202/2025/QH15); độ cao Copernicus DEM; tọa độ Hoàng Sa từ Cổng TTĐT TP Đà Nẵng; tọa độ địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Hình đảo Hoàng Sa (6) và Trường Sa (12) lấy từ đa giác trong gói HDX, phóng to 24 lần quanh tâm để nhìn thấy, không đúng tỉ lệ; gói chưa đầy đủ, chưa có tên đảo Trường Sa, chưa đối chiếu. Ranh giới hành chính, không phải ranh giới biển.
       </p>
       {mapStatus === "missing" && (
         <p role="status" className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 rounded bg-vn-deep/80 px-4 py-2 text-sm text-vn-cream">

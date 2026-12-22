@@ -5,8 +5,8 @@ import { lngLatToXZ } from "./VietnamMap";
 
 // Đa giác đảo lấy từ gói HDX (không vẽ tay). Mỗi đảo chỉ ~1 km² nên được PHÓNG TO quanh tâm của nó
 // để nhìn thấy ở tỉ lệ cả nước; kích thước hiển thị KHÔNG đúng tỉ lệ thật.
-const EXAGGERATION = 12;
-const HEIGHT = 0.018;
+const EXAGGERATION = 24;
+const HEIGHT = 0.03;
 
 type Ring = [number, number][];
 interface IslandFeature {
@@ -50,7 +50,7 @@ export default function IslandMeshes() {
     <group>
       {geos.map((g, i) => (
         <mesh key={i} geometry={g} position={[0, 0.002, 0]}>
-          <meshStandardMaterial color="#cdb98a" roughness={0.95} />
+          <meshStandardMaterial color="#e8d28a" emissive="#8a7a3a" emissiveIntensity={0.5} roughness={0.9} />
         </mesh>
       ))}
     </group>

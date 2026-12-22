@@ -40,7 +40,7 @@ export default function ArchipelagoMarkers() {
         const { x, z } = lngLatToXZ(f.lng, f.lat);
         return (
           <mesh key={f.id} position={[x, 0.03, z]}>
-            <sphereGeometry args={[0.018, 8, 8]} />
+            <sphereGeometry args={[0.026, 10, 10]} />
             <meshStandardMaterial color="#f4b942" />
           </mesh>
         );
