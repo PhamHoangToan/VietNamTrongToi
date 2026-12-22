@@ -37,7 +37,7 @@
     "license": "Wikidata CC0; OSM ODbL (cần ghi công © OpenStreetMap contributors); Wikipedia CC BY-SA",
     "status": "CROSS_CHECKED",
     "lastChecked": "2026-12-22",
-    "usageNotes": "Tọa độ 6 địa danh có pin (Côn Đảo, Bến Nhà Rồng, Củ Chi, Dinh Độc Lập, Nhà thờ Đức Bà, Bưu điện Trung tâm) đối chiếu Wikidata/OSM, lệch tối đa 0,41 km (Củ Chi). Căn cứ Rừng Sác: MISSING, các điểm tìm được lệch nhau khoảng 5 km nên không đặt pin. Điểm đại diện, chưa đọc nguồn chính thức nêu tọa độ."
+    "usageNotes": "Tọa độ 6 địa danh có pin (Côn Đảo, Bến Nhà Rồng, Củ Chi, Dinh Độc Lập, Nhà thờ Đức Bà, Bưu điện Trung tâm) đối chiếu Wikidata/OSM, lệch tối đa 0,41 km (Củ Chi). Căn cứ Rừng Sác: pin tạm tại Đền tưởng niệm AHLS Rừng Sác (OSM + báo Nhân Dân) theo yêu cầu của chủ dự án, không phải tọa độ đã xác minh của khu di tích. Điểm đại diện, chưa đọc nguồn chính thức nêu tọa độ."
   },
   {
     "id": "content-history",

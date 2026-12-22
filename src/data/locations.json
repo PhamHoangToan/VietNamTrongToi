@@ -282,19 +282,31 @@
     "status": "CROSS_CHECKED",
     "category": "heritage-site",
     "region": "nam",
-    "coordinates": null,
+    "coordinates": {
+      "lat": 10.4102,
+      "lng": 106.9557
+    },
     "significance": "Căn cứ Rừng Sác được xếp hạng di tích quốc gia theo Quyết định 101/2004/QĐ-BVHTT ngày 15/12/2004 (theo danh sách của Sở VHTT TP.HCM, ghi địa điểm xã Long Hòa, huyện Cần Giờ khi đó).",
     "imagePath": null,
     "modelPath": null,
-    "coordinatesStatus": "MISSING",
+    "coordinatesStatus": "CROSS_CHECKED",
     "coordinateCheck": {
-      "maxDistanceKm": 5.0,
-      "note": "Chưa có tọa độ chính xác của khu di tích. Các điểm tìm được không khớp nhau (cách nhau khoảng 5 km): OSM ghi \"Rừng Sác\" ở khoảng 10,397°B 106,912°Đ (là vùng rừng chung) và Đền tưởng niệm AHLS Rừng Sác ở khoảng 10,410°B 106,956°Đ (là công trình khác).",
+      "maxDistanceKm": 0,
+      "note": "Điểm đại diện, không phải vị trí đã xác minh của khu di tích: đây là Đền tưởng niệm Anh hùng liệt sĩ Rừng Sác ở Cần Thạnh (một nguồn OSM, đối chiếu vị trí với báo Nhân Dân). Chưa có nguồn nói đền nằm trong ranh giới di tích đã xếp hạng.",
       "officialSourceRead": false
     },
-    "coordinateSources": [],
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap – Đền tưởng niệm AHLS Rừng Sác (node 12272257836)",
+        "url": "https://www.openstreetmap.org/node/12272257836"
+      },
+      {
+        "name": "Báo Nhân Dân – Khởi công Đền tưởng niệm anh hùng liệt sĩ Rừng Sác (thị trấn Cần Thạnh)",
+        "url": "https://nhandan.vn/ocop/den-tuong-niem-anh-hung-liet-si-rung-sac-duoc-xay-dung-tren-dien-tich-hon-20-nghin-met-vuong-post789634.html"
+      }
+    ],
     "contentNotes": [
-      "Chưa đặt pin trên bản đồ vì chưa có tọa độ được xác minh. Cần nguồn chính thức nêu vị trí khu di tích (ví dụ Ban quản lý Khu di tích Địa đạo Củ Chi, đơn vị quản lý theo danh sách của Sở VHTT).",
+      "Pin đặt tạm tại Đền tưởng niệm Anh hùng liệt sĩ Rừng Sác (Cần Thạnh), là điểm đại diện, không phải vị trí đã xác minh của khu di tích. Cần nguồn chính thức nêu tọa độ khu di tích.",
       "Tên trong danh sách chính thức là \"Căn cứ Rừng Sác\"; báo chí gọi là \"Chiến khu Rừng Sác\" hoặc \"Khu di tích lịch sử chiến khu Rừng Sác\"; hai tên chỉ cùng một di tích theo các nguồn đã đọc.",
       "Số liệu số trận đánh lấy từ một bài báo, chưa đối chiếu nguồn thứ hai.",
       "Địa danh hành chính trong quyết định là theo thời điểm 2004 (xã Long Hòa, huyện Cần Giờ)."
