@@ -17,6 +17,61 @@
     "relatedLocationId": null
   },
   {
+    "id": "con-dao-1862",
+    "titleVi": "Từ năm 1862: Nhà tù Côn Đảo",
+    "period": "Từ năm 1862",
+    "description": "Theo Cục Di sản văn hóa, Trại 2 – trại giam lớn và cổ nhất ở Côn Đảo – được xây từ năm 1862; thực dân Pháp và đế quốc Mỹ đã xây dựng 127 phòng giam, 42 xà lim và 504 \"chuồng cọp\". Sau năm 1975 chức năng nhà tù bị giải thể. Nhà tù Côn Đảo được Thủ tướng xếp hạng di tích quốc gia đặc biệt theo Quyết định 548/QĐ-TTg ngày 10/5/2012.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Nhà tù Côn Đảo",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-nha-tu-con-dao-2956"
+      },
+      {
+        "name": "Cổng thông tin Chính phủ – Quyết định 548/QĐ-TTg",
+        "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=158833"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [],
+    "relatedLocationId": "con-dao"
+  },
+  {
+    "id": "nha-tho-duc-ba-1877",
+    "titleVi": "1877–1880: Xây dựng Nhà thờ Đức Bà Sài Gòn",
+    "period": "1877–1880",
+    "description": "Theo cổng du lịch của thành phố, Nhà thờ Đức Bà Sài Gòn được xây từ năm 1877 đến 1880 theo đồ án của kiến trúc sư J. Bourard, dùng gạch đỏ chở từ Marseille. Hai tháp chuông cao gần 60 m là biểu tượng của khu trung tâm.",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh – Nhà thờ Đức Bà",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/nha-tho-duc-ba"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Mới đọc một nguồn chính thức của thành phố cho mốc này.",
+      "Một số nguồn nêu mốc 1863; theo một bài báo (chưa đọc kỹ) đó là nhà thờ gỗ trước đây, nên trang chỉ ghi 1877–1880."
+    ],
+    "relatedLocationId": "nha-tho-duc-ba"
+  },
+  {
+    "id": "buu-dien-1886",
+    "titleVi": "Khoảng 1886–1891: Xây Bưu điện Trung tâm Sài Gòn",
+    "period": "Khoảng 1886–1891",
+    "description": "Theo cổng du lịch của thành phố, Bưu điện Trung tâm Sài Gòn được xây dựng khoảng năm 1886–1891, là công trình kiến trúc Pháp tiêu biểu, đến nay vẫn giữ chức năng bưu chính.",
+    "sources": [
+      {
+        "name": "Cổng du lịch TP. Hồ Chí Minh – Bưu điện Thành phố",
+        "url": "https://hello.hochiminhcity.gov.vn/en/discover/buu-dien-thanh-pho"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [
+      "Mới đọc một nguồn chính thức của thành phố; nguồn ghi \"khoảng\" nên mốc là xấp xỉ.",
+      "Người thiết kế được các nguồn ghi không thống nhất nên không nêu."
+    ],
+    "relatedLocationId": "buu-dien-thanh-pho"
+  },
+  {
     "id": "ra-di-1911",
     "titleVi": "5/6/1911: Nguyễn Tất Thành ra đi từ Bến Nhà Rồng",
     "period": "Ngày 5/6/1911",
@@ -30,6 +85,61 @@
     "status": "CROSS_CHECKED",
     "contentNotes": [],
     "relatedLocationId": "ben-nha-rong"
+  },
+  {
+    "id": "cu-chi-1948",
+    "titleVi": "Từ khoảng năm 1948: Địa đạo Củ Chi",
+    "period": "Từ khoảng năm 1948",
+    "description": "Theo Cục Di sản văn hóa, địa đạo Củ Chi hình thành trong kháng chiến chống thực dân Pháp (khoảng năm 1948) và được gia cố, mở rộng trong kháng chiến chống Mỹ; hệ thống đường hầm nhiều tầng dài hơn 200 km. Địa đạo được xếp hạng di tích quốc gia đặc biệt theo Quyết định 2367/QĐ-TTg ngày 23/12/2015.",
+    "sources": [
+      {
+        "name": "Cục Di sản văn hóa – Di tích lịch sử Địa đạo Củ Chi",
+        "url": "https://dsvh.gov.vn/di-tich-lich-su-dia-dao-cu-chi-1490"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [],
+    "relatedLocationId": "cu-chi"
+  },
+  {
+    "id": "rung-sac-1966",
+    "titleVi": "15/4/1966: Thành lập Đặc khu quân sự Rừng Sác",
+    "period": "Ngày 15/4/1966",
+    "description": "Ngày 15/4/1966, Bộ Chỉ huy Miền quyết định thành lập Đặc khu quân sự Rừng Sác (mật danh T10, sau đổi tên thành Đoàn 10 đặc công Rừng Sác), nhiệm vụ chính là án ngữ đường thủy chiến lược trên sông Lòng Tàu dẫn vào Sài Gòn. Căn cứ Rừng Sác được xếp hạng di tích quốc gia theo Quyết định 101/2004/QĐ-BVHTT ngày 15/12/2004.",
+    "sources": [
+      {
+        "name": "Báo Văn hóa – Vang danh Rừng Sác: những chiến công hiển hách của Đoàn 10 Anh hùng",
+        "url": "https://baovanhoa.vn/chinh-tri/vang-danh-rung-sac-nhung-chien-cong-hien-hach-cua-doan-10-anh-hung-47310.html"
+      },
+      {
+        "name": "Báo Nhân Dân – Tự hào những chiến sĩ đặc công Rừng Sác",
+        "url": "https://nhandan.vn/tu-hao-nhung-chien-si-dac-cong-rung-sac-post876080.html"
+      },
+      {
+        "name": "Sở VHTT TP.HCM – Danh sách di tích đã xếp hạng (đến 20/4/2016)",
+        "url": "https://svhtt.hochiminhcity.gov.vn/tin-chi-tiet/-/chi-tiet/danh-sach-cac-cong-trinh-%C4%91ia-%C4%91iem-%C4%91a-%C4%91uoc-quyet-%C4%91inh-xep-hang-di-tich-tren-%C4%91ia-ban-thanh-pho-ho-chi-minh-%C4%91en-ngay-20-4-2016--20935-1.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "contentNotes": [
+      "Ngày thành lập khớp giữa hai bài báo; chưa đối chiếu văn bản gốc của Bộ Chỉ huy Miền."
+    ],
+    "relatedLocationId": "rung-sac"
+  },
+  {
+    "id": "dinh-doc-lap-1975",
+    "titleVi": "30/4/1975: Dinh Độc Lập",
+    "period": "Ngày 30/4/1975",
+    "description": "Ngày 30/4/1975, xe tăng của Lữ đoàn 203 tiến vào Dinh Độc Lập; Tổng thống Dương Văn Minh tuyên bố đầu hàng vô điều kiện, đánh dấu chấm dứt cuộc chiến tranh và mở đầu thời kỳ thống nhất đất nước (theo trang chính thức của di tích).",
+    "sources": [
+      {
+        "name": "Di tích lịch sử Dinh Độc Lập – History of Independence Palace",
+        "url": "https://dinhdoclap.gov.vn/en/history-of-the-independent-palace/"
+      }
+    ],
+    "status": "VERIFIED",
+    "contentNotes": [],
+    "relatedLocationId": "dinh-doc-lap"
   },
   {
     "id": "dat-ten-1976",
@@ -55,21 +165,6 @@
       "Chưa đọc toàn văn nghị quyết của Quốc hội; nội dung lấy từ ba bài báo và đối chiếu lẫn nhau."
     ],
     "relatedLocationId": null
-  },
-  {
-    "id": "dinh-doc-lap-1975",
-    "titleVi": "30/4/1975: Dinh Độc Lập",
-    "period": "Ngày 30/4/1975",
-    "description": "Ngày 30/4/1975, xe tăng của Lữ đoàn 203 tiến vào Dinh Độc Lập; Tổng thống Dương Văn Minh tuyên bố đầu hàng vô điều kiện, đánh dấu chấm dứt cuộc chiến tranh và mở đầu thời kỳ thống nhất đất nước (theo trang chính thức của di tích).",
-    "sources": [
-      {
-        "name": "Di tích lịch sử Dinh Độc Lập – History of Independence Palace",
-        "url": "https://dinhdoclap.gov.vn/en/history-of-the-independent-palace/"
-      }
-    ],
-    "status": "VERIFIED",
-    "contentNotes": [],
-    "relatedLocationId": "dinh-doc-lap"
   },
   {
     "id": "hop-nhat-2025",

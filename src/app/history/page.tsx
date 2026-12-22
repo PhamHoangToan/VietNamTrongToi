@@ -1,7 +1,7 @@
-import Link from "next/link";
 import SourceList from "@/components/ui/SourceList";
 import { historyFigures, historyPeriods } from "@/lib/history";
-import { getLocation } from "@/lib/locations";
+import { allLocations } from "@/lib/locations";
+import HistoryTimeline from "@/components/ui/HistoryTimeline";
 
 export const metadata = { title: "TP. Hồ Chí Minh trong lịch sử" };
 
@@ -28,30 +28,9 @@ export default function Page() {
       </p>
 
       <h2 className="mt-8 text-2xl font-bold text-vn-gold">Các giai đoạn</h2>
-      <ol className="mt-4 space-y-5 border-l-2 border-vn-gold/50 pl-5">
-        {historyPeriods.map((p) => {
-          const loc = p.relatedLocationId ? getLocation(p.relatedLocationId) : null;
-          return (
-            <li key={p.id}>
-              <p className="text-sm font-bold text-vn-gold">{p.period}</p>
-              <h3 className="text-lg font-bold">{p.titleVi}</h3>
-              <p className="mt-1 leading-relaxed text-vn-cream/90">{p.description}</p>
-              {loc && (
-                <p className="mt-2 text-sm">
-                  Địa danh liên quan:{" "}
-                  <Link href="/space" className="underline hover:text-vn-gold">
-                    {loc.titleVi} (xem trong Không gian)
-                  </Link>
-                </p>
-              )}
-              <Notes notes={p.contentNotes} />
-              <div className="mt-2 text-vn-cream/80">
-                <SourceList sources={p.sources} />
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+      <div className="mt-4">
+        <HistoryTimeline periods={historyPeriods} locationTitles={Object.fromEntries(allLocations.map((l) => [l.id, l.titleVi]))} />
+      </div>
 
       <h2 className="mt-10 text-2xl font-bold text-vn-gold">Nhân vật</h2>
       <ul className="mt-4 grid gap-4 sm:grid-cols-2">
