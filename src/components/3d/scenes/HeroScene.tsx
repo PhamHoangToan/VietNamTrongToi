@@ -1,4 +1,5 @@
 "use client";
+import * as THREE from "three";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import { useRef, useState } from "react";
@@ -23,6 +24,12 @@ function hasWebGL() {
     return false;
   }
 }
+
+// Bản đồ: kéo trái = di chuyển, kéo phải = xoay; cảm ứng: một ngón di chuyển, hai ngón thu phóng/xoay.
+const MAP_CONTROLS = {
+  mouseButtons: { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.ROTATE },
+  touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE },
+};
 
 export default function HeroScene({ interactive = false }: { interactive?: boolean }) {
   const [mapStatus, setMapStatus] = useState<"loading" | "ready" | "missing">("loading");
@@ -59,7 +66,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         <Clouds />
         <CameraRig />
         {interactive && <CameraController />}
-        <OrbitControls makeDefault target={[0, 0, -1.2]} enablePan={false} minDistance={interactive ? 0.4 : 3} maxDistance={25} maxPolarAngle={Math.PI / 2.1} />
+        <OrbitControls makeDefault target={[0, 0, -1.2]} enablePan={interactive} zoomToCursor={interactive} screenSpacePanning={false} {...(interactive ? MAP_CONTROLS : {})} minDistance={interactive ? 0.4 : 3} maxDistance={25} maxPolarAngle={Math.PI / 2.1} />
       </Canvas>
       {interactive && <LocationPanel />}
       {ARCHIPELAGO_LABELS.map((l, i) => (
