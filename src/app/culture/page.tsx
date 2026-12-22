@@ -6,14 +6,21 @@ import { isConfirmed, statusLabelVi } from "@/lib/verification";
 
 export const metadata = { title: "TP. Hồ Chí Minh trong văn hóa" };
 
-// Mô hình do dự án tự dựng bằng Blender (scripts/models/build_models.py), chỉ mang tính diễn họa.
-const MODELS: Record<string, string> = {
-  "trong-dong-dong-son": "/assets/models/artifacts/trong-dong.glb",
-  "non-la": "/assets/models/artifacts/non-la.glb",
-  "ao-dai": "/assets/models/artifacts/ao-dai.glb",
-  "dan-bau": "/assets/models/artifacts/dan-bau.glb",
-  "gom-bat-trang": "/assets/models/artifacts/gom-bat-trang.glb",
-  "thuyen-thung": "/assets/models/artifacts/thuyen-thung.glb",
+// Mô hình do chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI), đã nén texture; chỉ mang tính diễn họa.
+const M = "/assets/models/artifacts/";
+const MODELS: Record<string, { url: string; label: string }[]> = {
+  "trong-dong-dong-son": [{ url: M + "trong-dong.glb", label: "Trống đồng" }],
+  "ao-dai": [{ url: M + "ao-dai.glb", label: "Áo dài" }],
+  "dan-bau": [{ url: M + "dan-bau.glb", label: "Đàn bầu" }],
+  "non-la-hue": [{ url: M + "non-la-hue.glb", label: "Nón lá Huế" }],
+  "non-ngua-phu-gia": [{ url: M + "non-ngua-phu-gia.glb", label: "Nón ngựa Phú Gia" }],
+  "gom-bat-trang": [
+    { url: M + "gom-men-lam.glb", label: "Men lam" },
+    { url: M + "gom-men-nau.glb", label: "Men nâu" },
+    { url: M + "gom-men-ngoc.glb", label: "Men ngọc" },
+    { url: M + "gom-men-ran.glb", label: "Men rạn" },
+    { url: M + "gom-men-trang.glb", label: "Men trắng" },
+  ],
 };
 
 export default function Page() {
@@ -50,10 +57,16 @@ export default function Page() {
               <ContentNotes notes={a.contentNotes} />
               {MODELS[a.id] ? (
                 <div className="mt-3">
-                  <ModelCanvas url={MODELS[a.id]} label={`Mô hình 3D diễn họa: ${a.titleVi}`} />
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {MODELS[a.id].map((m) => (
+                      <figure key={m.url}>
+                        <ModelCanvas url={m.url} label={`Mô hình 3D: ${m.label}`} />
+                        <figcaption className="mt-1 text-xs text-vn-cream/70">{m.label}</figcaption>
+                      </figure>
+                    ))}
+                  </div>
                   <p className="mt-1 text-xs text-vn-cream/60">
-                    Mô hình diễn họa đơn giản do dự án tự dựng, không phải bản quét hay bản sao chính xác của hiện vật; hoa
-                    văn chỉ mang tính gợi hình. Kéo để xoay.
+                    Mô hình 3D do chủ dự án tự dựng, mang tính diễn họa, không phải bản quét hiện vật. Kéo để xoay.
                   </p>
                 </div>
               ) : (

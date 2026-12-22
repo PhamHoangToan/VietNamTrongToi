@@ -11,72 +11,6 @@
     "usageNotes": "Không phải tệp GLB; lưới địa hình tạo trong trình duyệt, chỉ phạm vi TP. Hồ Chí Minh sau hợp nhất. Ranh giới hành chính, không phải ranh giới biển."
   },
   {
-    "id": "model-trong-dong",
-    "dataType": "Trống đồng Đông Sơn",
-    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
-    "sourceUrl": null,
-    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
-    "status": "PLACEHOLDER",
-    "lastChecked": "2026-12-21",
-    "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Trống đồng), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/. Đã gỡ khỏi trang Văn hóa vì không gắn riêng với TP.HCM; tệp còn trong kho."
-  },
-  {
-    "id": "model-non-la",
-    "dataType": "Nón lá",
-    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
-    "sourceUrl": null,
-    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
-    "status": "PLACEHOLDER",
-    "lastChecked": "2026-12-21",
-    "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Nón lá), không phải bản quét hay bản sao chính xác của hiện vật; hoa văn chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
-  },
-  {
-    "id": "model-ao-dai",
-    "dataType": "Áo dài",
-    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
-    "sourceUrl": null,
-    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
-    "status": "PLACEHOLDER",
-    "lastChecked": "2026-12-21",
-    "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Áo dài), không phải bản quét hay bản sao chính xác của hiện vật; chi tiết chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
-  },
-  {
-    "id": "model-gom",
-    "dataType": "Gốm Bát Tràng",
-    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
-    "sourceUrl": null,
-    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
-    "status": "PLACEHOLDER",
-    "lastChecked": "2026-12-21",
-    "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Gốm Bát Tràng, hình bình), không phải bản quét hay bản sao chính xác của hiện vật; dải màu lam chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/. Đã gỡ khỏi trang Văn hóa vì không gắn riêng với TP.HCM; tệp còn trong kho."
-  },
-  {
-    "id": "model-dan-bau",
-    "dataType": "Đàn bầu",
-    "sourceName": "Tự dựng bằng Blender (scripts/models/build_models.py)",
-    "sourceUrl": null,
-    "license": "Do dự án tự dựng; giấy phép chưa được chủ dự án quyết định",
-    "status": "PLACEHOLDER",
-    "lastChecked": "2026-12-21",
-    "format": "GLB",
-    "usageNotes": "Mô hình diễn họa đơn giản (Đàn bầu), không phải bản quét hay bản sao chính xác của hiện vật; chi tiết chỉ gợi hình. Trang Văn hóa ghi rõ điều này. Tệp: public/assets/models/artifacts/."
-  },
-  {
-    "id": "model-thuyen-thung",
-    "dataType": "Thuyền thúng",
-    "sourceName": "Chưa có",
-    "sourceUrl": null,
-    "license": null,
-    "status": "MISSING",
-    "lastChecked": null,
-    "format": "GLB",
-    "usageNotes": "Đã gỡ khỏi phạm vi TP.HCM."
-  },
-  {
     "id": "model-landmarks",
     "dataType": "8 địa danh (low-poly)",
     "sourceName": "Chưa có",
@@ -130,5 +64,60 @@
     "lastChecked": null,
     "format": "MP4/WebM",
     "usageNotes": "Không bắt buộc ở MVP."
+  },
+  {
+    "id": "model-trong-dong",
+    "dataType": "Trống đồng Đông Sơn (ART-01)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": null,
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Mô hình diễn họa trống đồng. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+  },
+  {
+    "id": "model-ao-dai",
+    "dataType": "Áo dài (ART-02)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": null,
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Mô hình diễn họa áo dài. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+  },
+  {
+    "id": "model-gom",
+    "dataType": "Gốm Bát Tràng, 5 dòng men (ART-03)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": null,
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Năm mô hình theo năm dòng men: lam, nâu, ngọc, rạn, trắng. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+  },
+  {
+    "id": "model-dan-bau",
+    "dataType": "Đàn bầu (ART-04)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": null,
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Mô hình diễn họa đàn bầu. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
+  },
+  {
+    "id": "model-non-la",
+    "dataType": "Nón lá Huế và nón ngựa Phú Gia (ART-05)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": null,
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-22",
+    "format": "GLB",
+    "usageNotes": "Hai mô hình. Ảnh tham chiếu của ART-05 thuộc bản quyền báo/trang nguồn, chỉ dùng để tham chiếu, không đưa lên web. Texture đã nén về tối đa 1024 px (WebP) để tải nhanh; mô hình diễn họa, không phải bản quét hiện vật. Tệp gốc ở VIET_NAM_TRONG_TOI."
   }
 ]
