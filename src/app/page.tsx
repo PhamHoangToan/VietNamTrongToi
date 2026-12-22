@@ -4,7 +4,7 @@ import FlagCanvas from "@/components/3d/scenes/FlagCanvas";
 export default function Home() {
   return (
     <main className="relative h-dvh w-full overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-vn-deep to-vn-ocean">
+      <div className="absolute inset-0 bg-[#da251d]">
         <FlagCanvas />
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-24 z-10 px-6 text-center text-vn-cream drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]">
@@ -12,7 +12,7 @@ export default function Home() {
         <p className="mt-3 text-base font-medium md:text-xl">Một hành trình – Ngàn sắc màu – Vạn niềm tự hào</p>
         <Link
           href="/space"
-          className="pointer-events-auto mt-6 inline-block rounded bg-vn-red px-6 py-3 text-sm font-bold text-vn-cream hover:bg-vn-red/90"
+          className="pointer-events-auto mt-6 inline-block rounded bg-vn-gold px-6 py-3 text-sm font-bold text-vn-deep shadow-lg hover:bg-vn-gold/90"
         >
           BẮT ĐẦU HÀNH TRÌNH
         </Link>
