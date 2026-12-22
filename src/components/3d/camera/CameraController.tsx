@@ -25,6 +25,7 @@ export default function CameraController() {
   const camera = useThree((s) => s.camera);
   const controls = useThree((s) => s.controls) as OrbitControlsImpl | null;
   const selectedId = useMapStore((s) => s.selectedId);
+  const resetTick = useMapStore((s) => s.resetTick);
 
   useEffect(() => {
     if (!controls) return;
@@ -37,7 +38,7 @@ export default function CameraController() {
       const y = heightAt(loc.coordinates.lng, loc.coordinates.lat);
       target = { x, y, z };
       pos = { x, y: y + 1.3, z: z + 1.6 };
-    } else if (selectedId === null && Math.abs(camera.position.y - overview.pos.y) < 0.5 && Math.abs(camera.position.z - overview.pos.z) < 0.5) {
+    } else if (resetTick === 0 && selectedId === null && Math.abs(camera.position.y - overview.pos.y) < 0.5 && Math.abs(camera.position.z - overview.pos.z) < 0.5) {
       return; // đang ở toàn cảnh, không cần bay
     }
     gsap.killTweensOf(camera.position);
@@ -51,7 +52,7 @@ export default function CameraController() {
     const opts = { duration: 1.6, ease: "power2.inOut", onUpdate: () => controls.update() };
     gsap.to(camera.position, { ...pos, ...opts });
     gsap.to(controls.target, { ...target, ...opts });
-  }, [selectedId, camera, controls]);
+  }, [selectedId, resetTick, camera, controls]);
 
   return null;
 }

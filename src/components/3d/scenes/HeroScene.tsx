@@ -69,6 +69,15 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         <OrbitControls makeDefault target={[0, 0, -1.2]} enablePan={interactive} zoomToCursor={interactive} screenSpacePanning={false} {...(interactive ? MAP_CONTROLS : {})} minDistance={interactive ? 0.4 : 3} maxDistance={25} maxPolarAngle={Math.PI / 2.1} />
       </Canvas>
       {interactive && <LocationPanel />}
+      {interactive && (
+        <button
+          type="button"
+          onClick={() => useMapStore.getState().resetView()}
+          className="absolute bottom-4 right-4 z-10 rounded bg-vn-gold px-4 py-2 text-sm font-bold text-vn-deep shadow-lg hover:bg-vn-gold/90"
+        >
+          Về toàn cảnh
+        </button>
+      )}
       {ARCHIPELAGO_LABELS.map((l, i) => (
         <span
           key={l.text}
