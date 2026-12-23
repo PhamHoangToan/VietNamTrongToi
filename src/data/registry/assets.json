@@ -141,5 +141,16 @@
     "lastChecked": "2026-12-23",
     "format": "GLB",
     "usageNotes": "Phục dựng minh họa theo ảnh Wikimedia Commons (chỉ dùng để tham chiếu, không đưa lên web), không phải bản đo đạc; texture tự sinh."
+  },
+  {
+    "id": "model-dinh-doc-lap",
+    "dataType": "Dinh Độc Lập: tòa nhà, khuôn viên, nội thất (ART-08)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); mặt bằng từ © OpenStreetMap contributors",
+    "sourceUrl": "https://www.openstreetmap.org/way/39598493",
+    "license": "Đường bao OSM theo ODbL; mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-23",
+    "format": "GLB",
+    "usageNotes": "Phục dựng minh họa theo ảnh Wikimedia Commons (chỉ dùng để tham chiếu, không đưa lên web), không phải bản đo đạc; texture tự sinh."
   }
 ]

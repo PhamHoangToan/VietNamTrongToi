@@ -16,6 +16,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/ben-nha-rong",
     link: "Xem Bến Nhà Rồng năm 1911",
   },
+  "dinh-doc-lap": {
+    note: "Đang hiện mô hình Dinh và sân trước: phục dựng minh họa, phóng to nhiều lần so với bản đồ.",
+    href: "/dinh-doc-lap",
+    link: "Xem khuôn viên và nội thất Dinh",
+  },
 };
 
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.
