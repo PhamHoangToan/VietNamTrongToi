@@ -20,7 +20,7 @@ export default function NhaRongViewer() {
         ))}
       </div>
       <div className="mt-3">
-        <ModelCanvas key={current.id} url={`/assets/models/ben-nha-rong/${current.id}.glb`} label={`Mô hình 3D: Bến Nhà Rồng, ${current.label.toLowerCase()}`} explore />
+        <ModelCanvas key={current.id} url={`/assets/models/ben-nha-rong/${current.id}.glb?v=2`} label={`Mô hình 3D: Bến Nhà Rồng, ${current.label.toLowerCase()}`} explore />
       </div>
       <p className="mt-1 text-xs text-vn-cream/60">Kéo để xoay, cuộn hoặc chụm hai ngón để phóng to, chuột phải hoặc hai ngón để di chuyển.</p>
     </section>
