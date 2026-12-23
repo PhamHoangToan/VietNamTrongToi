@@ -8,6 +8,7 @@ import CameraController from "@/components/3d/camera/CameraController";
 import LocationPanel from "@/components/ui/LocationPanel";
 import Clouds from "@/components/3d/effects/Clouds";
 import CityMap from "@/components/3d/maps/CityMap";
+import ConDaoSaBan from "@/components/3d/maps/ConDaoSaBan";
 import LandmarkMarkers from "@/components/3d/maps/LandmarkMarkers";
 import ProvinceBorders from "@/components/3d/maps/ProvinceBorders";
 import { useMapStore } from "@/store/useMapStore";
@@ -57,6 +58,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         <CityMap onStatus={setMapStatus} />
         <ProvinceBorders ready={mapStatus === "ready"} interactive={interactive} />
         <LandmarkMarkers ready={mapStatus === "ready"} interactive={interactive} />
+        {interactive && <ConDaoSaBan ready={mapStatus === "ready"} />}
         <Clouds />
         <CameraRig />
         {interactive && <CameraController />}

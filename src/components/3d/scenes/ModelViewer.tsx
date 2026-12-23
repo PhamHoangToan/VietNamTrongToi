@@ -5,7 +5,7 @@ import { Suspense, useEffect, useMemo } from "react";
 import { Box3, Vector3 } from "three";
 
 // Chuẩn hóa mô hình: đưa tâm về gốc và co về cao/rộng tối đa 1 đơn vị để khung hình luôn vừa.
-function Model({ url, hide }: { url: string; hide?: string }) {
+export function Model({ url, hide }: { url: string; hide?: string }) {
   const { scene } = useGLTF(url);
   const invalidate = useThree((s) => s.invalidate);
   const obj = useMemo(() => {
