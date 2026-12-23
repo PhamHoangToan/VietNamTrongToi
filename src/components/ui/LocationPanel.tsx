@@ -5,6 +5,19 @@ import { useMapStore } from "@/store/useMapStore";
 import { allLocations, categoryLabel, getLocation, hasPin, regionLabel } from "@/lib/locations";
 import { isConfirmed, statusLabelVi } from "@/lib/verification";
 
+const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> = {
+  "con-dao": {
+    note: "Sa bàn 3D đang hiện phủ lên đảo trên bản đồ: phục dựng minh họa, không phải bản đồ vị trí thật.",
+    href: "/con-dao",
+    link: "Xem Trại 2, chuồng cọp, Cầu Tàu, Hàng Dương",
+  },
+  "ben-nha-rong": {
+    note: "Đang hiện mô hình Bảo tàng ngày nay: phục dựng minh họa, phóng to nhiều lần so với bản đồ.",
+    href: "/ben-nha-rong",
+    link: "Xem Bến Nhà Rồng năm 1911",
+  },
+};
+
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.
 export default function LocationPanel() {
   const hoveredId = useMapStore((s) => s.hoveredId);
@@ -76,17 +89,17 @@ export default function LocationPanel() {
           <p className="mt-4 text-sm leading-relaxed text-vn-cream/90">
             {loc.description && isConfirmed(loc.status) ? loc.description : "Chưa có nội dung mô tả được kiểm chứng."}
           </p>
-          {loc.id === "con-dao" && (
+          {SA_BAN_INFO[loc.id] && (
             <div className="mt-3">
               {saBanHidden ? (
                 <button type="button" onClick={() => useMapStore.getState().setSaBanHidden(false)} className="rounded border border-vn-cream/40 px-3 py-1.5 text-sm hover:bg-vn-cream/10">
                   Hiện lại sa bàn 3D trên bản đồ
                 </button>
               ) : (
-                <p className="text-xs text-vn-cream/60">Sa bàn 3D đang hiện phủ lên đảo trên bản đồ: phục dựng minh họa, không phải bản đồ vị trí thật. Bấm ✕ dưới bản đồ để tắt.</p>
+                <p className="text-xs text-vn-cream/60">{SA_BAN_INFO[loc.id].note} Bấm ✕ dưới bản đồ để tắt.</p>
               )}
-              <Link href="/con-dao" className="mt-2 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
-                Xem Trại 2, chuồng cọp, Cầu Tàu, Hàng Dương
+              <Link href={SA_BAN_INFO[loc.id].href} className="mt-2 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
+                {SA_BAN_INFO[loc.id].link}
               </Link>
             </div>
           )}

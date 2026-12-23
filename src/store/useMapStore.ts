@@ -5,7 +5,7 @@ interface MapState {
   selectedId: string | null;
   province: string | null;
   resetTick: number;
-  /** Người dùng đã tắt sa bàn 3D của Côn Đảo trên bản đồ; tự bật lại khi chọn địa danh khác rồi chọn lại. */
+  /** Người dùng đã tắt sa bàn 3D trên bản đồ; tự bật lại khi chọn địa danh khác rồi chọn lại. */
   saBanHidden: boolean;
   setSaBanHidden: (hidden: boolean) => void;
   setHovered: (id: string | null) => void;
