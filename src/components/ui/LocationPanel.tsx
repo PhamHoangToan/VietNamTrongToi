@@ -36,6 +36,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/doc-cay-cam",
     link: "Xem con dốc, khu bia, năm 1947 và 1954",
   },
+  "minh-dam": {
+    note: "Đang hiện sa bàn phần nam dãy Minh Đạm: minh họa, cao độ phóng đại, không phải ranh giới di tích.",
+    href: "/minh-dam",
+    link: "Xem núi, hang đá, đền liệt sĩ và căn cứ minh họa",
+  },
   "nha-luu-niem-vo-thi-sau": {
     note: "Đang hiện sa bàn khu lưu niệm: phục dựng minh họa, phóng to nhiều lần so với bản đồ.",
     href: "/vo-thi-sau",

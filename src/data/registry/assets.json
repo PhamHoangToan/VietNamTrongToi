@@ -198,6 +198,17 @@
     "usageNotes": "Sa bàn minh họa, không phải số liệu đo đạc; cao độ phóng đại 2,5 lần; cảnh 1947 không phải sơ đồ tác chiến. Ảnh Sun World và Google Maps chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh. Chữ bia 1954 chép từ ảnh, chưa đối chiếu tại chỗ."
   },
   {
+    "id": "model-minh-dam",
+    "dataType": "Khu di tích lịch sử Minh Đạm: sa bàn dãy núi, khu đại diện, Đá Chẻ, hang, căn cứ minh họa, khu tưởng niệm (ART-13)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); vị trí, đường © OpenStreetMap contributors; độ cao SRTM",
+    "sourceUrl": "https://www.openstreetmap.org/node/2653846762",
+    "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; dữ liệu OpenStreetMap theo ODbL",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-23",
+    "format": "GLB",
+    "usageNotes": "Sa bàn minh họa, không phải số liệu đo đạc; cao độ tổng quan phóng đại 1,3 lần, Đá Chẻ trên tổng quan phóng to 6 lần; phần khuất trong hang là suy đoán; căn cứ kháng chiến là không gian tái dựng minh họa. Ảnh báo chí và ảnh Wikimedia Commons chỉ để tham chiếu, không đưa lên web; texture tự sinh."
+  },
+  {
     "id": "image-hero-hcm-2025",
     "dataType": "Ảnh nền trang chủ: TP.HCM sau sáp nhập 2025 (4 tệp: jpg, webp, webp 1024, webp dọc)",
     "sourceName": "Chưa ghi nhận: nguồn gốc ảnh chưa được ghi lại trong dự án",

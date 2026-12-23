@@ -16,6 +16,7 @@ export const SA_BAN: Record<string, { url: string; size: number }> = {
   "cu-chi": { url: "/assets/models/dia-dao-cu-chi/sa-ban.glb?v=3", size: 0.8 },
   "rung-sac": { url: "/assets/models/rung-sac/sa-ban.glb?v=1", size: 0.8 },
   "doc-cay-cam": { url: "/assets/models/doc-cay-cam/sa-ban.glb?v=1", size: 0.8 },
+  "minh-dam": { url: "/assets/models/minh-dam/sa-ban.glb?v=1", size: 0.8 },
   "nha-luu-niem-vo-thi-sau": { url: "/assets/models/vo-thi-sau/sa-ban.glb?v=1", size: 0.8 },
 };
 const LIFT = 0.3; // nâng sa bàn lên trên đảo để phủ lên mà không chìm vào địa hình
