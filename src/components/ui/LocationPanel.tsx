@@ -96,7 +96,7 @@ export default function LocationPanel() {
       </nav>
 
       {hovered && !loc && (
-        <p role="status" className="pointer-events-none absolute left-1/2 top-40 md:top-20 z-10 -translate-x-1/2 rounded bg-vn-deep/90 px-3 py-1.5 text-sm font-medium text-vn-cream">
+        <p role="status" className="pointer-events-none absolute left-1/2 top-60 md:top-20 z-10 -translate-x-1/2 rounded bg-vn-deep/90 px-3 py-1.5 text-sm font-medium text-vn-cream">
           {hovered.titleVi}
         </p>
       )}
@@ -104,7 +104,7 @@ export default function LocationPanel() {
       {loc && (
         <aside
           aria-label={`Thông tin: ${loc.titleVi}`}
-          className="absolute inset-x-0 bottom-0 z-20 max-h-[55vh] overflow-y-auto rounded-t bg-vn-deep/95 p-5 text-vn-cream md:inset-x-auto md:bottom-auto md:right-4 md:top-20 md:max-h-[calc(100vh-7rem)] md:w-96 md:rounded"
+          className="absolute inset-x-0 bottom-0 z-20 max-h-[45vh] overflow-y-auto rounded-t bg-vn-deep p-5 text-vn-cream md:inset-x-auto md:bottom-auto md:right-4 md:top-20 md:max-h-[calc(100vh-7rem)] md:w-96 md:rounded"
         >
           <div className="flex items-start justify-between gap-3">
             <h2 className="text-xl font-bold text-vn-gold">{loc.titleVi}</h2>

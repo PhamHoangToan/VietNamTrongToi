@@ -19,6 +19,13 @@ export default function Header() {
   const [hidden, setHidden] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const lastY = useRef(0);
+  const navRef = useRef<HTMLElement>(null);
+
+  // Điện thoại: đưa mục đang xem vào giữa thanh menu cuộn ngang.
+  useEffect(() => {
+    const el = navRef.current?.querySelector<HTMLElement>('[aria-current="page"]');
+    el?.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+  }, [pathname]);
 
   // Ẩn khi cuộn xuống, hiện lại khi cuộn lên; rAF để không giật.
   useEffect(() => {
@@ -46,7 +53,7 @@ export default function Header() {
     <header
       style={{ perspective: "800px" }}
       className={`fixed inset-x-0 top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 backdrop-blur-md transition-[transform,padding,background-color,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:px-8 ${
-        scrolled ? "bg-vn-deep/85 py-2 shadow-lg shadow-black/30" : "bg-vn-deep/60 py-3"
+        scrolled ? "bg-vn-deep/85 pb-2 pt-[calc(env(safe-area-inset-top)+0.5rem)] shadow-lg shadow-black/30" : "bg-vn-deep/60 pb-3 pt-[calc(env(safe-area-inset-top)+0.75rem)]"
       } ${hidden ? "-translate-y-full" : "translate-y-0"}`}
     >
       <Link
@@ -55,7 +62,11 @@ export default function Header() {
       >
         MỘT VÒNG SÀI GÒN
       </Link>
-      <nav aria-label="Điều hướng chính" className="order-last flex w-full gap-4 overflow-x-auto whitespace-nowrap text-sm font-medium md:order-none md:w-auto md:gap-5">
+      <nav
+        ref={navRef}
+        aria-label="Điều hướng chính"
+        className="order-last -mx-4 flex w-[calc(100%+2rem)] snap-x gap-1 overflow-x-auto overscroll-x-contain whitespace-nowrap px-4 text-sm font-medium [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-md:[mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-28px),transparent)] md:order-none md:mx-0 md:w-auto md:gap-5 md:px-0"
+      >
         {links.map((l) => {
           const active = pathname.startsWith(l.href);
           return (
@@ -63,9 +74,9 @@ export default function Header() {
               key={l.href}
               href={l.href}
               aria-current={active ? "page" : undefined}
-              className={`relative py-1 transition-[transform,color] duration-300 ease-out hover:-translate-y-0.5 hover:text-vn-gold hover:[transform:translateY(-2px)_rotateX(-14deg)] motion-reduce:transition-none ${
+              className={`relative snap-center px-2 py-2 transition-[transform,color] duration-300 ease-out active:scale-95 md:px-0 md:py-1 hover:text-vn-gold hover:[transform:translateY(-2px)_rotateX(-14deg)] motion-reduce:transition-none ${
                 active ? "text-vn-gold" : ""
-              } after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded after:bg-vn-gold after:transition-transform after:duration-300 ${
+              } after:absolute after:inset-x-2 after:bottom-0 md:after:inset-x-0 md:after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded after:bg-vn-gold after:transition-transform after:duration-300 ${
                 active ? "after:scale-x-100" : "after:scale-x-0 hover:after:scale-x-100"
               }`}
             >
