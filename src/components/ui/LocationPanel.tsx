@@ -75,7 +75,7 @@ export default function LocationPanel() {
           </p>
           {loc.id === "con-dao" && (
             <div className="mt-3">
-              <ModelCanvas key={loc.id} url="/assets/models/con-dao/con-dao-overview.glb" label="Mô hình 3D: sa bàn Nhà tù Côn Đảo" />
+              <ModelCanvas key={loc.id} url="/assets/models/con-dao/con-dao-overview.glb" label="Mô hình 3D: sa bàn Nhà tù Côn Đảo" still />
               <p className="mt-1 text-xs text-vn-cream/60">Sa bàn phục dựng minh họa, không phải bản đồ vị trí thật. Kéo để xoay.</p>
               <Link href="/con-dao" className="mt-2 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
                 Xem Trại 2, chuồng cọp, Cầu Tàu, Hàng Dương
