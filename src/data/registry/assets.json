@@ -174,5 +174,16 @@
     "lastChecked": "2026-12-23",
     "format": "GLB",
     "usageNotes": "Sa bàn minh họa, không phải bản đồ hay sơ đồ căn cứ; vị trí, số lượng, kích thước là ước lượng. Ảnh tham chiếu: loạt ảnh quân đội Mỹ (Đại đội B, Tiểu đoàn 3, Trung đoàn 60 Bộ binh) chụp ngày 27/10/1967 một kho dự trữ của quân giải phóng gần Rừng Sác, NARA 111-CCV-586B-SC661926 đến SC661934, public domain theo Commons; chú thích ảnh không nói kho thuộc đơn vị nào. Chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh. Đã đối chiếu với VOV, hồi ký Lê Bá Ước (bản đăng lại trên quansuvn.net) và Tuổi Trẻ ngày 23/12/2026: sạp, chưng cất nước, bồn hứng mưa, hầm nổi, cầu thân chà là, rải chất độc đều có trong nguồn. Chưa kiểm chứng: hòm trong ảnh, và ảnh báo dùng cho xuồng, trang phục."
+  },
+  {
+    "id": "model-vo-thi-sau",
+    "dataType": "Khu lưu niệm Võ Thị Sáu, Đất Đỏ: nhà lưu niệm, tượng đài, đền thờ, công viên (ART-11)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); đường bao © OpenStreetMap contributors; tượng nguyên tác: nhà điêu khắc Trần Thanh Thanh",
+    "sourceUrl": "https://www.openstreetmap.org/way/569352552",
+    "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; dữ liệu OpenStreetMap theo ODbL",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-23",
+    "format": "GLB",
+    "usageNotes": "Phục dựng minh họa theo ảnh báo chí, không phải số liệu đo đạc; khoảng cách giữa hai khu được rút ngắn; tượng, phù điêu giản lược. Ảnh báo chí chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh."
   }
 ]
