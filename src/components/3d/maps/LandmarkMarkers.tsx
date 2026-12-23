@@ -4,7 +4,7 @@ import { mapLocations, hasPin } from "@/lib/locations";
 import { heightAt, lngLatToXZ } from "./CityMap";
 
 const items = mapLocations.filter(hasPin);
-const PIN = 3; // bản đồ phóng to ~8,6 lần so với bản cả nước cũ nên pin phóng theo
+const PIN = 0.8; // nhỏ để Đức Bà, Bưu điện, Dinh Độc Lập (cách nhau dưới 1 km) không chồng lên nhau
 
 // Phải render sau khi địa hình đã nạp (prop ready) để pin đặt đúng độ cao.
 // Chuột: hover làm nổi bật, click mở. Cảm ứng: chạm lần 1 làm nổi bật, chạm lần 2 mở.
@@ -25,7 +25,7 @@ export default function LandmarkMarkers({ ready, interactive }: { ready: boolean
               <cylinderGeometry args={[0.004, 0.004, 0.12, 6]} />
               <meshStandardMaterial color="#f7ebd3" />
             </mesh>
-            <mesh position={[0, 0.13, 0]} scale={active ? 1.6 : 1}>
+            <mesh position={[0, 0.13, 0]} scale={active ? 1.3 : 1}>
               <sphereGeometry args={[0.03, 12, 12]} />
               <meshStandardMaterial color={active ? "#f4b942" : "#b91f24"} emissive={active ? "#f4b942" : "#b91f24"} emissiveIntensity={active ? 0.8 : 0.4} />
             </mesh>
