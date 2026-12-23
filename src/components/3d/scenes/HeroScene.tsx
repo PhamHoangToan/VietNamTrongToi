@@ -1,7 +1,7 @@
 "use client";
 import * as THREE from "three";
 import { Canvas } from "@react-three/fiber";
-import { OrbitControls } from "@react-three/drei";
+import { OrbitControls, useProgress } from "@react-three/drei";
 import { useState } from "react";
 import CameraRig from "@/components/3d/camera/CameraRig";
 import CameraController from "@/components/3d/camera/CameraController";
@@ -35,6 +35,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
   const [mapStatus, setMapStatus] = useState<"loading" | "ready" | "missing">("loading");
   const [webgl] = useState(hasWebGL);
   const province = useMapStore((s) => s.province);
+  const { active: loading, progress } = useProgress(); // mô hình sa bàn nặng 7–11 MB: báo đang tải để người xem không tưởng là lỗi
   const saBanOpen = useMapStore((s) => !!s.selectedId && s.selectedId in SA_BAN && !s.saBanHidden);
 
   if (!webgl) {
@@ -83,7 +84,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
           aria-label="Tắt mô hình 3D sa bàn"
           className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2 rounded-full bg-vn-deep/90 px-4 py-2 text-sm font-medium text-vn-cream shadow-lg hover:bg-vn-deep"
         >
-          <span aria-hidden="true" className="text-lg leading-none">✕</span> Tắt sa bàn 3D
+          <span aria-hidden="true" className="text-lg leading-none">✕</span> {loading ? `Đang tải sa bàn 3D… ${Math.round(progress)}% · bấm để hủy` : "Tắt sa bàn 3D"}
         </button>
       )}
       {interactive && province && (
