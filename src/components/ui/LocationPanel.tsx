@@ -26,6 +26,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/dia-dao-cu-chi",
     link: "Xem các tầng hầm, Bến Dược, Bến Đình",
   },
+  "rung-sac": {
+    note: "Đang hiện sa bàn rừng ngập mặn: minh họa, không phải sơ đồ căn cứ, phóng to nhiều lần so với bản đồ.",
+    href: "/rung-sac",
+    link: "Xem sạp, xuồng và kênh rạch",
+  },
 };
 
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.

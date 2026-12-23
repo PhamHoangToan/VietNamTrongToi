@@ -163,5 +163,16 @@
     "lastChecked": "2026-12-23",
     "format": "GLB",
     "usageNotes": "Sơ đồ minh họa theo ảnh, không phải bản đồ khảo sát, không theo tỷ lệ; độ sâu tầng và kích thước hầm là ước lượng. Ảnh di tích chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh."
+  },
+  {
+    "id": "model-rung-sac",
+    "dataType": "Căn cứ Rừng Sác: sa bàn rừng ngập mặn, sạp, xuồng (ART-10)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI)",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=%22Rung+Sat%22+%22Company+B%22",
+    "license": "Do chủ dự án tạo; giấy phép chưa được chủ dự án quyết định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-23",
+    "format": "GLB",
+    "usageNotes": "Sa bàn minh họa, không phải bản đồ hay sơ đồ căn cứ; vị trí, số lượng, kích thước là ước lượng. Ảnh tư liệu chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh."
   }
 ]
