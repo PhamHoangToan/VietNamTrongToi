@@ -21,3 +21,25 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Nền Hero trang chủ: TP.HCM sau sáp nhập 2025 (TP.HCM cũ – Bình Dương cũ – Bà Rịa–Vũng Tàu cũ) */
+.hero-bg {
+  background: #263746 url("/assets/images/hero-hcm-2025.jpg") center / cover no-repeat;
+  background-image: image-set(url("/assets/images/hero-hcm-2025.webp") type("image/webp"), url("/assets/images/hero-hcm-2025.jpg") type("image/jpeg"));
+  animation: hero-drift 30s ease-in-out infinite alternate;
+}
+@media (max-width: 767px) {
+  /* điện thoại xoay ngang: bản ngang nhẹ, dịch sang trái để giữ đường chân trời TP.HCM */
+  .hero-bg { background-image: url("/assets/images/hero-hcm-2025-1024.webp"); background-position: 35% center; }
+}
+@media (max-width: 1023px) and (orientation: portrait) {
+  /* ảnh dọc riêng: TP.HCM ở chân trời, Bình Dương ở giữa, cảng Vũng Tàu ở tiền cảnh */
+  .hero-bg { background-image: url("/assets/images/hero-hcm-2025-portrait.webp"); background-position: center bottom; }
+}
+@keyframes hero-drift {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+/* trang chủ không hiện thanh menu chung */
+body:has(.home-hero) > header { display: none; }

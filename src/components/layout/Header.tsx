@@ -14,7 +14,7 @@ export default function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 bg-vn-deep/70 px-4 py-3 backdrop-blur md:px-8">
       <Link href="/" className="text-base font-bold tracking-wide text-vn-gold md:text-lg">
-        VIỆT NAM TRONG TÔI
+        MỘT VÒNG SÀI GÒN
       </Link>
       <nav aria-label="Điều hướng chính" className="order-last flex w-full gap-4 overflow-x-auto whitespace-nowrap text-sm font-medium md:order-none md:w-auto md:gap-5">
         {links.map((l) => (

@@ -10,7 +10,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "Việt Nam trong Tôi – TP. Hồ Chí Minh",
+  title: "Một Vòng Sài Gòn – TP. Hồ Chí Minh",
   description: "Một hành trình – Ngàn sắc màu – Vạn niềm tự hào",
 };
 
