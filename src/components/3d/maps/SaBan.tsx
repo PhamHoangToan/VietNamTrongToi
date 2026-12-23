@@ -10,10 +10,10 @@ import { heightAt, lngLatToXZ } from "./CityMap";
 // ?v=N: máy chủ cho cache tệp mô hình 7 ngày, tăng N mỗi khi đổi tệp .glb để người xem lấy bản mới
 // size = cạnh lớn nhất của sa bàn, đơn vị cảnh (đảo Côn Đảo trên bản đồ rộng khoảng 0,8)
 export const SA_BAN: Record<string, { url: string; size: number }> = {
-  "con-dao": { url: "/assets/models/con-dao/con-dao-overview.glb", size: 0.8 },
-  "ben-nha-rong": { url: "/assets/models/ben-nha-rong/sa-ban.glb?v=2", size: 0.7 },
-  "dinh-doc-lap": { url: "/assets/models/dinh-doc-lap/sa-ban.glb", size: 0.7 },
-  "cu-chi": { url: "/assets/models/dia-dao-cu-chi/sa-ban.glb", size: 0.8 },
+  "con-dao": { url: "/assets/models/con-dao/con-dao-overview.glb?v=3", size: 0.8 },
+  "ben-nha-rong": { url: "/assets/models/ben-nha-rong/sa-ban.glb?v=3", size: 0.7 },
+  "dinh-doc-lap": { url: "/assets/models/dinh-doc-lap/sa-ban.glb?v=3", size: 0.7 },
+  "cu-chi": { url: "/assets/models/dia-dao-cu-chi/sa-ban.glb?v=3", size: 0.8 },
 };
 const LIFT = 0.3; // nâng sa bàn lên trên đảo để phủ lên mà không chìm vào địa hình
 

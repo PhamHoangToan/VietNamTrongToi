@@ -11,7 +11,7 @@ const BASE = "/assets/models/dinh-doc-lap";
 
 // Ba tệp chung một gốc toạ độ nên đặt thẳng vào cảnh, không co hay dời.
 function Part({ file, visible = true, room }: { file: string; visible?: boolean; room?: string }) {
-  const { scene } = useGLTF(`${BASE}/${file}.glb`);
+  const { scene } = useGLTF(`${BASE}/${file}.glb?v=3`);
   const invalidate = useThree((s) => s.invalidate);
   useEffect(() => {
     if (room) scene.children.forEach((o) => (o.visible = o.name.startsWith(room)));

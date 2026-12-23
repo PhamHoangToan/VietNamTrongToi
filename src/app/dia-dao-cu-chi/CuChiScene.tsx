@@ -12,7 +12,7 @@ type Visible = (name: string) => boolean;
 
 // Các tệp chung một gốc toạ độ nên đặt thẳng vào cảnh. mirror: nhân đôi vỏ hầm qua mặt cắt để khép ống khi đứng bên trong.
 function Part({ file, visible, mirror = false }: { file: string; visible: Visible; mirror?: boolean }) {
-  const { scene } = useGLTF(`${BASE}/${file}.glb`);
+  const { scene } = useGLTF(`${BASE}/${file}.glb?v=3`);
   const invalidate = useThree((s) => s.invalidate);
   const other = useMemo(() => (mirror ? scene.clone(true) : null), [scene, mirror]);
   useEffect(() => {

@@ -32,7 +32,7 @@ export default function ConDaoViewer() {
       <div className="mt-3">
         <ModelCanvas
           key={current.id}
-          url={`/assets/models/con-dao/${current.id}.glb`}
+          url={`/assets/models/con-dao/${current.id}.glb?v=3`}
           label={`Mô hình 3D: ${current.label}`}
           explore
           hide={hasRoof && noRoof ? "ROOF" : undefined}
