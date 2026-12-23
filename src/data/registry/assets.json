@@ -178,7 +178,7 @@
   {
     "id": "model-vo-thi-sau",
     "dataType": "Khu lưu niệm Võ Thị Sáu, Đất Đỏ: nhà lưu niệm, tượng đài, đền thờ, công viên (ART-11)",
-    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); đường bao © OpenStreetMap contributors; tượng nguyên tác: nhà điêu khắc Trần Thanh Thanh",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); đường bao © OpenStreetMap contributors",
     "sourceUrl": "https://www.openstreetmap.org/way/569352552",
     "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; dữ liệu OpenStreetMap theo ODbL",
     "status": "PLACEHOLDER",
