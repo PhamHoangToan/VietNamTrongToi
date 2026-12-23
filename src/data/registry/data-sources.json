@@ -31,13 +31,13 @@
   },
   {
     "id": "coords-landmarks",
-    "dataType": "Tọa độ 8 địa danh",
+    "dataType": "Tọa độ 11 địa danh",
     "sourceName": "Wikidata, OpenStreetMap (Nominatim), Wikipedia (chỉ tham khảo)",
     "sourceUrl": "https://www.wikidata.org/",
     "license": "Wikidata CC0; OSM ODbL (cần ghi công © OpenStreetMap contributors); Wikipedia CC BY-SA",
     "status": "CROSS_CHECKED",
-    "lastChecked": "2026-12-22",
-    "usageNotes": "Tọa độ 7 địa danh có pin (Côn Đảo, Bến Nhà Rồng, Củ Chi, Dinh Độc Lập, Nhà thờ Đức Bà, Bưu điện Trung tâm, Lăng Ông Bà Chiểu) đối chiếu Wikidata/OSM, lệch tối đa 0,41 km (Củ Chi). Căn cứ Rừng Sác: pin tạm tại Đền tưởng niệm AHLS Rừng Sác (OSM + báo Nhân Dân) theo yêu cầu của chủ dự án, không phải tọa độ đã xác minh của khu di tích. Điểm đại diện, chưa đọc nguồn chính thức nêu tọa độ."
+    "lastChecked": "2026-12-23",
+    "usageNotes": "Tọa độ 7 địa danh có pin (Côn Đảo, Bến Nhà Rồng, Củ Chi, Dinh Độc Lập, Nhà thờ Đức Bà, Bưu điện Trung tâm, Lăng Ông Bà Chiểu) đối chiếu Wikidata/OSM, lệch tối đa 0,41 km (Củ Chi). Căn cứ Rừng Sác: pin tạm tại Đền tưởng niệm AHLS Rừng Sác (OSM + báo Nhân Dân) theo yêu cầu của chủ dự án, không phải tọa độ đã xác minh của khu di tích. Điểm đại diện, chưa đọc nguồn chính thức nêu tọa độ. Thêm 3 địa danh Bà Rịa – Vũng Tàu cũ (23/12/2026): Dốc Cây Cám, Nhà lưu niệm Võ Thị Sáu, Minh Đạm. Mỗi điểm có Plus Code Google Maps do chủ dự án cung cấp (giải mã bằng thuật toán Open Location Code) trùng khớp với điểm OSM (lệch 0,00–0,04 km); Minh Đạm còn đối chiếu Wikidata Q139907477 (lệch 0,52 km, núi dài 9 km). Wikidata không có mục riêng cho 2 di tích còn lại. Nominatim không truy cập được lúc kiểm tra nên dùng Overpass; chưa đọc nguồn chính thức nêu tọa độ."
   },
   {
     "id": "content-history",
@@ -51,13 +51,13 @@
   },
   {
     "id": "content-landmarks",
-    "dataType": "Mô tả và ý nghĩa 8 địa danh",
-    "sourceName": "Cục Di sản văn hóa (dsvh.gov.vn); Bộ VHTTDL; Cổng thông tin Di tích lịch sử Dinh Độc Lập; Báo Biên phòng; ANTV",
+    "dataType": "Mô tả và ý nghĩa 11 địa danh",
+    "sourceName": "Cục Di sản văn hóa (dsvh.gov.vn); Bộ VHTTDL; Cổng thông tin Di tích lịch sử Dinh Độc Lập; Báo Biên phòng; ANTV; Bảo tàng Bà Rịa – Vũng Tàu; báo Đại Đoàn Kết, Nhân Dân; VietNamNet",
     "sourceUrl": "https://dsvh.gov.vn/",
     "license": "Chưa đọc điều khoản sử dụng của từng trang; nội dung được diễn đạt lại ngắn gọn kèm liên kết nguồn, không sao chép nguyên văn.",
     "status": "VERIFIED",
-    "lastChecked": "2026-12-22",
-    "usageNotes": "8 địa danh. Lăng Ông Bà Chiểu: danh sách di tích Sở VHTT (QĐ 1288-VH/QĐ 16/11/1988) + SGGP, CROSS_CHECKED. Côn Đảo: Cục Di sản + Quyết định 548/QĐ-TTg (đọc trực tiếp). Củ Chi, Dinh Độc Lập: đã xác minh. Căn cứ Rừng Sác: danh sách xếp hạng của Sở VHTT TP.HCM (QĐ 101/2004/QĐ-BVHTT) + Báo Văn hóa, CROSS_CHECKED, chưa có tọa độ. Nhà thờ Đức Bà, Bưu điện Trung tâm: cổng du lịch của thành phố (một nguồn mỗi mục), không nêu cấp xếp hạng vì không có trong danh sách đến 20/4/2016. Bến Nhà Rồng: CROSS_CHECKED, chưa đọc văn bản xếp hạng."
+    "lastChecked": "2026-12-23",
+    "usageNotes": "11 địa danh (8 ban đầu + 3 thêm ngày 23/12/2026). Lăng Ông Bà Chiểu: danh sách di tích Sở VHTT (QĐ 1288-VH/QĐ 16/11/1988) + SGGP, CROSS_CHECKED. Côn Đảo: Cục Di sản + Quyết định 548/QĐ-TTg (đọc trực tiếp). Củ Chi, Dinh Độc Lập: đã xác minh. Căn cứ Rừng Sác: danh sách xếp hạng của Sở VHTT TP.HCM (QĐ 101/2004/QĐ-BVHTT) + Báo Văn hóa, CROSS_CHECKED, chưa có tọa độ. Nhà thờ Đức Bà, Bưu điện Trung tâm: cổng du lịch của thành phố (một nguồn mỗi mục), không nêu cấp xếp hạng vì không có trong danh sách đến 20/4/2016. Bến Nhà Rồng: CROSS_CHECKED, chưa đọc văn bản xếp hạng. Dốc Cây Cám: VERIFIED, trang Bảo tàng BR-VT đọc trực tiếp (một nguồn, không nêu cấp xếp hạng). Nhà lưu niệm Võ Thị Sáu: CROSS_CHECKED (Đại Đoàn Kết + Nhân Dân), lệch năm công nhận di tích (1989 so với QĐ 15/QĐ-BT 27/01/1986 trong bài chủ dự án), không ghi năm. Minh Đạm: CROSS_CHECKED mức hạn chế (VietNamNet bản tiếng Anh 2013), phần lớn chi tiết trong bài chủ dự án chưa có nguồn đọc được nên để trong ghi chú; Báo BR-VT và cổng du lịch tỉnh BR-VT chưa đọc được nội dung (trang dùng JavaScript). Hai bài do chủ dự án cung cấp (Võ Thị Sáu, Minh Đạm) chưa rõ nguồn gốc."
   },
   {
     "id": "content-culture",

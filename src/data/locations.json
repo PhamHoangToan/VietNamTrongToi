@@ -373,5 +373,142 @@
       "Lễ hội Khai Hạ – Cầu An, di sản văn hóa phi vật thể quốc gia, tổ chức tại khu lăng theo Báo Pháp Luật TP.HCM (xem trang Văn hóa)."
     ],
     "clue": "Khu lăng mộ và nơi thờ tự một Tả quân (1764–1832) từng hai lần làm Tổng trấn Gia Định thành; là di tích quốc gia nhóm kiến trúc nghệ thuật."
+  },
+  {
+    "id": "doc-cay-cam",
+    "titleVi": "Di tích Dốc Cây Cám",
+    "description": "Di tích nằm ở ấp Núi Nhọn, xã Láng Dài (huyện Đất Đỏ, Bà Rịa – Vũng Tàu cũ), bên quốc lộ 55. Theo Bảo tàng Bà Rịa – Vũng Tàu, tháng 3/1947 Chi đội 16, do chi đội trưởng Huỳnh Văn Đạo chỉ huy, phục kích đoàn xe quân sự của Pháp tại Dốc Cây Cám trên quốc lộ 55 (lộ 23): diệt một đại đội lính Âu Phi (140 tên), phá hủy 10 xe quân sự. Thắng lợi này cổ vũ phong trào kháng chiến trong tỉnh và là tiền đề cho việc giải phóng vùng Phước Bửu, Bà Tô – Xuyên Mộc. Nơi đây cũng gắn với ngày 22/9/1954, khi lực lượng vũ trang tỉnh lên đường tập kết theo Hiệp định Genève.",
+    "sources": [
+      {
+        "name": "Bảo tàng Bà Rịa – Vũng Tàu – Di tích Dốc cây cám (Phạm Quốc Phú, Phòng Nghiệp vụ Bảo tồn)",
+        "url": "https://www.baotangbrvt.org.vn/di-tich-doc-cay-cam/"
+      }
+    ],
+    "status": "VERIFIED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.5197,
+      "lng": 107.3551
+    },
+    "significance": null,
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap – Di tích cây Cám (node 1276315588)",
+        "url": "https://www.openstreetmap.org/node/1276315588"
+      },
+      {
+        "name": "Google Maps Plus Code G994+V2P (do chủ dự án cung cấp; giải mã bằng thuật toán Open Location Code)",
+        "url": "https://plus.codes/7P29G994+V2P"
+      }
+    ],
+    "coordinateCheck": {
+      "maxDistanceKm": 0.0,
+      "note": "Hai nguồn trùng nhau. Wikidata không có mục riêng cho di tích. OSM đặt tên là \"Di tích cây Cám\", khác cách viết \"Dốc cây cám\" của Bảo tàng BR-VT.",
+      "officialSourceRead": false
+    },
+    "contentNotes": [
+      "Nội dung lấy từ một nguồn: trang của Bảo tàng Bà Rịa – Vũng Tàu (đã đọc trực tiếp, khớp bài do chủ dự án cung cấp). Số liệu 140 lính, 10 xe là của bảo tàng, chưa đối chiếu nguồn khác.",
+      "Trang nguồn không nêu cấp xếp hạng di tích; chưa tìm thấy văn bản xếp hạng nên không ghi cấp xếp hạng.",
+      "Địa danh hành chính (ấp Núi Nhọn, xã Láng Dài, huyện Đất Đỏ) theo bài của bảo tàng, là tên trước sáp nhập 2025."
+    ],
+    "clue": "Dốc trên quốc lộ 55 nơi Chi đội 16 phục kích đoàn xe Pháp tháng 3/1947, diệt một đại đội lính Âu Phi và phá hủy 10 xe quân sự."
+  },
+  {
+    "id": "nha-luu-niem-vo-thi-sau",
+    "titleVi": "Nhà lưu niệm Võ Thị Sáu",
+    "description": "Nhà lưu niệm nữ Anh hùng liệt sĩ Võ Thị Sáu ở thị trấn Đất Đỏ (Bà Rịa – Vũng Tàu cũ), nằm trong khu có công viên tượng đài và đền thờ chị. Theo báo Đại Đoàn Kết, công viên tượng đài, đền thờ khánh thành năm 1985. UBND tỉnh Bà Rịa – Vũng Tàu đã phê duyệt dự án xây dựng Công viên tượng đài, nhà lưu niệm Anh hùng liệt sĩ Võ Thị Sáu (Quyết định 2565/QĐ-UBND). Phần mộ chị ở Nghĩa trang Hàng Dương, Côn Đảo (xem Nhà tù Côn Đảo).",
+    "sources": [
+      {
+        "name": "Báo Đại Đoàn Kết – Khánh thành Công viên tượng đài, nhà lưu niệm nữ Anh hùng liệt sỹ Võ Thị Sáu",
+        "url": "https://daidoanket.vn/khanh-thanh-cong-vien-tuong-dai-nha-luu-niem-nu-anh-hung-liet-sy-vo-thi-sau-10304581.html"
+      },
+      {
+        "name": "Báo Nhân Dân – Bà Rịa-Vũng Tàu xây dựng Công viên tượng đài, nhà lưu niệm Anh hùng liệt sĩ Võ Thị Sáu",
+        "url": "https://nhandan.vn/ocop/ba-ria-vung-tau-xay-dung-cong-vien-tuong-dai-nha-luu-niem-anh-hung-liet-si-vo-thi-sau-post778242.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.4892,
+      "lng": 107.269
+    },
+    "significance": null,
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap – Nhà lưu niệm Võ Thị Sáu (way 569352552)",
+        "url": "https://www.openstreetmap.org/way/569352552"
+      },
+      {
+        "name": "Google Maps Plus Code F7Q9+MJW (do chủ dự án cung cấp; giải mã bằng thuật toán Open Location Code)",
+        "url": "https://plus.codes/7P29F7Q9+MJW"
+      }
+    ],
+    "coordinateCheck": {
+      "maxDistanceKm": 0.01,
+      "note": "Hai nguồn trùng nhau. Wikidata không có mục riêng cho nhà lưu niệm.",
+      "officialSourceRead": false
+    },
+    "contentNotes": [
+      "Năm công nhận di tích quốc gia đang lệch giữa các nguồn: báo Đại Đoàn Kết ghi năm 1989; bài do chủ dự án cung cấp (chưa rõ nguồn) ghi Quyết định 15/QĐ-BT ngày 27/01/1986. Chưa đọc văn bản gốc nên trang không ghi năm hay số quyết định.",
+      "Tiểu sử chi tiết (năm sinh 1933 hoặc 1935, thời gian bị giam, ngày 23/1/1952, danh hiệu Anh hùng LLVTND năm 1993) trong bài do chủ dự án cung cấp chưa rõ nguồn nên chưa đưa vào mô tả; sẽ bổ sung khi có nguồn chính thống.",
+      "Chưa đọc trang chính thức của Cục Di sản văn hóa về di tích này."
+    ],
+    "clue": "Ngôi nhà nhỏ ở thị trấn Đất Đỏ gắn với nữ Anh hùng liệt sĩ có phần mộ ở Nghĩa trang Hàng Dương, Côn Đảo; cạnh đó có công viên tượng đài và đền thờ."
+  },
+  {
+    "id": "minh-dam",
+    "titleVi": "Khu di tích lịch sử Minh Đạm",
+    "description": "Khu căn cứ kháng chiến Minh Đạm nằm trên dãy núi Châu Long – Châu Viên, vùng Long Hải – Phước Hải (Bà Rịa – Vũng Tàu cũ), được dùng làm căn cứ trong giai đoạn 1933–1975. Theo VietNamNet (2013), tháng 7/1933 những người cách mạng treo cờ của Đảng trên đỉnh Chóp Mao; tháng 2/1946 Tỉnh ủy Bà Rịa chính thức lập căn cứ kháng chiến. Tên Minh Đạm ghép từ tên hai liệt sĩ Bùi Công Minh (Bí thư Huyện ủy Long Điền) và Mạc Thanh Đạm (Phó Bí thư).",
+    "sources": [
+      {
+        "name": "VietNamNet (bản tiếng Anh, 28/7/2013) – Visiting the historic guerilla base of Minh Dam",
+        "url": "https://vietnamnet.vn/en/visiting-the-historic-guerilla-base-of-minh-dam-E79668.html"
+      }
+    ],
+    "status": "CROSS_CHECKED",
+    "category": "heritage-site",
+    "region": "nam",
+    "coordinates": {
+      "lat": 10.4057,
+      "lng": 107.2611
+    },
+    "significance": null,
+    "imagePath": null,
+    "modelPath": null,
+    "coordinatesStatus": "CROSS_CHECKED",
+    "coordinateSources": [
+      {
+        "name": "OpenStreetMap – Di tích Minh Đạm (node 2653846762)",
+        "url": "https://www.openstreetmap.org/node/2653846762"
+      },
+      {
+        "name": "Wikidata Q139907477 – Núi Minh Đạm",
+        "url": "https://www.wikidata.org/wiki/Q139907477"
+      },
+      {
+        "name": "Google Maps Plus Code C746+989 (do chủ dự án cung cấp; giải mã bằng thuật toán Open Location Code)",
+        "url": "https://plus.codes/7P29C746+989"
+      }
+    ],
+    "coordinateCheck": {
+      "maxDistanceKm": 0.52,
+      "note": "Điểm di tích (OSM, Plus Code) cách điểm núi Minh Đạm trên Wikidata 0,52 km. Dãy núi dài khoảng 9 km nên điểm chỉ đại diện khu di tích gần đền liệt sĩ, không thể hiện toàn bộ phạm vi.",
+      "officialSourceRead": false
+    },
+    "contentNotes": [
+      "Mô tả chỉ giữ điều đọc trực tiếp được ở VietNamNet (bản tiếng Anh năm 2013, chỉ một nguồn). Dịch từ tiếng Anh nên tên tổ chức \"Chau Vien Association\" không được nêu.",
+      "Bài do chủ dự án cung cấp (chưa rõ nguồn) ghi ngày 13/7/1933, ngày 17/11/1948 hai đồng chí hy sinh, 2.642 liệt sĩ và \"di tích cấp quốc gia năm 1993\". VietNamNet chỉ ghi \"tháng 7/1933\". Kết quả tìm kiếm trên báo địa phương cho thấy năm 1993 là công nhận \"di tích lịch sử – cách mạng\" (Quyết định 57VH/QĐ ngày 18/01/1993, Bộ Văn hóa – Thông tin) nhưng không nêu cấp quốc gia; số liệt sĩ có nguồn ghi 2.642, nguồn khác 2.692. Chưa đọc văn bản gốc nên các điểm này chưa đưa vào mô tả.",
+      "Chưa đọc trang chính thức của Cục Di sản văn hóa về di tích này."
+    ],
+    "clue": "Căn cứ kháng chiến trên núi ven biển Long Hải, nơi tháng 7/1933 lá cờ Đảng được treo trên đỉnh Chóp Mao; tên núi ghép từ tên hai liệt sĩ Bí thư và Phó Bí thư Huyện ủy Long Điền."
   }
 ]
