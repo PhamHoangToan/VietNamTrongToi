@@ -185,5 +185,16 @@
     "lastChecked": "2026-12-23",
     "format": "GLB",
     "usageNotes": "Phục dựng minh họa theo ảnh báo chí, không phải số liệu đo đạc; khoảng cách giữa hai khu được rút ngắn; tượng, phù điêu giản lược. Ảnh báo chí chỉ dùng để tham chiếu, không đưa lên web; texture tự sinh."
+  },
+  {
+    "id": "image-hero-hcm-2025",
+    "dataType": "Ảnh nền trang chủ: TP.HCM sau sáp nhập 2025 (4 tệp: jpg, webp, webp 1024, webp dọc)",
+    "sourceName": "Chưa ghi nhận: nguồn gốc ảnh chưa được ghi lại trong dự án",
+    "sourceUrl": "",
+    "license": "Chưa xác định",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-23",
+    "format": "JPG/WebP",
+    "usageNotes": "Đang dùng làm nền trang chủ (src/app/globals.css, lớp .hero-bg). Nguồn, tác giả và giấy phép chưa được ghi lại; cần chủ dự án bổ sung hoặc thay bằng ảnh có giấy phép trước khi xem là hợp lệ."
   }
 ]
