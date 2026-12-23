@@ -30,8 +30,9 @@ function Floating({ x, y, z }: { x: number; y: number; z: number }) {
 // Bấm pin Côn Đảo thì sa bàn hiện lơ lửng phủ lên đảo; chọn nơi khác hoặc đóng thì biến mất (và chỉ tải tệp khi cần).
 export default function ConDaoSaBan({ ready }: { ready: boolean }) {
   const selectedId = useMapStore((s) => s.selectedId);
+  const hidden = useMapStore((s) => s.saBanHidden);
   const loc = getLocation(selectedId);
-  if (!ready || selectedId !== ID || !loc?.coordinates) return null;
+  if (!ready || hidden || selectedId !== ID || !loc?.coordinates) return null;
   const { lat, lng } = loc.coordinates;
   const { x, z } = lngLatToXZ(lng, lat);
   return (

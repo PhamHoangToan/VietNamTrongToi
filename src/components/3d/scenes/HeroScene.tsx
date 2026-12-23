@@ -34,6 +34,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
   const [mapStatus, setMapStatus] = useState<"loading" | "ready" | "missing">("loading");
   const [webgl] = useState(hasWebGL);
   const province = useMapStore((s) => s.province);
+  const saBanOpen = useMapStore((s) => s.selectedId === "con-dao" && !s.saBanHidden);
 
   if (!webgl) {
     return (
@@ -72,6 +73,16 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
           className="absolute bottom-4 right-4 z-10 rounded bg-vn-gold px-4 py-2 text-sm font-bold text-vn-deep shadow-lg hover:bg-vn-gold/90"
         >
           Về toàn cảnh
+        </button>
+      )}
+      {interactive && saBanOpen && mapStatus === "ready" && (
+        <button
+          type="button"
+          onClick={() => useMapStore.getState().setSaBanHidden(true)}
+          aria-label="Tắt mô hình 3D sa bàn"
+          className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2 rounded-full bg-vn-deep/90 px-4 py-2 text-sm font-medium text-vn-cream shadow-lg hover:bg-vn-deep"
+        >
+          <span aria-hidden="true" className="text-lg leading-none">✕</span> Tắt sa bàn 3D
         </button>
       )}
       {interactive && province && (

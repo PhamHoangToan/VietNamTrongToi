@@ -9,6 +9,7 @@ import { isConfirmed, statusLabelVi } from "@/lib/verification";
 export default function LocationPanel() {
   const hoveredId = useMapStore((s) => s.hoveredId);
   const selectedId = useMapStore((s) => s.selectedId);
+  const saBanHidden = useMapStore((s) => s.saBanHidden);
   const { setSelected, setHovered } = useMapStore.getState();
   const loc = getLocation(selectedId);
   const hovered = getLocation(hoveredId);
@@ -74,7 +75,13 @@ export default function LocationPanel() {
           </p>
           {loc.id === "con-dao" && (
             <div className="mt-3">
-              <p className="text-xs text-vn-cream/60">Sa bàn 3D đang hiện phủ lên đảo trên bản đồ: phục dựng minh họa, không phải bản đồ vị trí thật. Kéo phải để xoay góc nhìn.</p>
+              {saBanHidden ? (
+                <button type="button" onClick={() => useMapStore.getState().setSaBanHidden(false)} className="rounded border border-vn-cream/40 px-3 py-1.5 text-sm hover:bg-vn-cream/10">
+                  Hiện lại sa bàn 3D trên bản đồ
+                </button>
+              ) : (
+                <p className="text-xs text-vn-cream/60">Sa bàn 3D đang hiện phủ lên đảo trên bản đồ: phục dựng minh họa, không phải bản đồ vị trí thật. Bấm ✕ dưới bản đồ để tắt.</p>
+              )}
               <Link href="/con-dao" className="mt-2 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
                 Xem Trại 2, chuồng cọp, Cầu Tàu, Hàng Dương
               </Link>
