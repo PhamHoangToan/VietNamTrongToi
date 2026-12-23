@@ -21,6 +21,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/dinh-doc-lap",
     link: "Xem khuôn viên và nội thất Dinh",
   },
+  "cu-chi": {
+    note: "Đang hiện khối cắt lớp địa đạo: sơ đồ minh họa, không phải bản đồ đường hầm, phóng to nhiều lần so với bản đồ.",
+    href: "/dia-dao-cu-chi",
+    link: "Xem các tầng hầm, Bến Dược, Bến Đình",
+  },
 };
 
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.
