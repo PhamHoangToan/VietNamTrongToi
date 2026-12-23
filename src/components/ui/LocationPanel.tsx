@@ -31,6 +31,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/rung-sac",
     link: "Xem sạp, xuồng và kênh rạch",
   },
+  "doc-cay-cam": {
+    note: "Đang hiện sa bàn khu di tích bên quốc lộ 55: minh họa, cao độ và tỷ lệ đã phóng đại.",
+    href: "/doc-cay-cam",
+    link: "Xem con dốc, khu bia, năm 1947 và 1954",
+  },
   "nha-luu-niem-vo-thi-sau": {
     note: "Đang hiện sa bàn khu lưu niệm: phục dựng minh họa, phóng to nhiều lần so với bản đồ.",
     href: "/vo-thi-sau",

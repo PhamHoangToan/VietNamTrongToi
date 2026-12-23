@@ -377,11 +377,15 @@
   {
     "id": "doc-cay-cam",
     "titleVi": "Di tích Dốc Cây Cám",
-    "description": "Di tích nằm ở ấp Núi Nhọn, xã Láng Dài (huyện Đất Đỏ, Bà Rịa – Vũng Tàu cũ), bên quốc lộ 55. Theo Bảo tàng Bà Rịa – Vũng Tàu, tháng 3/1947 Chi đội 16, do chi đội trưởng Huỳnh Văn Đạo chỉ huy, phục kích đoàn xe quân sự của Pháp tại Dốc Cây Cám trên quốc lộ 55 (lộ 23): diệt một đại đội lính Âu Phi (140 tên), phá hủy 10 xe quân sự. Thắng lợi này cổ vũ phong trào kháng chiến trong tỉnh và là tiền đề cho việc giải phóng vùng Phước Bửu, Bà Tô – Xuyên Mộc. Nơi đây cũng gắn với ngày 22/9/1954, khi lực lượng vũ trang tỉnh lên đường tập kết theo Hiệp định Genève.",
+    "description": "Di tích nằm ở ấp Núi Nhọn, xã Láng Dài (huyện Đất Đỏ, Bà Rịa – Vũng Tàu cũ), bên quốc lộ 55. Theo Bảo tàng Bà Rịa – Vũng Tàu, tháng 3/1947 Chi đội 16, do chi đội trưởng Huỳnh Văn Đạo chỉ huy, phục kích đoàn xe quân sự của Pháp tại Dốc Cây Cám trên quốc lộ 55 (lộ 23): diệt một đại đội lính Âu Phi (140 tên), phá hủy 10 xe quân sự. Thắng lợi này cổ vũ phong trào kháng chiến trong tỉnh và là tiền đề cho việc giải phóng vùng Phước Bửu, Bà Tô – Xuyên Mộc. Nơi đây cũng gắn với cuộc tập kết năm 1954 theo Hiệp định Genève: theo bia tại di tích, ngày 22/9/1954 lực lượng vũ trang hành quân về khu Xuyên Mộc – Hàm Tân chuẩn bị tập kết; một tháng sau tập trung về Dốc Cây Cám để lên đường ra miền Bắc.",
     "sources": [
       {
         "name": "Bảo tàng Bà Rịa – Vũng Tàu – Di tích Dốc cây cám (Phạm Quốc Phú, Phòng Nghiệp vụ Bảo tồn)",
         "url": "https://www.baotangbrvt.org.vn/di-tich-doc-cay-cam/"
+      },
+      {
+        "name": "Bia tại di tích, đọc từ ảnh đăng trên Sun World (mốc tập kết 1954)",
+        "url": "https://sunworld.vn/vi/vung-tau/cong-trinh-bieu-tuong/trai-nghiem-lich-su-hao-hung-tai-di-tich-doc-cay-cam-13913"
       }
     ],
     "status": "VERIFIED",
@@ -411,7 +415,8 @@
       "officialSourceRead": false
     },
     "contentNotes": [
-      "Nội dung lấy từ một nguồn: trang của Bảo tàng Bà Rịa – Vũng Tàu (đã đọc trực tiếp, khớp bài do chủ dự án cung cấp). Số liệu 140 lính, 10 xe là của bảo tàng, chưa đối chiếu nguồn khác.",
+      "Trận 1947 lấy từ một nguồn: trang của Bảo tàng Bà Rịa – Vũng Tàu (đã đọc trực tiếp, khớp bài do chủ dự án cung cấp). Số liệu 140 lính, 10 xe là của bảo tàng, chưa đối chiếu nguồn khác.",
+      "Mốc 1954 đọc từ ảnh bia tại di tích, chưa đối chiếu tại chỗ.",
       "Trang nguồn không nêu cấp xếp hạng di tích; chưa tìm thấy văn bản xếp hạng nên không ghi cấp xếp hạng.",
       "Địa danh hành chính (ấp Núi Nhọn, xã Láng Dài, huyện Đất Đỏ) theo bài của bảo tàng, là tên trước sáp nhập 2025."
     ],
