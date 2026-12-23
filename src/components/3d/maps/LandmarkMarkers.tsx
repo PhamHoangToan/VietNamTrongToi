@@ -4,6 +4,7 @@ import { mapLocations, hasPin } from "@/lib/locations";
 import { heightAt, lngLatToXZ } from "./CityMap";
 
 const items = mapLocations.filter(hasPin);
+const HIT = 0.14; // bán kính vùng bấm (đơn vị cảnh), không phụ thuộc cỡ pin để pin nhỏ vẫn dễ bấm
 const PIN = 0.8; // nhỏ để Đức Bà, Bưu điện, Dinh Độc Lập (cách nhau dưới 1 km) không chồng lên nhau
 
 // Phải render sau khi địa hình đã nạp (prop ready) để pin đặt đúng độ cao.
@@ -50,7 +51,7 @@ export default function LandmarkMarkers({ ready, interactive }: { ready: boolean
                   else setSelected(l.id);
                 }}
               >
-                <sphereGeometry args={[0.09, 8, 8]} />
+                <sphereGeometry args={[HIT / PIN, 8, 8]} />
               </mesh>
             )}
           </group>

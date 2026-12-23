@@ -24,10 +24,11 @@ function hasWebGL() {
   }
 }
 
-// Bản đồ: kéo trái = di chuyển, kéo phải = xoay; cảm ứng: một ngón di chuyển, hai ngón thu phóng/xoay.
+// Bản đồ: kéo trái = xoay, kéo phải (hoặc giữ Shift/Ctrl/Cmd + kéo trái, hợp với bàn di chuột) = di chuyển;
+// cảm ứng: một ngón xoay, hai ngón thu phóng và di chuyển.
 const MAP_CONTROLS = {
-  mouseButtons: { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.ROTATE },
-  touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE },
+  mouseButtons: { LEFT: THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN },
+  touches: { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN },
 };
 
 export default function HeroScene({ interactive = false }: { interactive?: boolean }) {

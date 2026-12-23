@@ -47,6 +47,9 @@ export default function LocationPanel() {
             );
           })}
         </ul>
+        <p className="mt-2 hidden border-t border-vn-cream/20 pt-2 text-[11px] leading-snug text-vn-cream/60 md:block">
+          Kéo để xoay · giữ Shift (hoặc chuột phải) rồi kéo để di chuyển · cuộn để phóng to
+        </p>
       </nav>
 
       {hovered && !loc && (
