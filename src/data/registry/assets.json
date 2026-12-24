@@ -240,5 +240,16 @@
     "lastChecked": "2026-12-24",
     "format": "GLB",
     "usageNotes": "Mô hình minh họa, không phải số liệu đo đạc; tượng, đồ thờ, cây cối giản lược; phần lớn kính màu là hoa văn minh họa."
+  },
+  {
+    "id": "model-buu-dien",
+    "dataType": "Bưu điện Trung tâm Sài Gòn: mặt tiền, đồng hồ, mái, sảnh vòm thép, hai bản đồ, cảnh quan (ART-16)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender; đường bao © OpenStreetMap contributors; ảnh bản đồ và chân dung từ Wikimedia Commons (ghi công trên trang /buu-dien)",
+    "sourceUrl": "https://www.openstreetmap.org/way/39514793",
+    "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; ảnh bản đồ 1892 CC BY-SA 3.0 giữ CC BY-SA, chân dung CC BY 3.0, bản đồ 1936 CC0; dữ liệu OpenStreetMap theo ODbL",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-24",
+    "format": "GLB",
+    "usageNotes": "Mô hình minh họa, không phải số liệu đo đạc; phù điêu giản lược; mái và mặt sau phỏng đoán."
   }
 ]

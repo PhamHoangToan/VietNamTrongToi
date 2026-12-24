@@ -18,6 +18,7 @@ export const SA_BAN: Record<string, { url: string; size: number }> = {
   "doc-cay-cam": { url: "/assets/models/doc-cay-cam/sa-ban.glb?v=1", size: 0.8 },
   "minh-dam": { url: "/assets/models/minh-dam/sa-ban.glb?v=1", size: 0.8 },
   "lang-ong-ba-chieu": { url: "/assets/models/lang-ong/sa-ban.glb?v=1", size: 0.8 },
+  "buu-dien-thanh-pho": { url: "/assets/models/buu-dien/sa-ban.glb?v=1", size: 0.7 },
   "nha-tho-duc-ba": { url: "/assets/models/nha-tho-duc-ba/sa-ban.glb?v=1", size: 0.7 },
   "nha-luu-niem-vo-thi-sau": { url: "/assets/models/vo-thi-sau/sa-ban.glb?v=1", size: 0.8 },
 };
