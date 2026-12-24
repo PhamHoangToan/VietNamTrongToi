@@ -1,6 +1,15 @@
 import { create } from "zustand";
 
+/** Nhiều địa danh nằm sát nhau trên màn hình: bấm vào đó mở danh sách để chọn. x, y: tọa độ điểm bấm trong khung bản đồ (px). */
+export interface PinCluster {
+  ids: string[];
+  x: number;
+  y: number;
+}
+
 interface MapState {
+  cluster: PinCluster | null;
+  setCluster: (cluster: PinCluster | null) => void;
   hoveredId: string | null;
   selectedId: string | null;
   province: string | null;
@@ -15,6 +24,8 @@ interface MapState {
 }
 
 export const useMapStore = create<MapState>((set) => ({
+  cluster: null,
+  setCluster: (cluster) => set({ cluster }),
   hoveredId: null,
   selectedId: null,
   province: null,
@@ -22,8 +33,8 @@ export const useMapStore = create<MapState>((set) => ({
   saBanHidden: false,
   setSaBanHidden: (saBanHidden) => set({ saBanHidden }),
   setHovered: (hoveredId) => set({ hoveredId }),
-  setSelected: (selectedId) => set((s) => ({ selectedId, saBanHidden: selectedId === s.selectedId ? s.saBanHidden : false })),
+  setSelected: (selectedId) => set((s) => ({ cluster: null, selectedId, saBanHidden: selectedId === s.selectedId ? s.saBanHidden : false })),
   setProvince: (province) => set({ province }),
   // bỏ chọn địa danh và bay camera về toàn cảnh, kể cả khi đang không chọn gì mà chỉ đã kéo/zoom
-  resetView: () => set((s) => ({ selectedId: null, saBanHidden: false, resetTick: s.resetTick + 1 })),
+  resetView: () => set((s) => ({ cluster: null, selectedId: null, saBanHidden: false, resetTick: s.resetTick + 1 })),
 }));
