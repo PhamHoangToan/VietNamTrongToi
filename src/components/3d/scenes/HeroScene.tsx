@@ -77,7 +77,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
         <button
           type="button"
           onClick={() => useMapStore.getState().resetView()}
-          className={`absolute right-4 z-30 rounded bg-vn-gold px-4 py-2 text-sm font-bold text-vn-deep shadow-lg hover:bg-vn-gold/90 md:bottom-4 ${panelOpen ? "bottom-[calc(45vh+0.75rem)]" : "bottom-3"}`}
+          className={`absolute right-4 z-30 rounded bg-vn-gold px-4 py-2 text-sm font-bold text-vn-deep shadow-lg hover:bg-vn-gold/90 md:bottom-4 ${panelOpen ? "bottom-[calc(32vh+0.75rem)]" : "bottom-3"}`}
         >
           Về toàn cảnh
         </button>
@@ -87,7 +87,7 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
           type="button"
           onClick={() => useMapStore.getState().setSaBanHidden(true)}
           aria-label="Tắt mô hình 3D sa bàn"
-          className={`absolute left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 rounded-full bg-vn-deep/90 px-4 py-2 text-sm font-medium text-vn-cream shadow-lg hover:bg-vn-deep md:bottom-4 ${panelOpen ? "bottom-[calc(45vh+4rem)]" : "bottom-16"}`}
+          className={`absolute left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 rounded-full bg-vn-deep/90 px-4 py-2 text-sm font-medium text-vn-cream shadow-lg hover:bg-vn-deep md:bottom-4 ${panelOpen ? "bottom-[calc(32vh+4rem)]" : "bottom-16"}`}
         >
           <span aria-hidden="true" className="text-lg leading-none">✕</span> {loading ? `Đang tải sa bàn 3D… ${Math.round(progress)}% · bấm để hủy` : "Tắt sa bàn 3D"}
         </button>
