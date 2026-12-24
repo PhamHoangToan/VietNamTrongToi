@@ -229,5 +229,16 @@
     "lastChecked": "2026-12-24",
     "format": "GLB",
     "usageNotes": "Mô hình minh họa, không phải số liệu đo đạc; cây, cổng phụ, đồ thờ và đồ lễ là ước lượng; tượng và phù điêu giản lược. Ảnh báo chí chỉ để tham chiếu, không đưa lên web."
+  },
+  {
+    "id": "model-nha-tho-duc-ba",
+    "dataType": "Nhà thờ Đức Bà Sài Gòn: thân và mái, tháp chuông, mặt tiền, nội thất, kính màu, tượng Đức Mẹ, cảnh quan (ART-15)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender; đường bao, lối đi © OpenStreetMap contributors; 3 ô kính từ 2 ảnh Wikimedia Commons (ghi công trên trang /nha-tho-duc-ba)",
+    "sourceUrl": "https://www.openstreetmap.org/way/801950766",
+    "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; vân kính dẫn xuất từ ảnh CC BY-SA 3.0 giữ CC BY-SA, ảnh còn lại CC BY 2.0; dữ liệu OpenStreetMap theo ODbL",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-24",
+    "format": "GLB",
+    "usageNotes": "Mô hình minh họa, không phải số liệu đo đạc; tượng, đồ thờ, cây cối giản lược; phần lớn kính màu là hoa văn minh họa."
   }
 ]
