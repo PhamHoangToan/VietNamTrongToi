@@ -5,6 +5,7 @@ import { Suspense, useEffect, useRef } from "react";
 import { PerspectiveCamera, Vector3 } from "three";
 import type { OrbitControls as Controls } from "three-stdlib";
 import { PARTS, type Mode, type View } from "./MinhDamViewer";
+import { light } from "@/lib/theme";
 
 // ?v=N: máy chủ cho cache tệp mô hình 7 ngày, tăng N mỗi khi đổi tệp .glb
 const URL = "/assets/models/minh-dam/complete.glb?v=1";
@@ -69,9 +70,9 @@ export default function MinhDamScene({ view, request, mode, moc, hidden }: { vie
   return (
     <>
       <Canvas frameloop="demand" dpr={[1, 1.5]} camera={{ fov: 25, near: 0.3, far: 1500 }}>
-        <hemisphereLight args={["#dbe8ff", "#6a543c", 1.6]} />
-        <directionalLight position={[45, 70, 55]} intensity={2.4} color="#fff0d8" />
-        <directionalLight position={[-55, 40, -10]} intensity={0.9} color="#fff0d8" />
+        <hemisphereLight args={[light.sky, light.ground, 1.6]} />
+        <directionalLight position={[45, 70, 55]} intensity={2.4} color={light.sun} />
+        <directionalLight position={[-55, 40, -10]} intensity={0.9} color={light.sun} />
         <Suspense fallback={null}>
           <Diorama view={view} mode={mode} moc={moc} hidden={hidden} />
         </Suspense>

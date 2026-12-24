@@ -8,6 +8,7 @@ import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
 import { useMapStore } from "@/store/useMapStore";
 import { loadUnits, unitAt, type Unit as Province } from "@/lib/units";
 import { CENTER, SCALE, TERRAIN_RES as RES, heightAt, lngLatToXZ } from "./CityMap";
+import { brand, scene } from "@/lib/theme";
 
 const STEP = 0.004; // độ; chia nhỏ cạnh để đường bám sát địa hình
 
@@ -99,9 +100,9 @@ export default function ProvinceBorders({ ready, interactive }: { ready: boolean
   const move = (e: ThreeEvent<PointerEvent | MouseEvent>) => setProvince(pickProvince(list, e.ray));
   return (
     <group>
-      <Thick points={all} color="#ffffff" width={1.4} opacity={0.9} />
-      {edge && <Thick points={edge} color="#ffd166" width={3.5} />}
-      {one && <Thick points={one} color="#f4b942" width={3} />}
+      <Thick points={all} color={scene.border} width={1.4} opacity={0.9} />
+      {edge && <Thick points={edge} color={scene.borderHighlight} width={3.5} />}
+      {one && <Thick points={one} color={brand.gold} width={3} />}
       {interactive && (
         // Mặt phẳng vô hình chỉ để nhận sự kiện con trỏ; việc xác định tỉnh dùng tia dò độ cao ở trên.
         <mesh rotation={[-Math.PI / 2, 0, 0]} visible={false} onPointerMove={move} onClick={move} onPointerOut={() => setProvince(null)}>

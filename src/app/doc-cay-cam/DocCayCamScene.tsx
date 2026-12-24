@@ -6,6 +6,7 @@ import { PerspectiveCamera, PMREMGenerator, Vector3 } from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import type { OrbitControls as Controls } from "three-stdlib";
 import type { Mode, View } from "./DocCayCamViewer";
+import { light } from "@/lib/theme";
 
 // ?v=N: máy chủ cho cache tệp mô hình 7 ngày, tăng N mỗi khi đổi tệp .glb
 const URL = "/assets/models/doc-cay-cam/complete.glb?v=1";
@@ -75,8 +76,8 @@ export default function DocCayCamScene({ view, request, mode, hidden }: { view: 
   return (
     <>
       <Canvas frameloop="demand" dpr={[1, 1.5]} camera={{ fov: 25, near: 0.3, far: 1500 }} onCreated={addReflections}>
-        <hemisphereLight args={["#dbe8ff", "#6a543c", 1]} />
-        <directionalLight position={[45, 60, 75]} intensity={2.2} color="#fff0d8" />
+        <hemisphereLight args={[light.sky, light.ground, 1]} />
+        <directionalLight position={[45, 60, 75]} intensity={2.2} color={light.sun} />
         <Suspense fallback={null}>
           <Diorama mode={mode} hidden={hidden} />
         </Suspense>

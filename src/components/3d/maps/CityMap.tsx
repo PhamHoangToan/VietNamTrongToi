@@ -1,11 +1,15 @@
 "use client";
 import { useEffect, useState } from "react";
 import * as THREE from "three";
+import { scene } from "@/lib/theme";
 
 // Địa hình TP. Hồ Chí Minh (sau sáp nhập) dựng từ Copernicus DEM GLO-90 (xem public/assets/data/hcm-terrain.json)
 // và mặt nạ là ranh giới thành phố từ HDX admin1. Không có hình dạng tự vẽ. Nếu thiếu file, chỉ báo thiếu dữ liệu.
 const TERRAIN_PNG = "/assets/data/hcm-terrain.png";
 const TERRAIN_META = "/assets/data/hcm-terrain.json";
+
+// Vị trí độ cao chuẩn hoá (0–1) của từng màu trong scene.terrain.
+const TERRAIN_STOPS = [0, 0.1, 0.3, 0.6, 1].map((t, i) => [t, scene.terrain[i]] as const);
 
 export const CENTER = { lng: 106.95, lat: 10.07 };
 export const SCALE = 3; // đơn vị scene trên mỗi độ
@@ -69,13 +73,7 @@ async function buildTerrain(): Promise<THREE.BufferGeometry> {
   const px = ctx.getImageData(0, 0, w, h).data;
   sampler = { px, w, h, west: meta.bounds.west, north: meta.bounds.north, res: meta.resolutionDeg };
 
-  const stops: [number, THREE.Color][] = [
-    [0, new THREE.Color("#8fd16a")],
-    [0.1, new THREE.Color("#3f9a55")],
-    [0.3, new THREE.Color("#d8c26a")],
-    [0.6, new THREE.Color("#a8693f")],
-    [1, new THREE.Color("#f7ebd3")],
-  ];
+  const stops = TERRAIN_STOPS.map(([t, hex]): [number, THREE.Color] => [t, new THREE.Color(hex)]);
 
   const pos = new Float32Array(w * h * 3);
   const col = new Float32Array(w * h * 3);

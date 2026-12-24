@@ -12,6 +12,7 @@ import SaBan, { SA_BAN } from "@/components/3d/maps/SaBan";
 import LandmarkMarkers from "@/components/3d/maps/LandmarkMarkers";
 import ProvinceBorders from "@/components/3d/maps/ProvinceBorders";
 import { useMapStore } from "@/store/useMapStore";
+import { brand, scene } from "@/lib/theme";
 
 const SOURCE_NOTE =
   "Nguồn dữ liệu: ranh giới TP. Hồ Chí Minh và 168 đơn vị hành chính cấp xã sau sáp nhập (gồm TP.HCM, Bình Dương, Bà Rịa - Vũng Tàu cũ; theo Nghị quyết 202/2025/QH15) lấy từ HDX/FAO (CC BY-IGO, cập nhật 18/12/2026); độ cao Copernicus DEM, phóng đại khoảng 14 lần để nhìn thấy; địa danh đối chiếu Wikidata/OSM, chưa đối chiếu UNESCO. Ranh giới hành chính, không phải ranh giới biển. Diện tích trong dữ liệu 6.747 km², nguồn báo chí ghi khoảng 6.772 km² (chưa đối chiếu văn bản gốc).";
@@ -53,14 +54,14 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
   return (
     <>
       <Canvas dpr={[1, 1.5]} camera={CAMERA}>
-        <color attach="background" args={["#bfeaf0"]} />
-        <fog attach="fog" args={["#bfeaf0", 18, 45]} />
+        <color attach="background" args={[brand.sky]} />
+        <fog attach="fog" args={[brand.sky, 18, 45]} />
         <ambientLight intensity={0.85} />
         <directionalLight position={[6, 10, 4]} intensity={1.7} />
         {/* Mặt biển */}
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}>
           <planeGeometry args={[80, 80]} />
-          <meshStandardMaterial color="#0a4f66" roughness={0.6} />
+          <meshStandardMaterial color={scene.sea} roughness={0.6} />
         </mesh>
         <CityMap onStatus={setMapStatus} />
         <ProvinceBorders ready={mapStatus === "ready"} interactive={interactive} />

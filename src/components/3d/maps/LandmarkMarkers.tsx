@@ -2,6 +2,7 @@
 import { useMapStore } from "@/store/useMapStore";
 import { mapLocations, hasPin } from "@/lib/locations";
 import { heightAt, lngLatToXZ } from "./CityMap";
+import { brand } from "@/lib/theme";
 
 const items = mapLocations.filter(hasPin);
 const HIT = 0.14; // bán kính vùng bấm (đơn vị cảnh), không phụ thuộc cỡ pin để pin nhỏ vẫn dễ bấm
@@ -24,11 +25,11 @@ export default function LandmarkMarkers({ ready, interactive }: { ready: boolean
           <group key={l.id} position={[x, heightAt(lng, lat), z]} scale={PIN}>
             <mesh position={[0, 0.06, 0]}>
               <cylinderGeometry args={[0.004, 0.004, 0.12, 6]} />
-              <meshStandardMaterial color="#f7ebd3" />
+              <meshStandardMaterial color={brand.cream} />
             </mesh>
             <mesh position={[0, 0.13, 0]} scale={active ? 1.3 : 1}>
               <sphereGeometry args={[0.03, 12, 12]} />
-              <meshStandardMaterial color={active ? "#f4b942" : "#b91f24"} emissive={active ? "#f4b942" : "#b91f24"} emissiveIntensity={active ? 0.8 : 0.4} />
+              <meshStandardMaterial color={active ? brand.gold : brand.red} emissive={active ? brand.gold : brand.red} emissiveIntensity={active ? 0.8 : 0.4} />
             </mesh>
             {interactive && (
               // Vùng bấm lớn hơn pin để dễ trỏ/chạm.

@@ -2,6 +2,7 @@
 import { useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import type { Group } from "three";
+import { scene } from "@/lib/theme";
 
 // Mây low-poly đơn giản (hình học nguyên thủy), không cần tải texture.
 const CLOUDS = [
@@ -20,7 +21,7 @@ export default function Clouds() {
           {[0, 0.9, -0.9].map((dx, j) => (
             <mesh key={j} position={[dx, j === 0 ? 0.2 : 0, 0]}>
               <icosahedronGeometry args={[j === 0 ? 0.9 : 0.6, 1]} />
-              <meshStandardMaterial color="#ffffff" flatShading transparent opacity={0.85} />
+              <meshStandardMaterial color={scene.cloud} flatShading transparent opacity={0.85} />
             </mesh>
           ))}
         </group>

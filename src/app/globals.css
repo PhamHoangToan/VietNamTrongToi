@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
-@theme inline {
+/* Bảng màu và font dùng chung. Màu cho code three.js nằm ở src/lib/theme.ts và phải khớp ở đây. */
+@theme static {
   --color-vn-red: #b91f24;
   --color-vn-gold: #f4b942;
   --color-vn-green: #0e5b46;
@@ -9,13 +10,13 @@
   --color-vn-brown: #8b5738;
   --color-vn-deep: #263746;
   --color-vn-sky: #bfeaf0;
-  --font-sans: var(--font-be-vietnam-pro);
+  --font-sans: var(--font-be-vietnam-pro), system-ui, sans-serif;
 }
 
 body {
-  background: #263746;
-  color: #f7ebd3;
-  font-family: var(--font-be-vietnam-pro), system-ui, sans-serif;
+  background: var(--color-vn-deep);
+  color: var(--color-vn-cream);
+  font-family: var(--font-sans);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -24,7 +25,7 @@ body {
 
 /* Nền Hero trang chủ: TP.HCM sau sáp nhập 2025 (TP.HCM cũ – Bình Dương cũ – Bà Rịa–Vũng Tàu cũ) */
 .hero-bg {
-  background: #263746 url("/assets/images/hero-hcm-2025.jpg") center / cover no-repeat;
+  background: var(--color-vn-deep) url("/assets/images/hero-hcm-2025.jpg") center / cover no-repeat;
   background-image: image-set(url("/assets/images/hero-hcm-2025.webp") type("image/webp"), url("/assets/images/hero-hcm-2025.jpg") type("image/jpeg"));
   animation: hero-drift 30s ease-in-out infinite alternate;
 }

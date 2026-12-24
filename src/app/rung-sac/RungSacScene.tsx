@@ -5,6 +5,7 @@ import { Suspense, useEffect, useRef } from "react";
 import { Mesh, MeshStandardMaterial, PerspectiveCamera, Vector3 } from "three";
 import type { OrbitControls as Controls } from "three-stdlib";
 import type { View } from "./RungSacViewer";
+import { light } from "@/lib/theme";
 
 // ?v=N: máy chủ cho cache tệp mô hình 7 ngày, tăng N mỗi khi đổi tệp .glb
 const URL = "/assets/models/rung-sac/complete.glb?v=1";
@@ -73,8 +74,8 @@ export default function RungSacScene({ view, request, hidden }: { view: View; re
   return (
     <>
       <Canvas frameloop="demand" dpr={[1, 1.5]} camera={{ fov: 24, near: 0.1, far: 500 }}>
-        <hemisphereLight args={["#dbe8ff", "#6a543c", 2]} />
-        <directionalLight position={[-14, 26, 18]} intensity={2.6} color="#fff0d8" />
+        <hemisphereLight args={[light.sky, light.ground, 2]} />
+        <directionalLight position={[-14, 26, 18]} intensity={2.6} color={light.sun} />
         {/* đèn phụ phía trước: không có thì mặt cắt bùn tối */}
         <directionalLight position={[4, 3, 30]} intensity={1.2} />
         <Suspense fallback={null}>
