@@ -218,5 +218,16 @@
     "lastChecked": "2026-12-23",
     "format": "JPG/WebP",
     "usageNotes": "Đang dùng làm nền trang chủ (src/app/globals.css, lớp .hero-bg). Nguồn, tác giả và giấy phép chưa được ghi lại; cần chủ dự án bổ sung hoặc thay bằng ảnh có giấy phép trước khi xem là hợp lệ."
+  },
+  {
+    "id": "model-lang-ong",
+    "dataType": "Lăng Ông Bà Chiểu: tam quan, nhà bia, khu mộ, miếu thờ, cảnh quan, nội thất, lễ Khai hạ – Cầu an (ART-14)",
+    "sourceName": "Chủ dự án tự dựng bằng Blender (thư mục VIET_NAM_TRONG_TOI); ranh đất, lối đi © OpenStreetMap contributors; vân bề mặt từ 4 ảnh Wikimedia Commons (ghi công trên trang /lang-ong)",
+    "sourceUrl": "https://www.openstreetmap.org/?mlat=10.8018318&mlon=106.6970008#map=18/10.8018318/106.6970008",
+    "license": "Mô hình do chủ dự án tạo, giấy phép chưa được chủ dự án quyết định; phần vân dẫn xuất từ ảnh CC BY-SA 3.0 giữ CC BY-SA; dữ liệu OpenStreetMap theo ODbL",
+    "status": "PLACEHOLDER",
+    "lastChecked": "2026-12-24",
+    "format": "GLB",
+    "usageNotes": "Mô hình minh họa, không phải số liệu đo đạc; cây, cổng phụ, đồ thờ và đồ lễ là ước lượng; tượng và phù điêu giản lược. Ảnh báo chí chỉ để tham chiếu, không đưa lên web."
   }
 ]

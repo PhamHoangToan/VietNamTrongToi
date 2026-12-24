@@ -41,6 +41,11 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
     href: "/minh-dam",
     link: "Xem núi, hang đá, đền liệt sĩ và căn cứ minh họa",
   },
+  "lang-ong-ba-chieu": {
+    note: "Đang hiện mô hình khu lăng: minh họa, không phải số liệu đo đạc, phóng to nhiều lần so với bản đồ.",
+    href: "/lang-ong",
+    link: "Xem tam quan, khu mộ, miếu thờ và lễ Khai hạ",
+  },
   "nha-luu-niem-vo-thi-sau": {
     note: "Đang hiện sa bàn khu lưu niệm: phục dựng minh họa, phóng to nhiều lần so với bản đồ.",
     href: "/vo-thi-sau",
