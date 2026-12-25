@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-/** Nhiều địa danh nằm sát nhau trên màn hình: bấm vào đó mở danh sách để chọn. x, y: tọa độ điểm bấm trong khung bản đồ (px). */
+/** Nhiều địa danh nằm sát nhau trên màn hình: bấm vào đó thì sa bàn thu nhỏ của chúng xếp vòng quanh để chọn. x, y: tọa độ điểm bấm (px). */
 export interface PinCluster {
   ids: string[];
   x: number;
@@ -25,7 +25,7 @@ interface MapState {
 
 export const useMapStore = create<MapState>((set) => ({
   cluster: null,
-  setCluster: (cluster) => set({ cluster }),
+  setCluster: (cluster) => set(cluster ? { cluster, selectedId: null } : { cluster }),
   hoveredId: null,
   selectedId: null,
   province: null,

@@ -71,7 +71,6 @@ export default function LocationPanel() {
   const { setSelected, setHovered } = useMapStore.getState();
   const loc = getLocation(selectedId);
   const hovered = getLocation(hoveredId);
-  const cluster = useMapStore((s) => s.cluster);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -114,27 +113,6 @@ export default function LocationPanel() {
           Kéo để xoay · giữ Shift (hoặc chuột phải) rồi kéo để di chuyển · cuộn để phóng to
         </p>
       </nav>
-
-      {cluster && (
-        <ul
-          aria-label="Chọn địa danh trong cụm"
-          style={{ left: Math.max(8, cluster.x - 100), top: cluster.y + 12 }}
-          className="absolute z-30 w-52 rounded bg-vn-deep p-1 text-sm shadow-lg"
-        >
-          {cluster.ids.map((id) => (
-            <li key={id}>
-              <button type="button" onClick={() => setSelected(id)} className="w-full rounded px-2 py-2 text-left hover:bg-vn-cream/10">
-                {getLocation(id)?.titleVi}
-              </button>
-            </li>
-          ))}
-          <li>
-            <button type="button" onClick={() => useMapStore.getState().setCluster(null)} className="w-full rounded px-2 py-1 text-left text-xs text-vn-cream/60 hover:bg-vn-cream/10">
-              Đóng
-            </button>
-          </li>
-        </ul>
-      )}
 
       {hovered && !loc && (
         <p role="status" className="pointer-events-none absolute left-1/2 top-60 md:top-20 z-10 -translate-x-1/2 rounded bg-vn-deep/90 px-3 py-1.5 text-sm font-medium text-vn-cream">

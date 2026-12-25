@@ -1,6 +1,7 @@
 "use client";
-import { Suspense, useRef } from "react";
+import { Suspense, useRef, useState } from "react";
 import { useFrame } from "@react-three/fiber";
+import { Html } from "@react-three/drei";
 import type { Group } from "three";
 import { useMapStore } from "@/store/useMapStore";
 import { getLocation } from "@/lib/locations";
@@ -52,5 +53,83 @@ export default function SaBan({ ready }: { ready: boolean }) {
     <Suspense fallback={null}>
       <Floating key={saBan.url} {...saBan} x={x} y={heightAt(lng, lat)} z={z} />
     </Suspense>
+  );
+}
+
+// Tâm cụm địa danh trong cảnh (x, z là trung bình; y theo địa hình ở đó).
+export function clusterCenter(ids: string[]) {
+  const pts = ids.map((id) => getLocation(id)?.coordinates).filter((c) => !!c).map((c) => lngLatToXZ(c!.lng, c!.lat));
+  const x = pts.reduce((a, p) => a + p.x, 0) / pts.length;
+  const z = pts.reduce((a, p) => a + p.z, 0) / pts.length;
+  return { x, z };
+}
+
+const MINI = 0.3; // cạnh sa bàn thu nhỏ trong cụm
+const RING = 0.55; // bán kính vòng xếp quanh tâm cụm
+
+function Mini({ id, x, y, z }: { id: string; x: number; y: number; z: number }) {
+  const g = useRef<Group>(null);
+  const [hover, setHover] = useState(false);
+  const saBan = SA_BAN[id];
+  useFrame((_, dt) => {
+    const o = g.current;
+    if (!o) return;
+    const want = hover ? MINI * 1.25 : MINI;
+    o.scale.setScalar(o.scale.x + (want - o.scale.x) * Math.min(1, dt * 8));
+    o.rotation.y += dt * 0.4;
+  });
+  const set = (v: boolean) => {
+    setHover(v);
+    document.body.style.cursor = v ? "pointer" : "";
+  };
+  return (
+    <group position={[x, y + LIFT + 0.1, z]}>
+      <group
+        ref={g}
+        scale={0.01}
+        onClick={(e) => {
+          e.stopPropagation();
+          set(false);
+          useMapStore.getState().setSelected(id);
+        }}
+        onPointerOver={(e) => {
+          e.stopPropagation();
+          set(true);
+        }}
+        onPointerOut={() => set(false)}
+      >
+        {saBan ? (
+          <Suspense fallback={null}>
+            <Model url={saBan.url} />
+          </Suspense>
+        ) : (
+          <mesh>
+            <sphereGeometry args={[0.2, 12, 12]} />
+            <meshStandardMaterial color="#f4b942" />
+          </mesh>
+        )}
+      </group>
+      <Html position={[0, MINI * 0.75, 0]} center className="pointer-events-none whitespace-nowrap rounded bg-vn-deep/90 px-2 py-0.5 text-xs font-medium text-vn-cream">
+        {getLocation(id)?.titleVi}
+      </Html>
+    </group>
+  );
+}
+
+// Bấm vào cụm pin sát nhau: các sa bàn thu nhỏ xếp vòng quanh; bấm một cái thì nó phóng to như khi chọn thường và hiện nội dung.
+export function ClusterSaBan({ ready }: { ready: boolean }) {
+  const cluster = useMapStore((s) => s.cluster);
+  const hidden = useMapStore((s) => s.saBanHidden);
+  if (!ready || !cluster || hidden) return null;
+  const c = clusterCenter(cluster.ids);
+  const y = Math.max(...cluster.ids.map((id) => { const k = getLocation(id)!.coordinates!; return heightAt(k.lng, k.lat); }));
+  const n = cluster.ids.length;
+  return (
+    <>
+      {cluster.ids.map((id, i) => {
+        const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+        return <Mini key={id} id={id} x={c.x + Math.cos(a) * RING} y={y} z={c.z + Math.sin(a) * RING} />;
+      })}
+    </>
   );
 }

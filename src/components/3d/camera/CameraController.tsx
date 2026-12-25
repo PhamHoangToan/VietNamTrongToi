@@ -6,6 +6,7 @@ import type { OrbitControls as OrbitControlsImpl } from "three/examples/jsm/cont
 import { useMapStore } from "@/store/useMapStore";
 import { getLocation, hasPin } from "@/lib/locations";
 import { heightAt, lngLatToXZ } from "@/components/3d/maps/CityMap";
+import { clusterCenter } from "@/components/3d/maps/SaBan";
 
 const OVERVIEW_BASE = { pos: { x: 0, y: 10.8, z: 5.2 }, target: { x: 0, y: 0, z: 0.1 } };
 
@@ -26,6 +27,7 @@ export default function CameraController() {
   const controls = useThree((s) => s.controls) as OrbitControlsImpl | null;
   const selectedId = useMapStore((s) => s.selectedId);
   const resetTick = useMapStore((s) => s.resetTick);
+  const cluster = useMapStore((s) => s.cluster);
 
   useEffect(() => {
     if (!controls) return;
@@ -38,6 +40,10 @@ export default function CameraController() {
       const y = heightAt(loc.coordinates.lng, loc.coordinates.lat);
       target = { x, y, z };
       pos = { x, y: y + 2.0, z: z + 2.6 };
+    } else if (cluster) {
+      const c = clusterCenter(cluster.ids);
+      target = { x: c.x, y: 0, z: c.z };
+      pos = { x: c.x, y: 1.9, z: c.z + 2.3 };
     } else if (resetTick === 0 && selectedId === null && Math.abs(camera.position.y - overview.pos.y) < 0.5 && Math.abs(camera.position.z - overview.pos.z) < 0.5) {
       return; // đang ở toàn cảnh, không cần bay
     }
@@ -52,7 +58,7 @@ export default function CameraController() {
     const opts = { duration: 1.6, ease: "power2.inOut", onUpdate: () => controls.update() };
     gsap.to(camera.position, { ...pos, ...opts });
     gsap.to(controls.target, { ...target, ...opts });
-  }, [selectedId, resetTick, camera, controls]);
+  }, [selectedId, resetTick, cluster, camera, controls]);
 
   return null;
 }
