@@ -1,0 +1,24 @@
+# Bảo mật cho tondev.top (LiteSpeed/cPanel). Next.js chỉ xuất tệp tĩnh nên header phải đặt ở máy chủ.
+# Gỡ lỗi: nếu trang trắng hoặc 500 sau khi đưa lên, xóa tệp này trong public_html bằng cPanel File Manager rồi tải lại.
+
+# Không liệt kê nội dung thư mục (trước đây /assets/ hiện toàn bộ danh sách tệp)
+Options -Indexes
+
+# Ép HTTPS (trừ đường xác thực chứng chỉ AutoSSL)
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+<IfModule mod_headers.c>
+  # Trình duyệt luôn dùng HTTPS với trang này (180 ngày; chưa gồm subdomain, chưa preload)
+  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # Trang không dùng tài nguyên bên thứ ba. 'unsafe-inline' (script/style) vì Next nhúng script khởi tạo trong HTML;
+  # 'wasm-unsafe-eval' cho bộ giải nén mô hình meshopt; blob:/data: cho tải mô hình và kết cấu 3D.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+</IfModule>
