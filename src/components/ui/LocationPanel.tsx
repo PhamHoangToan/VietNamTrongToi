@@ -63,6 +63,9 @@ const SA_BAN_INFO: Record<string, { note: string; href: string; link: string }> 
   },
 };
 
+// Tiêu đề mục: một kiểu duy nhất cho mọi khối trong bảng thông tin.
+const H3 = "text-xs font-bold uppercase tracking-wide text-vn-gold";
+
 // Danh sách địa danh (cũng là cách truy cập bằng bàn phím/trình đọc màn hình) và bảng thông tin.
 export default function LocationPanel() {
   const hoveredId = useMapStore((s) => s.hoveredId);
@@ -131,37 +134,62 @@ export default function LocationPanel() {
               Đóng
             </button>
           </div>
-          <p className="mt-1 text-sm text-vn-cream/80">
+          <p className="mt-1 text-xs text-vn-cream/70">
             {categoryLabel[loc.category]} · {regionLabel[loc.region]}
           </p>
 
           <p className="mt-4 text-sm leading-relaxed text-vn-cream/90">
             {loc.description && isConfirmed(loc.status) ? loc.description : "Chưa có nội dung mô tả được kiểm chứng."}
           </p>
-          {SA_BAN_INFO[loc.id] && (
-            <div className="mt-3">
-              {saBanHidden ? (
-                <button type="button" onClick={() => useMapStore.getState().setSaBanHidden(false)} className="rounded border border-vn-cream/40 px-3 py-1.5 text-sm hover:bg-vn-cream/10">
-                  Hiện lại sa bàn 3D trên bản đồ
-                </button>
-              ) : (
-                <p className="text-xs text-vn-cream/60">{SA_BAN_INFO[loc.id].note} Bấm ✕ dưới bản đồ để tắt.</p>
-              )}
-              <Link href={SA_BAN_INFO[loc.id].href} className="mt-2 inline-block rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
-                {SA_BAN_INFO[loc.id].link}
-              </Link>
-            </div>
-          )}
+
           {loc.significance && isConfirmed(loc.status) && (
-            <section className="mt-3 text-sm">
-              <h3 className="font-bold">Ý nghĩa, xếp hạng</h3>
-              <p className="leading-relaxed text-vn-cream/90">{loc.significance}</p>
+            <section className="mt-4">
+              <h3 className={H3}>Ý nghĩa, xếp hạng</h3>
+              <p className="mt-1 text-sm leading-relaxed text-vn-cream/90">{loc.significance}</p>
             </section>
           )}
+
+          {SA_BAN_INFO[loc.id] && (
+            <section className="mt-4">
+              <h3 className={H3}>Sa bàn 3D</h3>
+              <p className="mt-1 text-xs leading-relaxed text-vn-cream/70">
+                {SA_BAN_INFO[loc.id].note} {!saBanHidden && "Bấm ✕ dưới bản đồ để tắt."}
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {saBanHidden && (
+                  <button type="button" onClick={() => useMapStore.getState().setSaBanHidden(false)} className="rounded border border-vn-cream/40 px-3 py-1.5 text-sm hover:bg-vn-cream/10">
+                    Hiện lại sa bàn 3D trên bản đồ
+                  </button>
+                )}
+                <Link href={SA_BAN_INFO[loc.id].href} className="rounded border border-vn-gold px-3 py-1.5 text-sm text-vn-gold hover:bg-vn-cream/10">
+                  {SA_BAN_INFO[loc.id].link}
+                </Link>
+              </div>
+            </section>
+          )}
+
+          {loc.coordinates && (
+            <section className="mt-4">
+              <h3 className={H3}>Tọa độ</h3>
+              {isConfirmed(loc.coordinatesStatus) ? (
+                <p className="mt-1 text-sm text-vn-cream/90">
+                  {loc.coordinates.lat.toFixed(4)}°B, {loc.coordinates.lng.toFixed(4)}°Đ
+                </p>
+              ) : (
+                <p className="mt-1 text-sm text-vn-cream/90">Chưa có tọa độ được xác minh nên không hiển thị.</p>
+              )}
+              <p className="mt-1 text-xs leading-relaxed text-vn-cream/70">
+                Trạng thái: {statusLabelVi[loc.coordinatesStatus]}.
+                {loc.coordinateCheck && ` Các nguồn lệch tối đa ${loc.coordinateCheck.maxDistanceKm} km. ${loc.coordinateCheck.note}`}
+                {loc.coordinateCheck && !loc.coordinateCheck.officialSourceRead && " Chưa đối chiếu nguồn chính thức (UNESCO, Cục Di sản)."}
+              </p>
+            </section>
+          )}
+
           {loc.contentNotes && loc.contentNotes.length > 0 && (
-            <section className="mt-3 rounded bg-vn-cream/10 p-2 text-xs text-vn-cream/80">
-              <h3 className="font-bold">Lưu ý về dữ liệu</h3>
-              <ul className="list-disc pl-4">
+            <section className="mt-4 rounded bg-vn-cream/10 p-3">
+              <h3 className={H3}>Lưu ý về dữ liệu</h3>
+              <ul className="mt-1 list-disc pl-4 text-xs leading-relaxed text-vn-cream/80">
                 {loc.contentNotes.map((n) => (
                   <li key={n}>{n}</li>
                 ))}
@@ -169,29 +197,9 @@ export default function LocationPanel() {
             </section>
           )}
 
-          {loc.coordinates && (
-            <section className="mt-4 text-sm">
-              <h3 className="font-bold">Tọa độ</h3>
-              {isConfirmed(loc.coordinatesStatus) ? (
-                <p>
-                  {loc.coordinates.lat.toFixed(4)}°B, {loc.coordinates.lng.toFixed(4)}°Đ
-                </p>
-              ) : (
-                <p>Chưa có tọa độ được xác minh nên không hiển thị.</p>
-              )}
-              <p className="text-vn-cream/70">Trạng thái: {statusLabelVi[loc.coordinatesStatus]}</p>
-              {loc.coordinateCheck && (
-                <p className="mt-1 text-xs text-vn-cream/60">
-                  Các nguồn lệch tối đa {loc.coordinateCheck.maxDistanceKm} km. {loc.coordinateCheck.note}
-                  {!loc.coordinateCheck.officialSourceRead && " Chưa đối chiếu nguồn chính thức (UNESCO, Cục Di sản)."}
-                </p>
-              )}
-            </section>
-          )}
-
-          <section className="mt-4 text-sm">
-            <h3 className="font-bold">Nguồn nội dung</h3>
-            <ul className="mt-1 list-disc pl-5">
+          <section className="mt-4">
+            <h3 className={H3}>Nguồn nội dung</h3>
+            <ul className="mt-1 list-disc pl-5 text-xs leading-relaxed text-vn-cream/80">
               {loc.sources.map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-vn-gold">
@@ -200,8 +208,8 @@ export default function LocationPanel() {
                 </li>
               ))}
             </ul>
-            <h3 className="mt-3 font-bold">Nguồn tọa độ</h3>
-            <ul className="mt-1 list-disc pl-5">
+            <h3 className={`${H3} mt-3`}>Nguồn tọa độ</h3>
+            <ul className="mt-1 list-disc pl-5 text-xs leading-relaxed text-vn-cream/80">
               {loc.coordinateSources.map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-vn-gold">
