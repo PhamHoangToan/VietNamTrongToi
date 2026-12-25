@@ -119,8 +119,7 @@ function Mini({ id, x, y, z }: { id: string; x: number; y: number; z: number }) 
 // Bấm vào cụm pin sát nhau: các sa bàn thu nhỏ xếp vòng quanh; bấm một cái thì nó phóng to như khi chọn thường và hiện nội dung.
 export function ClusterSaBan({ ready }: { ready: boolean }) {
   const cluster = useMapStore((s) => s.cluster);
-  const hidden = useMapStore((s) => s.saBanHidden);
-  if (!ready || !cluster || hidden) return null;
+  if (!ready || !cluster) return null;
   const c = clusterCenter(cluster.ids);
   const y = Math.max(...cluster.ids.map((id) => { const k = getLocation(id)!.coordinates!; return heightAt(k.lng, k.lat); }));
   const n = cluster.ids.length;

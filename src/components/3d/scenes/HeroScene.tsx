@@ -41,7 +41,8 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
   const province = useMapStore((s) => s.province);
   const { active: loading, progress } = useProgress(); // mô hình sa bàn nặng 7–11 MB: báo đang tải để người xem không tưởng là lỗi
   const panelOpen = useMapStore((s) => !!s.selectedId);
-  const saBanOpen = useMapStore((s) => !!s.selectedId && s.selectedId in SA_BAN && !s.saBanHidden);
+  const hasSaBan = useMapStore((s) => !!s.selectedId && s.selectedId in SA_BAN);
+  const saBanHidden = useMapStore((s) => s.saBanHidden);
 
   if (!webgl) {
     return (
@@ -83,14 +84,20 @@ export default function HeroScene({ interactive = false }: { interactive?: boole
           Về toàn cảnh
         </button>
       )}
-      {interactive && saBanOpen && mapStatus === "ready" && (
+      {interactive && hasSaBan && mapStatus === "ready" && (
         <button
           type="button"
-          onClick={() => useMapStore.getState().setSaBanHidden(true)}
-          aria-label="Tắt mô hình 3D sa bàn"
+          onClick={() => useMapStore.getState().setSaBanHidden(!saBanHidden)}
+          aria-label={saBanHidden ? "Hiện mô hình 3D sa bàn" : "Tắt mô hình 3D sa bàn"}
           className={`absolute left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 rounded-full bg-vn-deep/90 px-4 py-2 text-sm font-medium text-vn-cream shadow-lg hover:bg-vn-deep md:bottom-4 ${panelOpen ? "bottom-[calc(32vh+4rem)]" : "bottom-16"}`}
         >
-          <span aria-hidden="true" className="text-lg leading-none">✕</span> {loading ? `Đang tải sa bàn 3D… ${Math.round(progress)}% · bấm để hủy` : "Tắt sa bàn 3D"}
+          {saBanHidden ? (
+            "Hiện sa bàn 3D"
+          ) : (
+            <>
+              <span aria-hidden="true" className="text-lg leading-none">✕</span> {loading ? `Đang tải sa bàn 3D… ${Math.round(progress)}% · bấm để hủy` : "Tắt sa bàn 3D"}
+            </>
+          )}
         </button>
       )}
       {interactive && province && (

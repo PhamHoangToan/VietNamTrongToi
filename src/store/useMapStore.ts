@@ -14,7 +14,7 @@ interface MapState {
   selectedId: string | null;
   province: string | null;
   resetTick: number;
-  /** Người dùng đã tắt sa bàn 3D trên bản đồ; tự bật lại khi chọn địa danh khác rồi chọn lại. */
+  /** Người dùng đã tắt sa bàn 3D trên bản đồ; tự bật lại khi chọn lại địa danh. */
   saBanHidden: boolean;
   setSaBanHidden: (hidden: boolean) => void;
   setHovered: (id: string | null) => void;
@@ -25,7 +25,7 @@ interface MapState {
 
 export const useMapStore = create<MapState>((set) => ({
   cluster: null,
-  setCluster: (cluster) => set(cluster ? { cluster, selectedId: null } : { cluster }),
+  setCluster: (cluster) => set(cluster ? { cluster, selectedId: null, saBanHidden: false } : { cluster }),
   hoveredId: null,
   selectedId: null,
   province: null,
@@ -33,7 +33,7 @@ export const useMapStore = create<MapState>((set) => ({
   saBanHidden: false,
   setSaBanHidden: (saBanHidden) => set({ saBanHidden }),
   setHovered: (hoveredId) => set({ hoveredId }),
-  setSelected: (selectedId) => set((s) => ({ cluster: null, selectedId, saBanHidden: selectedId === s.selectedId ? s.saBanHidden : false })),
+  setSelected: (selectedId) => set({ cluster: null, selectedId, saBanHidden: false }),
   setProvince: (province) => set({ province }),
   // bỏ chọn địa danh và bay camera về toàn cảnh, kể cả khi đang không chọn gì mà chỉ đã kéo/zoom
   resetView: () => set((s) => ({ cluster: null, selectedId: null, saBanHidden: false, resetTick: s.resetTick + 1 })),
