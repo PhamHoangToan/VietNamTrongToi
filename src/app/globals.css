@@ -10,8 +10,11 @@
   --color-vn-brown: #8b5738;
   --color-vn-deep: #263746;
   --color-vn-sky: #bfeaf0;
-  --font-sans: var(--font-be-vietnam-pro), system-ui, sans-serif;
+  --font-sans: var(--font-site), cursive, system-ui, sans-serif;
 }
+
+/* Dancing Script nhìn nhỏ hơn Be Vietnam Pro cùng cỡ, nên nâng cỡ gốc (mọi cỡ rem của Tailwind nhân theo). */
+html { font-size: 112.5%; }
 
 body {
   background: var(--color-vn-deep);
