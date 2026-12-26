@@ -60,7 +60,7 @@ export default function Header() {
         href="/"
         className="shrink-0 text-base font-bold tracking-wide text-vn-gold transition-transform duration-300 ease-out hover:[transform:rotateX(-12deg)_translateZ(8px)] motion-reduce:transition-none md:text-lg"
       >
-        MỘT VÒNG SÀI GÒN
+        DU HÍ SÀI GÒN
       </Link>
       <nav
         ref={navRef}

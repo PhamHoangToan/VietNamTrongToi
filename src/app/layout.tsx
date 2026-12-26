@@ -11,7 +11,7 @@ const siteFont = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  title: "Một Vòng Sài Gòn – TP. Hồ Chí Minh",
+  title: "Du Hí Sài Gòn – TP. Hồ Chí Minh",
   description: "Một hành trình – Ngàn sắc màu – Vạn niềm tự hào",
 };
 
