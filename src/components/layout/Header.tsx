@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import AudioToggle from "@/components/ui/AudioToggle";
 
 const links = [
   { href: "/space", label: "Không gian" },
@@ -58,14 +57,14 @@ export default function Header() {
     >
       <Link
         href="/"
-        className="shrink-0 text-base font-bold tracking-wide text-vn-gold transition-transform duration-300 ease-out hover:[transform:rotateX(-12deg)_translateZ(8px)] motion-reduce:transition-none md:text-lg"
+        className="shrink-0 text-xl font-bold tracking-wide text-vn-gold transition-transform duration-300 ease-out hover:[transform:rotateX(-12deg)_translateZ(8px)] motion-reduce:transition-none md:text-2xl"
       >
         DU HÍ SÀI GÒN
       </Link>
       <nav
         ref={navRef}
         aria-label="Điều hướng chính"
-        className="order-last -mx-4 flex w-[calc(100%+2rem)] snap-x gap-1 overflow-x-auto overscroll-x-contain whitespace-nowrap px-4 text-sm font-medium [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-lg:[mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-28px),transparent)] md:order-none md:mx-0 md:w-auto md:min-w-0 md:flex-1 md:px-1 lg:flex-none lg:gap-5 lg:px-0"
+        className="order-last -mx-4 flex w-[calc(100%+2rem)] snap-x gap-1 overflow-x-auto overscroll-x-contain whitespace-nowrap px-4 text-base font-medium lg:text-lg [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-lg:[mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-28px),transparent)] md:order-none md:mx-0 md:w-auto md:min-w-0 md:flex-1 md:px-1 lg:flex-none lg:gap-5 lg:px-0"
       >
         {links.map((l) => {
           const active = pathname.startsWith(l.href);
@@ -85,9 +84,6 @@ export default function Header() {
           );
         })}
       </nav>
-      <div className="shrink-0">
-        <AudioToggle />
-      </div>
     </header>
   );
 }
