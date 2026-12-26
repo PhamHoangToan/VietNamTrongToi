@@ -45,12 +45,12 @@ export default function MessageWall() {
       <h2 id="wall-title" className="text-2xl font-bold text-vn-gold">
         Tường lời nhắn
       </h2>
-      <p className="mt-2 rounded bg-vn-cream/10 p-3 text-sm text-vn-cream/80">
+      <p className="mt-2 rounded bg-vn-cream/10 p-3 text-base text-vn-cream/95">
         Lời nhắn chỉ được lưu trong trình duyệt của bạn trên thiết bị này. Không có máy chủ, không đồng bộ, và người
         khác không thấy được. Xóa dữ liệu trình duyệt sẽ làm mất lời nhắn.
       </p>
       <form onSubmit={submit} className="mt-4 space-y-3">
-        <label className="block text-sm">
+        <label className="block text-base">
           Tên (không bắt buộc)
           <input
             value={author}
@@ -59,7 +59,7 @@ export default function MessageWall() {
             className="mt-1 w-full rounded border border-vn-cream/30 bg-vn-deep/60 px-3 py-2 text-vn-cream"
           />
         </label>
-        <label className="block text-sm">
+        <label className="block text-base">
           Lời nhắn gửi TP. Hồ Chí Minh
           <textarea
             value={text}
@@ -68,12 +68,12 @@ export default function MessageWall() {
             onChange={(e) => setText(e.target.value)}
             className="mt-1 w-full rounded border border-vn-cream/30 bg-vn-deep/60 px-3 py-2 text-vn-cream"
           />
-          <span className="text-xs text-vn-cream/60">
+          <span className="text-sm text-vn-cream/90">
             {text.length}/{MAX_TEXT}
           </span>
         </label>
         {error && (
-          <p role="alert" className="text-sm text-vn-gold">
+          <p role="alert" className="text-base text-vn-gold">
             {error}
           </p>
         )}
@@ -81,13 +81,13 @@ export default function MessageWall() {
           Gửi lời nhắn
         </button>
       </form>
-      <h3 className="mt-6 text-sm font-bold">Lời nhắn của bạn</h3>
+      <h3 className="mt-6 text-base font-bold">Lời nhắn của bạn</h3>
       <ul className="mt-2 space-y-3">
-        {list.length === 0 && <li className="text-sm text-vn-cream/60">Chưa có lời nhắn nào.</li>}
+        {list.length === 0 && <li className="text-base text-vn-cream/90">Chưa có lời nhắn nào.</li>}
         {list.map((m) => (
           <li key={m.id} className="rounded bg-vn-deep/70 p-3">
             <p className="whitespace-pre-wrap break-words">{m.text}</p>
-            <div className="mt-2 flex items-center justify-between text-xs text-vn-cream/60">
+            <div className="mt-2 flex items-center justify-between text-sm text-vn-cream/90">
               <span>
                 {m.author} · {new Date(m.createdAt).toLocaleString("vi-VN")}
               </span>
@@ -103,15 +103,15 @@ export default function MessageWall() {
           </li>
         ))}
       </ul>
-      <h3 className="mt-8 text-sm font-bold">Lời nhắn mẫu</h3>
-      <p className="mt-1 text-xs text-vn-cream/60">
+      <h3 className="mt-8 text-base font-bold">Lời nhắn mẫu</h3>
+      <p className="mt-1 text-sm text-vn-cream/90">
         Do dự án soạn để minh họa, không phải lời nhắn của người dùng thật; không lưu và không xóa được.
       </p>
       <ul className="mt-2 space-y-2">
         {samples.map((m) => (
-          <li key={m.id} className="rounded border border-dashed border-vn-cream/30 p-3 text-sm text-vn-cream/80">
+          <li key={m.id} className="rounded border border-dashed border-vn-cream/30 p-3 text-base text-vn-cream/95">
             <p>{m.text}</p>
-            <p className="mt-1 text-xs text-vn-cream/50">{m.author}</p>
+            <p className="mt-1 text-sm text-vn-cream/90">{m.author}</p>
           </li>
         ))}
       </ul>

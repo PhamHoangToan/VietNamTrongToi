@@ -13,7 +13,7 @@ export default function Page() {
         <h2 id="quiz-title" className="text-2xl font-bold text-vn-gold">
           Đố vui {quizQuestions.length} câu
         </h2>
-        <p className="mt-1 text-sm text-vn-cream/70">
+        <p className="mt-1 text-base text-vn-cream/90">
           Mọi câu hỏi lấy từ nội dung đã có nguồn trong trang Không gian, Lịch sử, Văn hóa và Tương lai về TP. Hồ Chí Minh.
         </p>
         <QuizGame />
@@ -22,7 +22,7 @@ export default function Page() {
         <h2 id="place-title" className="text-2xl font-bold text-vn-gold">
           Đoán địa danh
         </h2>
-        <p className="mt-1 text-sm text-vn-cream/70">
+        <p className="mt-1 text-base text-vn-cream/90">
           Đọc gợi ý (không nêu tên) rồi chọn địa danh đúng. Gợi ý rút từ phần mô tả đã có nguồn trong trang Không gian.
         </p>
         <PlaceGame />

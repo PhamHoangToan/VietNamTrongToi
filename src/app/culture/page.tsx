@@ -30,7 +30,7 @@ export default function Page() {
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-6 pt-24 pb-12">
       <h1 className="text-3xl font-bold text-vn-gold">TP. Hồ Chí Minh trong văn hóa</h1>
-      <p className="mt-2 text-sm text-vn-cream/70">
+      <p className="mt-2 text-base text-vn-cream/90">
         {allArtifacts.length} biểu tượng văn hóa chung của Việt Nam (không riêng TP. Hồ Chí Minh) và {cultureTopics.length} di sản gắn với thành phố hoặc vùng Nam Bộ, mỗi mục kèm nguồn. Chưa có hình ảnh được cấp phép; các biểu tượng có mô hình 3D diễn họa tự dựng, các mục còn lại chỉ có chữ.
       </p>
 
@@ -46,31 +46,31 @@ export default function Page() {
                 {models.length === 1 && (
                   <figure>
                     <ModelCanvas url={models[0].url} label={`Mô hình 3D: ${models[0].label}`} />
-                    <figcaption className="mt-1 text-xs text-vn-cream/60">
+                    <figcaption className="mt-1 text-sm text-vn-cream/90">
                       Mô hình 3D diễn họa do chủ dự án tự dựng, không phải bản quét hiện vật. Kéo để xoay.
                     </figcaption>
                   </figure>
                 )}
                 <div>
                   <h3 className="text-xl font-bold">{a.titleVi}</h3>
-                  {a.origin && <p className="text-sm text-vn-gold">{a.origin}</p>}
+                  {a.origin && <p className="text-base text-vn-gold">{a.origin}</p>}
                   {ok && a.description ? (
                     <>
-                      <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">{a.description}</p>
+                      <p className="mt-2 text-base leading-relaxed text-vn-cream/90">{a.description}</p>
                       {a.significance && (
-                        <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">
+                        <p className="mt-2 text-base leading-relaxed text-vn-cream/90">
                           <strong>Ý nghĩa: </strong>
                           {a.significance}
                         </p>
                       )}
                     </>
                   ) : (
-                    <p className="mt-2 text-sm text-vn-cream/70">
+                    <p className="mt-2 text-base text-vn-cream/90">
                       Chưa có nội dung được kiểm chứng (trạng thái: {statusLabelVi[a.status]}).
                     </p>
                   )}
                   <ContentNotes notes={a.contentNotes} />
-                  <div className="mt-2 text-vn-cream/80">
+                  <div className="mt-2 text-vn-cream/95">
                     <SourceList sources={a.sources} />
                   </div>
                 </div>
@@ -81,16 +81,16 @@ export default function Page() {
                     {models.map((m) => (
                       <figure key={m.url}>
                         <ModelCanvas url={m.url} label={`Mô hình 3D: ${m.label}`} />
-                        <figcaption className="mt-1 text-center text-xs text-vn-cream/70">{m.label}</figcaption>
+                        <figcaption className="mt-1 text-center text-sm text-vn-cream/90">{m.label}</figcaption>
                       </figure>
                     ))}
                   </div>
-                  <p className="mt-1 text-xs text-vn-cream/60">
+                  <p className="mt-1 text-sm text-vn-cream/90">
                     Mô hình 3D diễn họa do chủ dự án tự dựng, không phải bản quét hiện vật. Kéo để xoay.
                   </p>
                 </div>
               )}
-              {models.length === 0 && <p className="mt-2 text-xs text-vn-cream/60">Mô hình 3D và hình ảnh: chưa có.</p>}
+              {models.length === 0 && <p className="mt-2 text-sm text-vn-cream/90">Mô hình 3D và hình ảnh: chưa có.</p>}
             </li>
           );
         })}
@@ -101,10 +101,10 @@ export default function Page() {
         {cultureTopics.map((t) => (
           <li key={t.id} className="rounded bg-vn-deep/70 p-4">
             <h3 className="text-lg font-bold">{t.titleVi}</h3>
-            <p className="text-xs text-vn-gold">{t.tag}</p>
-            <p className="mt-2 text-sm leading-relaxed text-vn-cream/90">{t.description}</p>
+            <p className="text-sm text-vn-gold">{t.tag}</p>
+            <p className="mt-2 text-base leading-relaxed text-vn-cream/90">{t.description}</p>
             <ContentNotes notes={t.contentNotes} />
-            <div className="mt-2 text-vn-cream/80">
+            <div className="mt-2 text-vn-cream/95">
               <SourceList sources={t.sources} />
             </div>
           </li>

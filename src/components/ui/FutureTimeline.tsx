@@ -24,7 +24,7 @@ export default function FutureTimeline({ items }: { items: TimelineItem[] }) {
             type="button"
             onClick={() => setYear(y)}
             aria-pressed={year === y}
-            className={`rounded border px-3 py-1 text-sm font-bold ${year === y ? "border-vn-gold bg-vn-gold text-vn-deep" : "border-vn-gold/50 text-vn-gold hover:bg-vn-gold/10"}`}
+            className={`rounded border px-3 py-1 text-base font-bold ${year === y ? "border-vn-gold bg-vn-gold text-vn-deep" : "border-vn-gold/50 text-vn-gold hover:bg-vn-gold/10"}`}
           >
             {y ?? "Tất cả"}
           </button>
@@ -33,15 +33,15 @@ export default function FutureTimeline({ items }: { items: TimelineItem[] }) {
       <ol className="mt-4 space-y-3 border-l-2 border-vn-gold/50 pl-5">
         {shown.map((i) => (
           <li key={`${i.topicId}-${i.when}`}>
-            <p className="text-sm font-bold text-vn-gold">{i.when}</p>
-            <p className="text-sm leading-relaxed text-vn-cream/90">{i.text}</p>
-            <a href={`#${i.topicId}`} className="text-xs underline hover:text-vn-gold">
+            <p className="text-base font-bold text-vn-gold">{i.when}</p>
+            <p className="text-base leading-relaxed text-vn-cream/90">{i.text}</p>
+            <a href={`#${i.topicId}`} className="text-sm underline hover:text-vn-gold">
               {i.topicTitle}
             </a>
           </li>
         ))}
       </ol>
-      <p className="mt-2 text-xs text-vn-cream/60">Đây là mốc và chỉ tiêu được đặt ra trong văn bản, không phải kết quả đã đạt.</p>
+      <p className="mt-2 text-sm text-vn-cream/90">Đây là mốc và chỉ tiêu được đặt ra trong văn bản, không phải kết quả đã đạt.</p>
     </section>
   );
 }

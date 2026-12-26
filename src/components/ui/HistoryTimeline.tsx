@@ -21,7 +21,7 @@ export default function HistoryTimeline({ periods, locationTitles }: { periods: 
               type="button"
               onClick={() => setI(k)}
               aria-current={k === i}
-              className={`rounded border px-3 py-1.5 text-sm font-bold ${k === i ? "border-vn-gold bg-vn-gold text-vn-deep" : "border-vn-gold/50 text-vn-gold hover:bg-vn-gold/10"}`}
+              className={`rounded border px-3 py-1.5 text-base font-bold ${k === i ? "border-vn-gold bg-vn-gold text-vn-deep" : "border-vn-gold/50 text-vn-gold hover:bg-vn-gold/10"}`}
             >
               {x.period}
             </button>
@@ -30,11 +30,11 @@ export default function HistoryTimeline({ periods, locationTitles }: { periods: 
       </ol>
 
       <article aria-live="polite" className="mt-3 rounded bg-vn-deep/80 p-5">
-        <p className="text-sm font-bold text-vn-gold">{p.period}</p>
+        <p className="text-base font-bold text-vn-gold">{p.period}</p>
         <h3 className="text-xl font-bold">{p.titleVi}</h3>
         <p className="mt-2 leading-relaxed text-vn-cream/90">{p.description}</p>
         {locTitle && p.relatedLocationId && (
-          <p className="mt-3 text-sm">
+          <p className="mt-3 text-base">
             Địa danh liên quan:{" "}
             <Link href="/space" onClick={() => setSelected(p.relatedLocationId)} className="underline hover:text-vn-gold">
               {locTitle} (xem trên bản đồ)
@@ -42,7 +42,7 @@ export default function HistoryTimeline({ periods, locationTitles }: { periods: 
           </p>
         )}
         {p.contentNotes.length > 0 && (
-          <div className="mt-3 rounded bg-vn-cream/10 p-2 text-xs text-vn-cream/80">
+          <div className="mt-3 rounded bg-vn-cream/10 p-2 text-sm text-vn-cream/95">
             <strong>Lưu ý về dữ liệu</strong>
             <ul className="list-disc pl-4">
               {p.contentNotes.map((n) => (
@@ -51,14 +51,14 @@ export default function HistoryTimeline({ periods, locationTitles }: { periods: 
             </ul>
           </div>
         )}
-        <div className="mt-3 text-vn-cream/80">
+        <div className="mt-3 text-vn-cream/95">
           <SourceList sources={p.sources} />
         </div>
-        <div className="mt-4 flex justify-between text-sm">
+        <div className="mt-4 flex justify-between text-base">
           <button type="button" disabled={i === 0} onClick={() => setI(i - 1)} className="rounded border border-vn-cream/40 px-3 py-1 hover:bg-vn-cream/10 disabled:opacity-40">
             ← Mốc trước
           </button>
-          <span className="text-vn-cream/60">
+          <span className="text-vn-cream/90">
             {i + 1} / {periods.length}
           </span>
           <button type="button" disabled={i === periods.length - 1} onClick={() => setI(i + 1)} className="rounded border border-vn-cream/40 px-3 py-1 hover:bg-vn-cream/10 disabled:opacity-40">

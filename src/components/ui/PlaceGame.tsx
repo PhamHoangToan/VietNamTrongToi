@@ -70,7 +70,7 @@ export default function PlaceGame() {
   const place = places.find((p) => p.id === r.id)!;
   return (
     <div className="mt-4 rounded bg-vn-deep/70 p-4">
-      <p className="text-xs text-vn-cream/60">
+      <p className="text-sm text-vn-cream/90">
         Địa danh {i + 1}/{rounds.length} · Đúng: {score}
       </p>
       <p className="mt-1 text-base leading-relaxed">{place.clue}</p>
@@ -98,9 +98,9 @@ export default function PlaceGame() {
         })}
       </ul>
       {r.picked !== null && (
-        <div className="mt-3 text-sm" role="status">
+        <div className="mt-3 text-base" role="status">
           <p className="font-bold">{r.picked === r.id ? "Chính xác." : `Chưa đúng. Đáp án là ${place.titleVi}.`}</p>
-          <ul className="mt-1 list-disc pl-5 text-xs">
+          <ul className="mt-1 list-disc pl-5 text-sm">
             {place.sources.map((s) => (
               <li key={s.url}>
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-vn-gold">

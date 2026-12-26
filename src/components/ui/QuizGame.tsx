@@ -36,7 +36,7 @@ export default function QuizGame() {
     setI(0);
   }
 
-  if (total === 0) return <p className="mt-4 text-sm">Chưa có câu hỏi được kiểm chứng.</p>;
+  if (total === 0) return <p className="mt-4 text-base">Chưa có câu hỏi được kiểm chứng.</p>;
 
   if (!rounds) {
     return (
@@ -65,7 +65,7 @@ export default function QuizGame() {
         {wrong.length > 0 && (
           <section className="mt-3" aria-label="Các câu cần xem lại">
             <h3 className="font-bold">Câu cần xem lại</h3>
-            <ul className="mt-2 space-y-3 text-sm">
+            <ul className="mt-2 space-y-3 text-base">
               {wrong.map((r) => (
                 <li key={r.q.id} className="rounded bg-vn-cream/10 p-2">
                   <p className="font-bold">{r.q.question}</p>
@@ -73,7 +73,7 @@ export default function QuizGame() {
                     Đáp án đúng: <strong>{r.q.options[r.q.correctIndex]}</strong>
                   </p>
                   <p className="text-vn-cream/90">{r.q.explanation}</p>
-                  <ul className="mt-1 list-disc pl-5 text-xs">
+                  <ul className="mt-1 list-disc pl-5 text-sm">
                     {r.q.sources.map((s) => (
                       <li key={s.url}>
                         <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-vn-gold">
@@ -101,7 +101,7 @@ export default function QuizGame() {
   }
   return (
     <div className="mt-4 rounded bg-vn-deep/70 p-4">
-      <p className="text-xs text-vn-cream/60">
+      <p className="text-sm text-vn-cream/90">
         Câu {i + 1}/{rounds.length} · Đúng: {score}
       </p>
       <h3 className="mt-1 text-lg font-bold">{r.q.question}</h3>
@@ -125,10 +125,10 @@ export default function QuizGame() {
         })}
       </ul>
       {r.picked !== null && (
-        <div className="mt-3 text-sm" role="status">
+        <div className="mt-3 text-base" role="status">
           <p className="font-bold">{r.opts[r.picked].correct ? "Chính xác." : "Chưa đúng."}</p>
           <p className="text-vn-cream/90">{r.q.explanation}</p>
-          <ul className="mt-1 list-disc pl-5 text-xs">
+          <ul className="mt-1 list-disc pl-5 text-sm">
             {r.q.sources.map((s) => (
               <li key={s.url}>
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-vn-gold">
