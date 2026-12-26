@@ -87,7 +87,7 @@ export default function LocationPanel() {
 
   return (
     <>
-      <nav aria-label="Danh sách địa danh" className="absolute inset-x-3 top-24 z-10 rounded bg-vn-deep/85 p-2 text-sm backdrop-blur md:inset-x-auto md:left-3 md:top-20 md:w-52">
+      <nav aria-label="Danh sách địa danh" className="absolute inset-x-3 top-24 z-10 rounded bg-vn-deep/85 p-2 text-sm backdrop-blur md:inset-x-auto md:left-3 md:top-20 md:max-h-[calc(100vh-19rem)] md:w-52 md:overflow-y-auto">
         <h2 className="px-2 pb-1 text-xs font-bold uppercase tracking-wide text-vn-gold">Địa danh</h2>
         <ul className="flex gap-1 overflow-x-auto md:block">
           {allLocations.map((l) => {
